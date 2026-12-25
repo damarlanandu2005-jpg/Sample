@@ -1,0 +1,2311 @@
+
+## metro: Hyderabad metro pillar
+1. flickr https://live.staticflickr.com/7487/16292467621_7734fdcff1_z.jpg
+2. flickr https://live.staticflickr.com/7156/13195207225_f8dca42665_z.jpg
+3. flickr https://live.staticflickr.com/5561/14738591518_5bbf55f42a_z.jpg
+4. flickr https://live.staticflickr.com/7543/15899885787_8bb02d4f35_z.jpg
+5. flickr https://live.staticflickr.com/7428/13902549127_2c6942fc5e_z.jpg
+6. flickr https://live.staticflickr.com/7295/12834910403_5c34954871_z.jpg
+7. flickr https://live.staticflickr.com/767/31732369696_22fd3eb67e_z.jpg
+8. flickr https://live.staticflickr.com/8254/10275789326_22c1818033_z.jpg
+
+## street: Hyderabad road traffic divider
+1. flickr https://live.staticflickr.com/65535/23077543962_e52dbfab0c_z.jpg
+2. flickr https://live.staticflickr.com/65535/22700847839_d27c2c9ea8_z.jpg
+3. flickr https://live.staticflickr.com/671/23166141471_6bb7d335d6_z.jpg
+4. flickr https://live.staticflickr.com/65535/52642313663_3dca934043_z.jpg
+5. flickr https://live.staticflickr.com/65535/23091028795_da0fc629bc_z.jpg
+6. flickr https://live.staticflickr.com/760/22674878718_188b7b973b_z.jpg
+7. flickr https://live.staticflickr.com/65535/22657929847_5a1d68edf3_z.jpg
+8. flickr https://live.staticflickr.com/3887/14888657835_0b13361190_z.jpg
+
+## banyan: banyan tree Telangana
+1. flickr https://live.staticflickr.com/65535/53956594612_93023a6fcf_z.jpg
+2. flickr https://live.staticflickr.com/65535/51440013570_4e1595b461_z.jpg
+3. flickr https://live.staticflickr.com/65535/53932242136_60c56a1765_z.jpg
+4. flickr https://live.staticflickr.com/65535/51431621527_c1675df36f_z.jpg
+5. flickr https://live.staticflickr.com/65535/53436861781_d410a592a2_z.jpg
+6. flickr https://live.staticflickr.com/65535/51429785049_9f5ff0abce_z.jpg
+7. flickr https://live.staticflickr.com/65535/53530178150_4a2a7a6ea5_z.jpg
+8. flickr https://live.staticflickr.com/65535/51612530387_b7d07f6fe5_z.jpg
+
+## r_two: Telangana village road asphalt
+
+
+## r_lane: Hyderabad old city narrow street lane houses
+
+
+## r_mud: India village mud road ruts puddle
+
+
+## r_cement: cement concrete road India village street
+1. flickr https://live.staticflickr.com/3030/5780476004_5dc9c52169_z.jpg
+2. flickr https://live.staticflickr.com/65535/15860771765_fcf32ba97c_z.jpg
+3. flickr https://live.staticflickr.com/65535/52209434626_1b46e74c30_z.jpg
+4. flickr https://live.staticflickr.com/7026/6647069797_072a2c3b41_z.jpg
+5. flickr https://live.staticflickr.com/7003/6647083863_f62ba5a2c2_z.jpg
+6. flickr https://live.staticflickr.com/7061/6922510873_71fb33f404_z.jpg
+7. flickr https://live.staticflickr.com/7026/6647062195_83f72e12d8_z.jpg
+8. flickr https://live.staticflickr.com/7177/6776386184_3b1ec370cc_z.jpg
+
+## r_main: Hyderabad road divider traffic Banjara Hills
+1. flickr https://live.staticflickr.com/65535/23077543962_e52dbfab0c_z.jpg
+2. flickr https://live.staticflickr.com/65535/22672840418_2464f92fc6_z.jpg
+3. flickr https://live.staticflickr.com/65535/45103695324_08b4f8d5f7_z.jpg
+4. flickr https://live.staticflickr.com/5662/22677655258_e1d92e5373_z.jpg
+5. flickr https://live.staticflickr.com/65535/22672845697_0f86576dc8_z.jpg
+6. flickr https://live.staticflickr.com/5821/22671459427_67ddeea4b3_z.jpg
+7. flickr https://live.staticflickr.com/65535/23091175605_dc1b658cd9_z.jpg
+8. flickr https://live.staticflickr.com/4716/39391667745_edf97eb616_z.jpg
+
+## r_hwy: Outer Ring Road Hyderabad highway
+1. flickr https://live.staticflickr.com/7349/14121668136_a3d89f71d6_z.jpg
+2. flickr https://live.staticflickr.com/4738/39043866572_1af0d86021_z.jpg
+3. flickr https://live.staticflickr.com/1956/44492202434_e3e8b10ce7_z.jpg
+4. flickr https://live.staticflickr.com/65535/22700847839_d27c2c9ea8_z.jpg
+5. flickr https://live.staticflickr.com/65535/52642313663_3dca934043_z.jpg
+6. flickr https://live.staticflickr.com/65535/23091028795_da0fc629bc_z.jpg
+7. flickr https://live.staticflickr.com/3627/3406416094_b2af502379_z.jpg
+8. flickr https://live.staticflickr.com/65535/22472093483_c56287bf3d_z.jpg
+
+## t_peepal: cat:Ficus religiosa
+
+
+## t_banyan: cat:Ficus benghalensis
+
+
+## r_tj: road intersection India zebra crossing aerial
+
+
+## r_curve: ghat road curve India asphalt
+
+
+## t_banyan2: banyan tree Hyderabad roadside
+
+
+## t_peepal2: Ficus religiosa tree whole India street
+
+
+## r_round: roundabout India traffic circle garden
+1. flickr https://live.staticflickr.com/65535/48571111147_d3c0f68793_z.jpg
+2. flickr https://live.staticflickr.com/65535/51990158089_b7f5f85681_z.jpg
+3. flickr https://live.staticflickr.com/65535/50865926052_2abe064b11_z.jpg
+4. flickr https://live.staticflickr.com/65535/33755311148_469d6cbb6c_z.jpg
+5. flickr https://live.staticflickr.com/65535/51094394110_650f601bab_z.jpg
+6. flickr https://live.staticflickr.com/8339/8204566562_9bed807c64_z.jpg
+7. flickr https://live.staticflickr.com/1521/25074735600_af132515f7_z.jpg
+8. flickr https://live.staticflickr.com/65535/48452126596_18fb0ce57e_z.jpg
+
+## q_metrotrack: Hyderabad metro track overhead
+1. flickr https://live.staticflickr.com/4512/37706474791_05f71d5252_z.jpg
+2. flickr https://live.staticflickr.com/4462/37706473771_407a011d7a_z.jpg
+3. flickr https://live.staticflickr.com/4460/37706472961_83e01e2139_z.jpg
+4. flickr https://live.staticflickr.com/4486/37706476161_ddcf352ef2_z.jpg
+5. flickr https://live.staticflickr.com/4443/37674261862_059f71febe_z.jpg
+
+## q_metro: Hyderabad metro pillar
+1. flickr https://live.staticflickr.com/7487/16292467621_7734fdcff1_z.jpg
+2. flickr https://live.staticflickr.com/7156/13195207225_f8dca42665_z.jpg
+3. flickr https://live.staticflickr.com/7543/15899885787_8bb02d4f35_z.jpg
+4. flickr https://live.staticflickr.com/7428/13902549127_2c6942fc5e_z.jpg
+5. flickr https://live.staticflickr.com/7295/12834910403_5c34954871_z.jpg
+6. flickr https://live.staticflickr.com/767/31732369696_22fd3eb67e_z.jpg
+7. flickr https://live.staticflickr.com/8254/10275789326_22c1818033_z.jpg
+8. flickr https://live.staticflickr.com/3862/14458335276_a70535c4fa_z.jpg
+9. flickr https://live.staticflickr.com/5078/14294808320_ef1262c317_z.jpg
+10. flickr https://live.staticflickr.com/2915/14501563963_bc762104f5_z.jpg
+11. flickr https://live.staticflickr.com/4463/36897356593_462357567f_z.jpg
+12. flickr https://live.staticflickr.com/4508/36897356123_2b35225d85_z.jpg
+
+## p_foot_paver: Hyderabad footpath paver blocks
+
+
+## r_bridge: Musi river bridge Hyderabad
+1. flickr https://live.staticflickr.com/65535/23077543962_e52dbfab0c_z.jpg
+2. flickr https://live.staticflickr.com/7578/15503627474_ac4d33a95d_z.jpg
+3. flickr https://live.staticflickr.com/65535/22700847839_d27c2c9ea8_z.jpg
+4. flickr https://live.staticflickr.com/65535/52642313663_3dca934043_z.jpg
+5. flickr https://live.staticflickr.com/760/22674878718_188b7b973b_z.jpg
+6. flickr https://live.staticflickr.com/65535/22657929847_5a1d68edf3_z.jpg
+7. flickr https://live.staticflickr.com/3887/14888657835_0b13361190_z.jpg
+8. flickr https://live.staticflickr.com/65535/52642490313_06e917114f_z.jpg
+
+## r_broken: pothole road India water
+1. flickr https://live.staticflickr.com/4153/5224612914_f1a1cc4f4b_z.jpg
+2. flickr https://live.staticflickr.com/5600/15469825702_7cb06d938b_z.jpg
+3. flickr https://live.staticflickr.com/5609/15291083698_5df6013590_z.jpg
+4. flickr https://live.staticflickr.com/1272/1277507281_9915d0624d_z.jpg
+5. flickr https://live.staticflickr.com/5244/5356617735_8496d02bcb_z.jpg
+6. flickr https://live.staticflickr.com/3950/15291009550_dddce5343a_z.jpg
+7. flickr https://live.staticflickr.com/3956/15291054178_9335c0f2ea_z.jpg
+8. flickr https://live.staticflickr.com/2946/15290827349_4c23a5a1c9_z.jpg
+
+## r_fly: Hyderabad flyover
+1. flickr https://live.staticflickr.com/5049/5280309224_ced75da7a5_z.jpg
+2. flickr https://live.staticflickr.com/6058/6321305037_7faa8a1719_z.jpg
+3. flickr https://live.staticflickr.com/2171/2240956425_3eb0b3f720_z.jpg
+4. flickr https://live.staticflickr.com/3221/3034219986_00408c68cf_z.jpg
+5. flickr https://live.staticflickr.com/1041/4732131153_5e1f12eb13_z.jpg
+6. flickr https://live.staticflickr.com/2558/4176133428_2e054d1df0_z.jpg
+7. flickr https://live.staticflickr.com/126/406360977_c46b75f170_z.jpg
+8. flickr https://live.staticflickr.com/5202/5283665656_9763ed211f_z.jpg
+
+## q_metro2: Hyderabad metro viaduct road
+1. flickr https://live.staticflickr.com/4462/37544796616_ef29b1aafb_z.jpg
+2. flickr https://live.staticflickr.com/4466/37141620563_9a59088af5_z.jpg
+3. flickr https://live.staticflickr.com/5561/14738591518_5bbf55f42a_z.jpg
+4. flickr https://live.staticflickr.com/4494/23958974168_4cb1b131d1_z.jpg
+5. flickr https://live.staticflickr.com/4512/37553605240_eddcd68eac_z.jpg
+6. flickr https://live.staticflickr.com/4755/27874987539_2c45467a87_z.jpg
+7. flickr https://live.staticflickr.com/3842/15083313306_c3ba999b76_z.jpg
+8. flickr https://live.staticflickr.com/3857/14925218165_0f0c750454_z.jpg
+9. flickr https://live.staticflickr.com/2936/14089620734_744a25621e_z.jpg
+10. flickr https://live.staticflickr.com/7323/13902555227_43da80bb5a_z.jpg
+11. flickr https://live.staticflickr.com/5441/30914793030_70f3db068c_z.jpg
+12. flickr https://live.staticflickr.com/65535/22465449934_c2bd6e79eb_z.jpg
+
+## t_gul: Delonix regia tree Hyderabad gulmohar
+1. flickr https://live.staticflickr.com/3269/5834182669_4bc5ebe873_z.jpg
+2. flickr https://live.staticflickr.com/8525/8514483874_03695db2fe_z.jpg
+3. flickr https://live.staticflickr.com/8239/8506907461_b22c459608_z.jpg
+4. flickr https://live.staticflickr.com/3001/2612885186_fd1a346a1d_z.jpg
+
+## t_neem: Azadirachta indica neem tree whole tree
+
+
+## t_neem2: neem leaves Azadirachta leaflets branch
+1. flickr https://live.staticflickr.com/3510/3745732191_124317f3ec_z.jpg
+2. flickr https://live.staticflickr.com/7067/7007740425_91e8ee9814_z.jpg
+3. flickr https://live.staticflickr.com/3568/3389789604_2b09550445_z.jpg
+
+## p_foot_india: India sidewalk footpath interlocking tiles tactile yellow
+
+
+## p_foot_slab: India footpath granite slabs broken drain
+
+
+## q_fly2: PVNR expressway pillars
+1. flickr https://live.staticflickr.com/3386/3610891688_b1a7612ed7_z.jpg
+2. flickr https://live.staticflickr.com/65535/53196441225_1db625bf75_z.jpg
+3. flickr https://live.staticflickr.com/65535/53196243196_1bbc4e80f3_z.jpg
+
+## t_gul2: Delonix regia flower close leaves
+1. flickr https://live.staticflickr.com/1782/42648329034_d4a3e1273a_z.jpg
+2. flickr https://live.staticflickr.com/155/437882100_c0ba6e617d_z.jpg
+3. flickr https://live.staticflickr.com/574/22545755684_d761b744f9_z.jpg
+4. flickr https://live.staticflickr.com/8263/8706188537_4503467508_z.jpg
+5. flickr https://live.staticflickr.com/8416/8707313688_a1298b49d3_z.jpg
+6. flickr https://live.staticflickr.com/3643/3579434743_6c8afc3b70_z.jpg
+7. flickr https://live.staticflickr.com/7036/7076139703_a70bd7e768_z.jpg
+8. flickr https://live.staticflickr.com/1414/1179260896_af3026204e_z.jpg
+9. flickr https://live.staticflickr.com/6128/6002734706_d128a057bf_z.jpg
+10. flickr https://live.staticflickr.com/4041/4652875082_9cd109a2e3_z.jpg
+11. flickr https://live.staticflickr.com/1376/5146729374_b0c9ba0c47_z.jpg
+12. flickr https://live.staticflickr.com/4507/37768682071_a4a71528db_z.jpg
+
+## p_ramp: tactile paving dropped kerb ramp India
+
+
+## q_fly: flyover pillar Hyderabad
+1. flickr https://live.staticflickr.com/3549/3838839957_a82d224c4e_z.jpg
+2. flickr https://live.staticflickr.com/2519/3838848193_ddd6ff124d_z.jpg
+3. flickr https://live.staticflickr.com/5441/30914793030_70f3db068c_z.jpg
+4. flickr https://live.staticflickr.com/65535/22465449934_c2bd6e79eb_z.jpg
+5. flickr https://live.staticflickr.com/65535/25429794137_d3b2e25240_z.jpg
+6. flickr https://live.staticflickr.com/4705/39589384064_5a10194d48_z.jpg
+7. flickr https://live.staticflickr.com/4650/38491619220_8bf581b892_z.jpg
+8. flickr https://live.staticflickr.com/4762/26428693528_dc5ab313b6_z.jpg
+
+## q_pole: electric pole India street concrete
+1. flickr https://live.staticflickr.com/5552/15104308535_2fe44998ca_z.jpg
+2. flickr https://live.staticflickr.com/65535/14917767180_0eacb8643e_z.jpg
+3. flickr https://live.staticflickr.com/3797/9765702403_f70a857847_z.jpg
+4. flickr https://live.staticflickr.com/7456/9765617744_788292f43a_z.jpg
+5. flickr https://live.staticflickr.com/65535/50076460938_d2a826c782_z.jpg
+6. flickr https://live.staticflickr.com/3786/9765777823_a1bcf3e93a_z.jpg
+7. flickr https://live.staticflickr.com/3868/15104439905_d0747aa4b8_z.jpg
+8. flickr https://live.staticflickr.com/5500/9765694126_4a95a97f49_z.jpg
+9. flickr https://live.staticflickr.com/2819/9765659323_39fd4cf3c6_z.jpg
+10. flickr https://live.staticflickr.com/5594/14917728817_7b13c9ba09_z.jpg
+11. flickr https://live.staticflickr.com/65535/50076221703_a9f18938c7_z.jpg
+12. flickr https://live.staticflickr.com/65535/50078534902_57635ffa1b_z.jpg
+
+## p_kerb: black and yellow painted kerb India road
+1. flickr https://live.staticflickr.com/65535/55347944764_70b3de18c6_z.jpg
+
+## q_messy: tangled wires electric pole Hyderabad
+
+
+## t_ashoka: Polyalthia longifolia tree avenue India
+1. flickr https://live.staticflickr.com/5479/14048993505_0599d2ec42_z.jpg
+2. flickr https://live.staticflickr.com/5133/14048994315_b3b0a75ace_z.jpg
+3. flickr https://live.staticflickr.com/7363/14045792221_8f319bccf1_z.jpg
+4. flickr https://live.staticflickr.com/2911/14045785192_32c0ee20fa_z.jpg
+5. flickr https://live.staticflickr.com/7421/14045786682_8dd00b85f2_z.jpg
+6. flickr https://live.staticflickr.com/7431/14045313142_4586802a98_z.jpg
+7. flickr https://live.staticflickr.com/81/248912177_3b07e1e203_z.jpg
+
+## t_coco: Cocos nucifera coconut tree whole Andhra
+1. flickr https://live.staticflickr.com/3936/15608258116_9cdffaa48c_z.jpg
+2. flickr https://live.staticflickr.com/7781/27522235395_ec717376a1_z.jpg
+3. flickr https://live.staticflickr.com/2679/32684970731_d4b01a19a3_z.jpg
+4. flickr https://live.staticflickr.com/4485/37258334220_79e10e2bf2_z.jpg
+5. flickr https://live.staticflickr.com/4512/37485599832_2b7487e64e_z.jpg
+6. flickr https://live.staticflickr.com/2433/32654701322_b8c224f441_z.jpg
+7. flickr https://live.staticflickr.com/4497/37258346180_a054d5a41d_z.jpg
+8. flickr https://live.staticflickr.com/4496/37258317630_9d613623fd_z.jpg
+9. flickr https://live.staticflickr.com/4444/36812392894_e6cb9c0619_z.jpg
+10. flickr https://live.staticflickr.com/4509/37471784716_3a06d1f74b_z.jpg
+11. flickr https://live.staticflickr.com/474/31666183995_9cf89f6d84_z.jpg
+12. flickr https://live.staticflickr.com/2449/32427303160_8bea0b7aa2_z.jpg
+
+## p_kerb2: broken kerb stone India street
+
+
+## t_coco2: coconut palm crown coconuts close
+1. flickr https://live.staticflickr.com/65535/55110399623_1e291d2a97_z.jpg
+2. flickr https://live.staticflickr.com/65535/55105829602_f863e1dbd1_z.jpg
+3. flickr https://live.staticflickr.com/711/23765268572_b04551d27e_z.jpg
+4. flickr https://live.staticflickr.com/674/23782422951_6790e4272a_z.jpg
+5. flickr https://live.staticflickr.com/7298/8957925096_9d9fb0426e_z.jpg
+6. flickr https://live.staticflickr.com/604/23505711049_21178807cf_z.jpg
+7. flickr https://live.staticflickr.com/3136/5772739429_e6cd7e24c3_z.jpg
+8. flickr https://live.staticflickr.com/3456/5776390732_6b034ee54a_z.jpg
+9. flickr https://live.staticflickr.com/780/23864937935_18ffe00810_z.jpg
+10. flickr https://live.staticflickr.com/5807/23496999729_f32f824170_z.jpg
+11. flickr https://live.staticflickr.com/5822/23236751804_db2c5f5490_z.jpg
+12. flickr https://live.staticflickr.com/3467/5767573324_1b185db1af_z.jpg
+
+## t_ashoka2: Monoon longifolium leaves
+1. flickr https://live.staticflickr.com/3705/9325150151_f9ccfaf274_z.jpg
+2. flickr https://live.staticflickr.com/65535/52602184427_41ce0b3603_z.jpg
+3. flickr https://live.staticflickr.com/65535/52224965781_7e1cd671c1_z.jpg
+4. flickr https://live.staticflickr.com/65535/52986936700_5470b590b8_z.jpg
+5. flickr https://live.staticflickr.com/1149/736757962_1948cea620_z.jpg
+6. flickr https://live.staticflickr.com/4059/4365059433_f8f43f7a46_z.jpg
+7. flickr https://live.staticflickr.com/147/423957703_5e29fddca6_z.jpg
+8. flickr https://live.staticflickr.com/2635/4203159430_fa95aac8f7_z.jpg
+9. flickr https://live.staticflickr.com/2493/32900051695_0846e0a458_z.jpg
+10. flickr https://live.staticflickr.com/4048/4361873343_d5940e1177_z.jpg
+11. flickr https://live.staticflickr.com/3016/2681176617_81e66161c8_z.jpg
+12. flickr https://live.staticflickr.com/2300/32800771781_4423a3c9e1_z.jpg
+
+## q_ironpole: iron electric pole India village
+1. flickr https://live.staticflickr.com/65535/52222702804_3acec43a2d_z.jpg
+2. flickr https://live.staticflickr.com/65535/52222702774_18b15a7707_z.jpg
+
+## q_trans: distribution transformer India pole
+1. flickr https://live.staticflickr.com/65535/49417733688_2f62907bc4_z.jpg
+2. flickr https://live.staticflickr.com/65535/49458785077_34f331ff38_z.jpg
+
+## t_palm2: cat:Roystonea regia
+
+
+## p_zebra: zebra crossing Hyderabad India
+
+
+## t_palm: Roystonea regia avenue Hyderabad
+
+
+## q_lamp2: decorative street lamp India heritage lantern
+
+
+## t_banana: banana plant clump Musa India garden
+1. flickr https://live.staticflickr.com/1572/23935959939_8c49bb28fb_z.jpg
+2. flickr https://live.staticflickr.com/65535/53745617287_c54247cee0_z.jpg
+
+## t_banana2: banana flower bunch inflorescence plant
+1. flickr https://live.staticflickr.com/3548/3356716595_67020aede9_z.jpg
+2. flickr https://live.staticflickr.com/8275/15605511797_f9fa2b445c_z.jpg
+3. flickr https://live.staticflickr.com/65535/14213994338_fecac14de7_z.jpg
+4. flickr https://live.staticflickr.com/3812/10906277533_08ee4872af_z.jpg
+5. flickr https://live.staticflickr.com/8246/29379698866_bc6fd43574_z.jpg
+6. flickr https://live.staticflickr.com/1318/1161285260_3cef32ba22_z.jpg
+7. flickr https://live.staticflickr.com/4103/4971474921_2c8e8620f6_z.jpg
+8. flickr https://live.staticflickr.com/7367/13894404096_35e891863e_z.jpg
+9. flickr https://live.staticflickr.com/2934/14805844013_cd89693f3a_z.jpg
+10. flickr https://live.staticflickr.com/4630/39950328432_7d9081210b_z.jpg
+11. flickr https://live.staticflickr.com/2904/14785637472_baedff5048_z.jpg
+12. flickr https://live.staticflickr.com/65535/55263273039_b7f5def862_z.jpg
+
+## r_two: Telangana village road
+1. flickr https://live.staticflickr.com/65535/52375888855_4ae5df7b46_z.jpg
+2. flickr https://live.staticflickr.com/1606/24617284985_13283e46f9_z.jpg
+3. flickr https://live.staticflickr.com/2897/33293762334_bace0c7fab_z.jpg
+4. flickr https://live.staticflickr.com/529/19205478829_32d28a67da_z.jpg
+5. flickr https://live.staticflickr.com/2888/34095847536_1cc0995068_z.jpg
+6. flickr https://live.staticflickr.com/65535/51583418187_2aef8c7c9f_z.jpg
+7. flickr https://live.staticflickr.com/65535/23096016885_dcf6805d0b_z.jpg
+8. flickr https://live.staticflickr.com/65535/49474186498_dbceea14da_z.jpg
+
+## q_mast: high mast light India
+1. flickr https://live.staticflickr.com/65535/53968816930_b95b85a640_z.jpg
+2. flickr https://live.staticflickr.com/5552/15104308535_2fe44998ca_z.jpg
+3. flickr https://live.staticflickr.com/5738/22106739740_d81b35020d_z.jpg
+4. flickr https://live.staticflickr.com/65535/49894092077_a4702dc435_z.jpg
+5. flickr https://live.staticflickr.com/65535/14917767180_0eacb8643e_z.jpg
+6. flickr https://live.staticflickr.com/3797/9765702403_f70a857847_z.jpg
+7. flickr https://live.staticflickr.com/7456/9765617744_788292f43a_z.jpg
+8. flickr https://live.staticflickr.com/65535/50397129642_83c3c54d83_z.jpg
+
+## q_lamp: street light Hyderabad road
+1. flickr https://live.staticflickr.com/4150/4982602354_9ccd1dcced_z.jpg
+2. flickr https://live.staticflickr.com/65535/23077543962_e52dbfab0c_z.jpg
+3. flickr https://live.staticflickr.com/6073/6081683400_753974ee3a_z.jpg
+4. flickr https://live.staticflickr.com/7016/6679105217_bb4df40400_z.jpg
+5. flickr https://live.staticflickr.com/65535/22672840418_2464f92fc6_z.jpg
+6. flickr https://live.staticflickr.com/65535/45103695324_08b4f8d5f7_z.jpg
+7. flickr https://live.staticflickr.com/5662/22677655258_e1d92e5373_z.jpg
+8. flickr https://live.staticflickr.com/65535/22672845697_0f86576dc8_z.jpg
+9. flickr https://live.staticflickr.com/5821/22671459427_67ddeea4b3_z.jpg
+10. flickr https://live.staticflickr.com/65535/23091175605_dc1b658cd9_z.jpg
+11. flickr https://live.staticflickr.com/65535/23067155366_8c3dda108c_z.jpg
+12. flickr https://live.staticflickr.com/647/23069932476_78ab69d840_z.jpg
+
+## p_marks: road markings India road arrow
+1. flickr https://live.staticflickr.com/65535/52237233775_3d3481be3a_z.jpg
+2. flickr https://live.staticflickr.com/3745/11198196413_6e7a76c088_z.jpg
+3. flickr https://live.staticflickr.com/65535/52235725692_8277569532_z.jpg
+4. flickr https://live.staticflickr.com/3784/12108147895_848b14af1c_z.jpg
+5. flickr https://live.staticflickr.com/65535/36374080453_8b2b039d69_z.jpg
+6. flickr https://live.staticflickr.com/3709/9448309438_2a0c09f8bb_z.jpg
+7. flickr https://live.staticflickr.com/475/32670991645_3074f2a9d6_z.jpg
+8. flickr https://live.staticflickr.com/65535/9522992836_4bc5820fb2_z.jpg
+
+## t_hedge: clipped hedge India garden road median
+
+
+## t_boug: bougainvillea bush roadside Hyderabad
+
+
+## q_sig2: traffic light India countdown timer
+
+
+## p_breaker: speed breaker India road hump painted
+
+
+## t_mango2: mango tree fruits hanging leaves
+1. flickr https://live.staticflickr.com/800/39567451150_499d26e5f5_z.jpg
+2. flickr https://live.staticflickr.com/808/40481551115_9fcfd98d18_z.jpg
+3. flickr https://live.staticflickr.com/868/39567454820_e4831f0cdf_z.jpg
+4. flickr https://live.staticflickr.com/902/39567457050_96a957da34_z.jpg
+5. flickr https://live.staticflickr.com/885/40481553305_8b166b2bc4_z.jpg
+6. flickr https://live.staticflickr.com/2286/32779616761_a08b0170fa_z.jpg
+7. flickr https://live.staticflickr.com/3823/32089829723_3f9c6eed6a_z.jpg
+8. flickr https://live.staticflickr.com/2681/32091294833_3e9b575af5_z.jpg
+9. flickr https://live.staticflickr.com/3426/3351327182_977b63403c_z.jpg
+10. flickr https://live.staticflickr.com/5129/5267054769_80189059ca_z.jpg
+11. flickr https://live.staticflickr.com/65535/54934141285_36a13009d1_z.jpg
+12. flickr https://live.staticflickr.com/65535/51901264935_733722148c_z.jpg
+
+## t_mango: Mangifera indica mango tree whole India
+1. flickr https://live.staticflickr.com/7216/7161543015_e611789453_z.jpg
+2. flickr https://live.staticflickr.com/65535/53203104491_d33dee3b57_z.jpg
+3. flickr https://live.staticflickr.com/65535/53203326658_d3ee2e500f_z.jpg
+4. flickr https://live.staticflickr.com/65535/53203408219_791bf4e46d_z.jpg
+5. flickr https://live.staticflickr.com/65535/53203440700_0af7e5809d_z.jpg
+6. flickr https://live.staticflickr.com/65535/53203408254_73a6e65f1d_z.jpg
+7. flickr https://live.staticflickr.com/65535/53203104561_e46fa5d72b_z.jpg
+8. flickr https://live.staticflickr.com/65535/53203441775_c8efd4a8b5_z.jpg
+9. flickr https://live.staticflickr.com/65535/53203441390_15e45cc00d_z.jpg
+10. flickr https://live.staticflickr.com/65535/53203440845_53c05e950c_z.jpg
+11. flickr https://live.staticflickr.com/65535/53203407874_79e729ac1e_z.jpg
+12. flickr https://live.staticflickr.com/65535/53203441640_5e35f2b163_z.jpg
+
+## q_sig: traffic signal Hyderabad
+1. flickr https://live.staticflickr.com/8153/7661320016_89b786025e_z.jpg
+2. flickr https://live.staticflickr.com/7148/6685104437_daccca3cef_z.jpg
+3. flickr https://live.staticflickr.com/2753/4116075259_0d5823c789_z.jpg
+4. flickr https://live.staticflickr.com/671/23166141471_6bb7d335d6_z.jpg
+5. flickr https://live.staticflickr.com/2530/3956008279_bed6a89294_z.jpg
+6. flickr https://live.staticflickr.com/4083/5184417857_8dc0597254_z.jpg
+7. flickr https://live.staticflickr.com/627/22736039397_c8451e4060_z.jpg
+8. flickr https://live.staticflickr.com/65535/23806266432_9595b45c2b_z.jpg
+9. flickr https://live.staticflickr.com/7272/27020014266_7baa518df8_z.jpg
+10. flickr https://live.staticflickr.com/1549/25916834334_6db92d4d0b_z.jpg
+11. flickr https://live.staticflickr.com/65535/14496205772_2061c7e107_z.jpg
+12. flickr https://live.staticflickr.com/5668/22451753994_8dfaf812c4_z.jpg
+
+## p_rubber: rubber speed bump black yellow bolts
+1. flickr https://live.staticflickr.com/65535/30408927500_f4e599d240_z.jpg
+2. flickr https://live.staticflickr.com/65535/51866018760_d4ec84d1f8_z.jpg
+3. flickr https://live.staticflickr.com/5771/30797631416_2d2fef1dbf_z.jpg
+4. flickr https://live.staticflickr.com/65535/51864948530_434daeb63a_z.jpg
+5. flickr https://live.staticflickr.com/966/27196251657_e585c26e39_z.jpg
+6. flickr https://live.staticflickr.com/65535/51865333251_5267a612c8_z.jpg
+7. flickr https://live.staticflickr.com/65535/54405136200_fee077d0ac_z.jpg
+
+## q_sign2: cat:Road signs in Telangana
+
+
+## q_sign3: cat:Road signs in India
+
+
+## t_tulsi: tulsi brindavanam planter Ocimum tenuiflorum
+
+
+## r_lane: Hyderabad old city lane
+1. flickr https://live.staticflickr.com/2573/3807385877_b414116c32_z.jpg
+2. flickr https://live.staticflickr.com/3627/3406416094_b2af502379_z.jpg
+3. flickr https://live.staticflickr.com/65535/28750503495_b19bb37f2a_z.jpg
+4. flickr https://live.staticflickr.com/3362/3413143202_2d2510929f_z.jpg
+5. flickr https://live.staticflickr.com/7043/6896867445_af67495ec3_z.jpg
+6. flickr https://live.staticflickr.com/8538/28754024406_3b3326a614_z.jpg
+7. flickr https://live.staticflickr.com/65535/22465449934_c2bd6e79eb_z.jpg
+8. flickr https://live.staticflickr.com/5441/30914793030_70f3db068c_z.jpg
+
+## p_divider: Hyderabad road divider median plants
+
+
+## t_hib: Hibiscus rosa-sinensis plant red flowers shrub
+1. flickr https://live.staticflickr.com/757/22635469890_8800022a03_z.jpg
+2. flickr https://live.staticflickr.com/3026/2594442541_f8ea039d74_z.jpg
+3. flickr https://live.staticflickr.com/5646/22797448276_ccc63dcc48_z.jpg
+4. flickr https://live.staticflickr.com/2535/5757765745_b2311c281c_z.jpg
+5. flickr https://live.staticflickr.com/5067/5836086040_158ee30c5f_z.jpg
+6. flickr https://live.staticflickr.com/3390/5835537041_da8bff66c5_z.jpg
+7. flickr https://live.staticflickr.com/5229/5835537791_c9fca1180b_z.jpg
+8. flickr https://live.staticflickr.com/5250/5251882452_ee822561d9_z.jpg
+9. flickr https://live.staticflickr.com/5102/14119043115_c8cba42a09_z.jpg
+10. flickr https://live.staticflickr.com/5516/11131326293_9d83f0cb28_z.jpg
+11. flickr https://live.staticflickr.com/5490/9183675769_7d66a5cdc8_z.jpg
+12. flickr https://live.staticflickr.com/3859/14893097225_2b5f6d10c1_z.jpg
+
+## p_jersey: concrete barrier New Jersey road India yellow black
+
+
+## t_mari: marigold plants Tagetes erecta garden India
+1. flickr https://live.staticflickr.com/140/405633315_e07c701ab5_z.jpg
+2. flickr https://live.staticflickr.com/174/421512751_02d36f2da0_z.jpg
+3. flickr https://live.staticflickr.com/167/405632987_9479f22d42_z.jpg
+4. flickr https://live.staticflickr.com/4417/35714109133_39262df7c5_z.jpg
+5. flickr https://live.staticflickr.com/4424/36385928271_b20aa6cd13_z.jpg
+6. flickr https://live.staticflickr.com/123/420117891_a87fb26618_z.jpg
+7. flickr https://live.staticflickr.com/186/420116693_8469d441f9_z.jpg
+8. flickr https://live.staticflickr.com/789/40282761234_b08bd6b332_z.jpg
+9. flickr https://live.staticflickr.com/8853/17497363286_1941c9d8ed_z.jpg
+10. flickr https://live.staticflickr.com/65535/52400149080_0c0f19d5b8_z.jpg
+11. flickr https://live.staticflickr.com/65535/52400213603_a1b26ac298_z.jpg
+12. flickr https://live.staticflickr.com/65535/54367623574_1d06ace296_z.jpg
+
+## q_sign: road sign Telugu Hyderabad
+1. flickr https://live.staticflickr.com/65535/23077543962_e52dbfab0c_z.jpg
+2. flickr https://live.staticflickr.com/65535/22700847839_d27c2c9ea8_z.jpg
+3. flickr https://live.staticflickr.com/65535/52642313663_3dca934043_z.jpg
+4. flickr https://live.staticflickr.com/65535/23091028795_da0fc629bc_z.jpg
+5. flickr https://live.staticflickr.com/65535/22472093483_c56287bf3d_z.jpg
+6. flickr https://live.staticflickr.com/760/22674878718_188b7b973b_z.jpg
+7. flickr https://live.staticflickr.com/65535/22657929847_5a1d68edf3_z.jpg
+8. flickr https://live.staticflickr.com/3887/14888657835_0b13361190_z.jpg
+9. flickr https://live.staticflickr.com/769/22474429743_5f970fbaa7_z.jpg
+10. flickr https://live.staticflickr.com/65535/52642490313_06e917114f_z.jpg
+11. flickr https://live.staticflickr.com/5821/22671459427_67ddeea4b3_z.jpg
+12. flickr https://live.staticflickr.com/65535/23102326771_b3b8a993ca_z.jpg
+
+## t_rose: rose bush garden red roses plant
+1. flickr https://live.staticflickr.com/8541/29947042505_1e6c945c27_z.jpg
+2. flickr https://live.staticflickr.com/4404/36190719012_dd34bf36e3_z.jpg
+3. flickr https://live.staticflickr.com/2874/34038875672_fca6ef78f4_z.jpg
+4. flickr https://live.staticflickr.com/2936/34236023805_5ee04c0a1b_z.jpg
+5. flickr https://live.staticflickr.com/2900/34079172272_bae4a035f0_z.jpg
+6. flickr https://live.staticflickr.com/4275/34571351380_cb40c44f38_z.jpg
+7. flickr https://live.staticflickr.com/597/20987340621_8d7a7a79b1_z.jpg
+8. flickr https://live.staticflickr.com/8382/29448958281_9746fdb021_z.jpg
+9. flickr https://live.staticflickr.com/1545/26126555231_c207115cc0_z.jpg
+10. flickr https://live.staticflickr.com/7304/28065324365_a8e317fd84_z.jpg
+11. flickr https://live.staticflickr.com/8429/29077875984_bdd1840320_z.jpg
+12. flickr https://live.staticflickr.com/7687/27757737632_941a26fb6d_z.jpg
+
+## t_weeds: roadside weeds India Parthenium dry grass
+
+
+## p_rail: road median steel railing India
+1. flickr https://live.staticflickr.com/65535/54386769492_976ffe6cd9_z.jpg
+
+## t_grass: grass tuft clump roadside India
+
+
+## q_gantry: Hyderabad overhead direction sign board gantry
+1. https://in.pinterest.com/pin/288793394860843057/ https://ts2.mm.bing.net/th?id=OIP.7IrJMGZmyQZaalL-laIdNwHaE5&pid=15.1
+2. https://youthincmag.com/18-breathtakingly-beautiful-places-to-visit-in-hyderabad https://ts3.mm.bing.net/th?id=OIP.bRvcUGccKQxP7A0WsmZQxQHaFD&pid=15.1
+3. https://www.savaari.com/blog/things-to-do-in-hyderabad/ https://ts4.mm.bing.net/th?id=OIP.Q2mDbXc6b1t1A-dD-Ym3ggHaE7&pid=15.1
+4. https://www.treebo.com/blog/historical-places-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.sSsEJXkWWIolBEx8I6EXLQHaEy&pid=15.1
+5. http://www.cntraveller.in/story/hyderabad-see-do/ https://ts2.mm.bing.net/th?id=OIP.7RgG8E58PfgB0UVU-R1tRwHaE8&pid=15.1
+6. https://www.trawell.in/blog/places-to-visit-in-september-in-india https://ts3.mm.bing.net/th?id=OIP.Nu_jxLNvGDtJw2zIf6LJMwHaEK&pid=15.1
+7. https://www.holidify.com/collections/historical-places-in-hyderabad https://ts1.mm.bing.net/th?id=OIP.yAZ8bRzv4vSLc0NEe1ThzQHaE8&pid=15.1
+8. https://www.holidify.com/collections/temples-in-hyderabad https://ts4.mm.bing.net/th?id=OIP.LWkAQ6x_eRG-NWCLTluliAHaE8&pid=15.1
+9. https://www.pexels.com/search/hyderabad charminar/ https://ts2.mm.bing.net/th?id=OIP.3QJFF7ZATWM6zwrHnoF6VAHaE8&pid=15.1
+10. https://www.agoda.com/travel-guides/india/eid-ul-fitr-in-india-embracing-the-spiritual-and-cultural-richness/ https://ts2.mm.bing.net/th?id=OIP.ePtBjty3gj-PtZRTMBGgNwHaE8&pid=15.1
+11. https://traveltoday.in/tourist-places-to-visit-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.lNRxg-bLqsaplddzre_uegHaKc&pid=15.1
+12. https://www.pinterest.com/pin/481111172667958285/ https://ts1.mm.bing.net/th?id=OIP.j0R6HwYah8_JFp_3k77lgQHaG1&pid=15.1
+
+## q_stop: India stop sign Telugu ఆగుము road
+1. http://mediaindia.eu/freestyle/four-facts-about-the-indian-national-flag/ https://ts2.mm.bing.net/th?id=OIP.mRUzOSunwLfoFcXNe64BQAHaFd&pid=15.1
+2. https://wallpapercave.com/india-flag-wallpaper-2015 https://ts2.mm.bing.net/th?id=OIP.74gqPildOXtK1vClNEFtQQHaFj&pid=15.1
+3. https://travel2next.com/landmarks-india/ https://ts3.mm.bing.net/th?id=OIP.mqxiW-F4_trZnR0WbtCIQQHaE8&pid=15.1
+4. https://www.tourispo.com/sights-landmarks/india https://ts3.mm.bing.net/th?id=OIP.8bEBpxBGxnMU-k5r78YwBgHaEK&pid=15.1
+5. https://www.tusktravel.com/blog/most-famous-landmarks-in-india-to-visit/ https://ts1.mm.bing.net/th?id=OIP.EszUo98WoVlthRMEU8g9rgHaE7&pid=15.1
+6. http://culturalsindia.blogspot.com/2011/09/taj-mahal.html https://ts1.mm.bing.net/th?id=OIP.Fc6Egof9jyaJaJZTXGRaBQHaFj&pid=15.1
+7. https://worldtourismtravels.blogspot.com/2011/05/historical-buildings-in-taj-mahal-india.html https://ts4.mm.bing.net/th?id=OIP.A6qGPiKrnJXlLFw9PdvTeQHaFj&pid=15.1
+8. https://go.celebritypair.com/my-incredible-india-vacation-a-journey-through-culture-history-and-natural-beauty/ https://ts3.mm.bing.net/th?id=OIP.wU-f6J8KO3SkxAvVCnCgBQHaC6&pid=15.1
+
+## q_street: Hyderabad street name board Telugu
+1. flickr https://live.staticflickr.com/65535/23077543962_e52dbfab0c_z.jpg
+2. https://in.pinterest.com/pin/288793394860843057/ https://ts2.mm.bing.net/th?id=OIP.7IrJMGZmyQZaalL-laIdNwHaE5&pid=15.1
+3. flickr https://live.staticflickr.com/65535/22700847839_d27c2c9ea8_z.jpg
+4. https://youthincmag.com/18-breathtakingly-beautiful-places-to-visit-in-hyderabad https://ts3.mm.bing.net/th?id=OIP.bRvcUGccKQxP7A0WsmZQxQHaFD&pid=15.1
+5. flickr https://live.staticflickr.com/65535/52642313663_3dca934043_z.jpg
+6. https://www.savaari.com/blog/things-to-do-in-hyderabad/ https://ts4.mm.bing.net/th?id=OIP.Q2mDbXc6b1t1A-dD-Ym3ggHaE7&pid=15.1
+7. flickr https://live.staticflickr.com/65535/23091028795_da0fc629bc_z.jpg
+8. https://www.treebo.com/blog/historical-places-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.sSsEJXkWWIolBEx8I6EXLQHaEy&pid=15.1
+9. flickr https://live.staticflickr.com/65535/22472093483_c56287bf3d_z.jpg
+10. http://www.cntraveller.in/story/hyderabad-see-do/ https://ts2.mm.bing.net/th?id=OIP.7RgG8E58PfgB0UVU-R1tRwHaE8&pid=15.1
+11. flickr https://live.staticflickr.com/760/22674878718_188b7b973b_z.jpg
+12. https://www.trawell.in/blog/places-to-visit-in-september-in-india https://ts3.mm.bing.net/th?id=OIP.Nu_jxLNvGDtJw2zIf6LJMwHaEK&pid=15.1
+
+## p_plastic: water filled plastic traffic barrier red white
+1. flickr https://live.staticflickr.com/3736/12779241634_7615dbea86_z.jpg
+2. flickr https://live.staticflickr.com/3832/12797181573_eda4140138_z.jpg
+3. flickr https://live.staticflickr.com/3766/12788640115_8742e8bb4e_z.jpg
+4. flickr https://live.staticflickr.com/7334/12661868345_51fd4890b4_z.jpg
+
+## t_jas: Jasminum sambac plant flowers
+1. flickr https://live.staticflickr.com/385/19807732598_28683895cc_z.jpg
+2. flickr https://live.staticflickr.com/3421/3258469611_f2d31284f3_z.jpg
+3. flickr https://live.staticflickr.com/3205/3015432687_f94dc66234_z.jpg
+4. flickr https://live.staticflickr.com/5608/15528720212_8f90cfe5b7_z.jpg
+5. flickr https://live.staticflickr.com/3014/2746209659_3ac959790d_z.jpg
+6. flickr https://live.staticflickr.com/1454/24603889570_53a48131a8_z.jpg
+7. flickr https://live.staticflickr.com/7129/13284315575_03ff6d01e5_z.jpg
+8. flickr https://live.staticflickr.com/1670/25048630834_afbd2d984c_z.jpg
+9. flickr https://live.staticflickr.com/8185/8438152330_3a05d55a0a_z.jpg
+10. flickr https://live.staticflickr.com/8795/17089194075_5de9c94853_z.jpg
+11. flickr https://live.staticflickr.com/8074/8378932505_f3015f9996_z.jpg
+12. flickr https://live.staticflickr.com/4043/4244076325_c9ecdfe1f2_z.jpg
+
+## t_lawn: lawn grass close up blades
+1. flickr https://live.staticflickr.com/1430/5106738325_323c58682f_z.jpg
+2. flickr https://live.staticflickr.com/4129/4983407295_1217a4939c_z.jpg
+3. flickr https://live.staticflickr.com/8695/16542675304_908813ac2c_z.jpg
+4. flickr https://live.staticflickr.com/4014/4525869478_0d82d71979_z.jpg
+5. flickr https://live.staticflickr.com/8613/15682550317_0e2b0f567e_z.jpg
+6. flickr https://live.staticflickr.com/2837/9511031123_cb8e4f84b2_z.jpg
+7. flickr https://live.staticflickr.com/6162/6196243215_e7c1992729_z.jpg
+8. flickr https://live.staticflickr.com/5596/14091450117_e8ff5bdffd_z.jpg
+9. flickr https://live.staticflickr.com/65535/33752753888_f142743946_z.jpg
+10. flickr https://live.staticflickr.com/7396/8947632371_828ce447ee_z.jpg
+11. flickr https://live.staticflickr.com/7428/9527129429_b339336f3c_z.jpg
+12. flickr https://live.staticflickr.com/7459/11621636855_2aa906c896_z.jpg
+
+## p_wbeam: W-beam crash barrier highway India
+
+
+## r_mud: muddy village road India
+1. flickr https://live.staticflickr.com/65535/54459340428_b3cf64d99b_z.jpg
+2. flickr https://live.staticflickr.com/2039/2288217123_6c92e168c3_z.jpg
+3. flickr https://live.staticflickr.com/26/59850684_ef2dff3744_z.jpg
+4. flickr https://live.staticflickr.com/4148/4993657367_3797cd112e_z.jpg
+5. flickr https://live.staticflickr.com/7224/7141606685_3524e57448_z.jpg
+6. flickr https://live.staticflickr.com/3187/2326483179_1f09f8831e_z.jpg
+7. flickr https://live.staticflickr.com/5046/5300895049_59f27702fe_z.jpg
+8. flickr https://live.staticflickr.com/2758/4400972685_89953312a8_z.jpg
+
+## q_div: diversion board road work India yellow
+1. https://birdsnews.com/chickens-too-cold/ https://ts2.mm.bing.net/th?id=OIP.WceWhYbfqYIW3CsGFQxaDgHaHa&pid=15.1
+
+## q_km: kilometre stone Telangana highway milestone Telugu
+1. https://wallpapertag.com/space-and-planets-wallpapers https://ts2.mm.bing.net/th?id=OIF.vYHrlgkSBSOA8BryEZYEEA&pid=15.1
+2. https://wallpapertag.com/space-and-planets-wallpapers https://ts4.mm.bing.net/th?id=OIF.%2b%2f%2fDCrrfx%2fmgbjOBxVflFQ&pid=15.1
+3. https://wallpapercave.com/download/4k-oled-space-wallpapers-wp14437838 https://ts3.mm.bing.net/th?id=OIF.urFprmXedRyLHbZLjbPvGQ&pid=15.1
+4. https://wallpapertag.com/500x500-wallpapers https://ts2.mm.bing.net/th?id=OIF.cVoX0BIegFRRiLhu1QxGPw&pid=15.1
+5. https://wallpapertag.com/space-and-planets-wallpapers https://ts3.mm.bing.net/th?id=OIF.3y5Rs1rzzg0nR8OxuOTJGg&pid=15.1
+6. https://wallpapersafari.com/w/OiYz5AL https://ts1.mm.bing.net/th?id=OIF.m4NybDU0BwSK%2fb204149Qw&pid=15.1
+7. https://likeapic.com/en/wallpaper/astronaut-and-shuttle-in-space-9108/1752x2800/ https://ts1.mm.bing.net/th?id=OIF.mqdMR9f%2baySgmYtqDz2bwQ&pid=15.1
+8. https://wallpapertag.com/space-orange-wallpapers https://ts4.mm.bing.net/th?id=OIF.yRLTqsqrGQfXAa27cFs7mA&pid=15.1
+
+## q_bus: Hyderabad bus stop sign board TSRTC
+1. https://in.pinterest.com/pin/288793394860843057/ https://ts2.mm.bing.net/th?id=OIP.7IrJMGZmyQZaalL-laIdNwHaE5&pid=15.1
+2. https://youthincmag.com/18-breathtakingly-beautiful-places-to-visit-in-hyderabad https://ts3.mm.bing.net/th?id=OIP.bRvcUGccKQxP7A0WsmZQxQHaFD&pid=15.1
+3. https://www.savaari.com/blog/things-to-do-in-hyderabad/ https://ts4.mm.bing.net/th?id=OIP.Q2mDbXc6b1t1A-dD-Ym3ggHaE7&pid=15.1
+4. https://www.treebo.com/blog/historical-places-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.sSsEJXkWWIolBEx8I6EXLQHaEy&pid=15.1
+5. http://www.cntraveller.in/story/hyderabad-see-do/ https://ts2.mm.bing.net/th?id=OIP.7RgG8E58PfgB0UVU-R1tRwHaE8&pid=15.1
+6. https://www.trawell.in/blog/places-to-visit-in-september-in-india https://ts3.mm.bing.net/th?id=OIP.Nu_jxLNvGDtJw2zIf6LJMwHaEK&pid=15.1
+7. https://www.holidify.com/collections/historical-places-in-hyderabad https://ts1.mm.bing.net/th?id=OIP.yAZ8bRzv4vSLc0NEe1ThzQHaE8&pid=15.1
+8. https://www.holidify.com/collections/temples-in-hyderabad https://ts4.mm.bing.net/th?id=OIP.LWkAQ6x_eRG-NWCLTluliAHaE8&pid=15.1
+
+## t_planter: concrete street planter India road plants
+
+
+## t_hydst: Hyderabad street trees median plants
+
+
+## t_pot: terracotta pot plant India nursery
+1. flickr https://live.staticflickr.com/8470/8117052362_14815bce16_z.jpg
+2. flickr https://live.staticflickr.com/65535/54045409811_ef891e7e9e_z.jpg
+
+## q_goslow: go slow sign board India road
+1. flickr https://live.staticflickr.com/1965/30403795057_0c9359959c_z.jpg
+2. https://www.ntrrg.dev/es/blog/go-golang/ https://ts4.mm.bing.net/th?id=OIP.-TiQe6wV1JnOoEvgvH_hOAHaGi&pid=15.1
+3. flickr https://live.staticflickr.com/65535/48517221887_ac0658c464_z.jpg
+4. https://zh.wikipedia.org/zh-hk/Go https://ts3.mm.bing.net/th?id=OIP.U3ufAOkxVcQhhvqr0vOjkwAAAA&pid=15.1
+5. flickr https://live.staticflickr.com/65535/51046500223_1d0c005a12_z.jpg
+6. https://www.vecteezy.com/png/12697296-3d-golang-programming-language-logo https://ts4.mm.bing.net/th?id=OIP.t3RUiobgTR3_SbYMuB5oXgHaHa&pid=15.1
+7. flickr https://live.staticflickr.com/7905/46445304615_a5c7a78529_z.jpg
+8. https://www.letras.mus.br/go-diego-go/go-diego-go-abertura/ https://ts2.mm.bing.net/th?id=OIP.d-DtccDVyT6vfj1Td3onYQHaJ4&pid=15.1
+
+## t_pots: painted flower pots row India house
+1. flickr https://live.staticflickr.com/65535/52697879268_e77629140f_z.jpg
+2. flickr https://live.staticflickr.com/3696/13893579706_e2571ae698_z.jpg
+3. flickr https://live.staticflickr.com/7363/13905874232_1b86b440ce_z.jpg
+4. flickr https://live.staticflickr.com/7010/13923270401_fe883c3a88_z.jpg
+5. flickr https://live.staticflickr.com/7268/13951330814_5a15d68e77_z.jpg
+6. flickr https://live.staticflickr.com/3747/13874283535_914c06838e_z.jpg
+7. flickr https://live.staticflickr.com/2643/4020642138_deab23ff1e_z.jpg
+8. flickr https://live.staticflickr.com/7377/14061840025_4c6886fcca_z.jpg
+9. flickr https://live.staticflickr.com/140/367472035_2076f1d917_z.jpg
+10. flickr https://live.staticflickr.com/7001/13908898306_60ca25d36e_z.jpg
+11. flickr https://live.staticflickr.com/5109/13889172681_69c44ef108_z.jpg
+12. flickr https://live.staticflickr.com/5145/14021080023_9c55e56562_z.jpg
+
+## p_bridge: bridge concrete railing parapet India
+1. flickr https://live.staticflickr.com/2173/4507129375_79ae36f076_z.jpg
+2. flickr https://live.staticflickr.com/4146/4954397745_706f98a479_z.jpg
+3. flickr https://live.staticflickr.com/4217/35629696815_0fe55a78f9_z.jpg
+4. flickr https://live.staticflickr.com/4074/4954392147_baccd54b3b_z.jpg
+5. flickr https://live.staticflickr.com/4108/4954996016_3ee2d39f9f_z.jpg
+6. flickr https://live.staticflickr.com/7112/7644000368_4023d9aee0_z.jpg
+7. flickr https://live.staticflickr.com/2666/4118452635_3232a59848_z.jpg
+8. flickr https://live.staticflickr.com/8293/7643992838_1ae99a13ce_z.jpg
+
+## q_np: no parking board Telugu Hyderabad traffic police
+1. flickr https://live.staticflickr.com/777/22830773455_948f908906_z.jpg
+2. https://www.dreamstime.com/stock-photo-no-parking-sign-very-old-brick-wall-tooting-london-uk-warning-motorists-prohibiting-access-road-image52883331 https://ts1.mm.bing.net/th?id=OIP.5LaBdv4Frd0pu1tuejMgAgHaKk&pid=15.1
+3. https://www.memegenerator.es/meme/31859838 https://ts4.mm.bing.net/th?id=OIP.Cq2mOD2qzBF3_99WQMez7gAAAA&pid=15.1
+4. https://www.youtube.com/watch?v=z7LSmXrq7z8 https://ts2.mm.bing.net/th?id=OIP.I0J4mUCDrCHdNwyMuGO3WgHaFj&pid=15.1
+5. https://www.youtube.com/watch?v=GLGNcaop0gE https://ts3.mm.bing.net/th?id=OIP.pA2RZg9yYo8_EC0sJoattwHaFj&pid=15.1
+6. https://www.pinterest.com/pin/208150813998292177/ https://ts3.mm.bing.net/th?id=OIP.sBklSp_E4PPji7UaZirXpwHaFu&pid=15.1
+7. https://www.publicdomainpictures.net/en/view-image.php?image=39308&picture=no-sign https://ts2.mm.bing.net/th?id=OIP.yg1VrGgskVr0KJnFQL1f_QHaHa&pid=15.1
+8. https://www.publicdomainpictures.net/en/view-image.php?image=278431&picture=just-say-no https://ts4.mm.bing.net/th?id=OIP.rAms3gebbwt26-yow_tNAAHaHa&pid=15.1
+
+## q_warn: India school ahead speed breaker road sign board
+1. flickr https://live.staticflickr.com/65535/55040293680_33a5588caa_z.jpg
+2. http://mediaindia.eu/freestyle/four-facts-about-the-indian-national-flag/ https://ts2.mm.bing.net/th?id=OIP.mRUzOSunwLfoFcXNe64BQAHaFd&pid=15.1
+3. https://wallpapercave.com/india-flag-wallpaper-2015 https://ts2.mm.bing.net/th?id=OIP.74gqPildOXtK1vClNEFtQQHaFj&pid=15.1
+4. https://travel2next.com/landmarks-india/ https://ts3.mm.bing.net/th?id=OIP.mqxiW-F4_trZnR0WbtCIQQHaE8&pid=15.1
+5. https://www.tourispo.com/sights-landmarks/india https://ts3.mm.bing.net/th?id=OIP.8bEBpxBGxnMU-k5r78YwBgHaEK&pid=15.1
+6. https://www.tusktravel.com/blog/most-famous-landmarks-in-india-to-visit/ https://ts1.mm.bing.net/th?id=OIP.EszUo98WoVlthRMEU8g9rgHaE7&pid=15.1
+7. http://culturalsindia.blogspot.com/2011/09/taj-mahal.html https://ts1.mm.bing.net/th?id=OIP.Fc6Egof9jyaJaJZTXGRaBQHaFj&pid=15.1
+8. https://worldtourismtravels.blogspot.com/2011/05/historical-buildings-in-taj-mahal-india.html https://ts4.mm.bing.net/th?id=OIP.A6qGPiKrnJXlLFw9PdvTeQHaFj&pid=15.1
+9. https://go.celebritypair.com/my-incredible-india-vacation-a-journey-through-culture-history-and-natural-beauty/ https://ts3.mm.bing.net/th?id=OIP.wU-f6J8KO3SkxAvVCnCgBQHaC6&pid=15.1
+10. http://wallpapercave.com/indian-flag-mobile-3dwallpaper-2017 https://ts1.mm.bing.net/th?id=OIP.tRUPZ88X7MbWtancNMsk5gHaEo&pid=15.1
+11. https://www.vecteezy.com/vector-art/23022032-india-map-with-city-names https://ts2.mm.bing.net/th?id=OIP.q0ZkuxpDMQI0SIn_XPe8XgHaHa&pid=15.1
+12. https://upsccolorfullnotes.com/neighbouring-countries-of-india-on-map/ https://ts3.mm.bing.net/th?id=OIP.lZytAEvk-Vi3OXwBW5BUqQHaIr&pid=15.1
+
+## r_curve: ghat road curve India
+1. flickr https://live.staticflickr.com/3291/2705995000_fd268af19b_z.jpg
+2. flickr https://live.staticflickr.com/8282/7733254004_f6cc7a405b_z.jpg
+3. flickr https://live.staticflickr.com/3/4397956_46655c68c4_z.jpg
+4. flickr https://live.staticflickr.com/4672/38840812995_b1102190b6_z.jpg
+5. flickr https://live.staticflickr.com/1956/30009042657_d8c56f5fcb_z.jpg
+6. flickr https://live.staticflickr.com/3786/9765777823_a1bcf3e93a_z.jpg
+7. flickr https://live.staticflickr.com/3764/9765782393_3b79ed2891_z.jpg
+8. flickr https://live.staticflickr.com/3868/15104439905_d0747aa4b8_z.jpg
+
+## p_drain: open drain India street stone lined
+1. flickr https://live.staticflickr.com/7854/46560427761_0210be92af_z.jpg
+2. flickr https://live.staticflickr.com/4749/39550049145_eff354dd08_z.jpg
+3. flickr https://live.staticflickr.com/65535/39426706315_c2645ea364_z.jpg
+4. flickr https://live.staticflickr.com/65535/14858533552_bf9142dfc4_z.jpg
+5. flickr https://live.staticflickr.com/65535/28167978244_d19436217f_z.jpg
+6. flickr https://live.staticflickr.com/3880/14668568989_407224bf25_z.jpg
+7. flickr https://live.staticflickr.com/3759/9223954717_c6fd623905_z.jpg
+8. flickr https://live.staticflickr.com/65535/14668605758_af75732685_z.jpg
+
+## p_drain2: covered drain concrete slabs India street
+1. flickr https://live.staticflickr.com/65535/15860771765_fcf32ba97c_z.jpg
+2. flickr https://live.staticflickr.com/7902/47100763341_30884923d1_z.jpg
+3. flickr https://live.staticflickr.com/7890/33225771718_fb684da77d_z.jpg
+4. flickr https://live.staticflickr.com/7844/46377241114_85d76b47ae_z.jpg
+5. flickr https://live.staticflickr.com/4016/4547769815_64d7547512_z.jpg
+6. flickr https://live.staticflickr.com/4069/4547774817_433009ff2d_z.jpg
+7. flickr https://live.staticflickr.com/4060/4548417418_f617b8acd3_z.jpg
+
+## r_tj: zebra crossing India road junction
+1. flickr https://live.staticflickr.com/432/31534594295_4dc451a49d_z.jpg
+
+## p_inlet: kerb inlet storm drain grating road
+1. flickr https://live.staticflickr.com/3719/10530440103_c6bebdf44c_z.jpg
+
+## t_banyan: cat:Ficus benghalensis
+
+
+## q_messy: Hyderabad electric pole tangled cables
+1. https://in.pinterest.com/pin/288793394860843057/ https://ts2.mm.bing.net/th?id=OIP.7IrJMGZmyQZaalL-laIdNwHaE5&pid=15.1
+2. https://youthincmag.com/18-breathtakingly-beautiful-places-to-visit-in-hyderabad https://ts3.mm.bing.net/th?id=OIP.bRvcUGccKQxP7A0WsmZQxQHaFD&pid=15.1
+3. https://www.savaari.com/blog/things-to-do-in-hyderabad/ https://ts4.mm.bing.net/th?id=OIP.Q2mDbXc6b1t1A-dD-Ym3ggHaE7&pid=15.1
+4. https://www.treebo.com/blog/historical-places-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.sSsEJXkWWIolBEx8I6EXLQHaEy&pid=15.1
+5. http://www.cntraveller.in/story/hyderabad-see-do/ https://ts2.mm.bing.net/th?id=OIP.7RgG8E58PfgB0UVU-R1tRwHaE8&pid=15.1
+6. https://www.trawell.in/blog/places-to-visit-in-september-in-india https://ts3.mm.bing.net/th?id=OIP.Nu_jxLNvGDtJw2zIf6LJMwHaEK&pid=15.1
+7. https://www.holidify.com/collections/historical-places-in-hyderabad https://ts1.mm.bing.net/th?id=OIP.yAZ8bRzv4vSLc0NEe1ThzQHaE8&pid=15.1
+8. https://www.holidify.com/collections/temples-in-hyderabad https://ts4.mm.bing.net/th?id=OIP.LWkAQ6x_eRG-NWCLTluliAHaE8&pid=15.1
+9. https://www.pexels.com/search/hyderabad charminar/ https://ts2.mm.bing.net/th?id=OIP.3QJFF7ZATWM6zwrHnoF6VAHaE8&pid=15.1
+10. https://www.agoda.com/travel-guides/india/eid-ul-fitr-in-india-embracing-the-spiritual-and-cultural-richness/ https://ts2.mm.bing.net/th?id=OIP.ePtBjty3gj-PtZRTMBGgNwHaE8&pid=15.1
+11. https://traveltoday.in/tourist-places-to-visit-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.lNRxg-bLqsaplddzre_uegHaKc&pid=15.1
+12. https://www.pinterest.com/pin/481111172667958285/ https://ts1.mm.bing.net/th?id=OIP.j0R6HwYah8_JFp_3k77lgQHaG1&pid=15.1
+
+## p_manhole: manhole cover India
+1. flickr https://live.staticflickr.com/4002/4681017996_61ef151c72_z.jpg
+2. flickr https://live.staticflickr.com/5333/8807550542_2d321bbf9b_z.jpg
+3. flickr https://live.staticflickr.com/3804/8807549380_40e8ac6278_z.jpg
+4. flickr https://live.staticflickr.com/2872/8796969239_2719b3e403_z.jpg
+5. flickr https://live.staticflickr.com/3829/8807552124_b59f714256_z.jpg
+6. flickr https://live.staticflickr.com/5449/8796970259_e9ce4eed79_z.jpg
+7. flickr https://live.staticflickr.com/7340/8796968931_2c9135a3b9_z.jpg
+8. flickr https://live.staticflickr.com/3680/8796969979_fc801f2e9d_z.jpg
+
+## q_trans: distribution transformer double pole structure India street
+1. https://www.marketing91.com/distribution-network/ https://ts2.mm.bing.net/th?id=OIP.kTGwCbncb-XY_gdIJgbfnQHaFN&pid=15.1
+2. https://educationleaves.com/microeconomics/ https://ts1.mm.bing.net/th?id=OIP.nXIdIl-WgpdYgCnbAa3ZOwHaEK&pid=15.1
+3. https://www.laceupsolutions.com/types-of-distribution-strategy-choosing-the-right-approach-for-your-business/ https://ts2.mm.bing.net/th?id=OIP.rUWWE8aXZ2dhsiC4dTFgCwHaHa&pid=15.1
+4. https://articles.connectnigeria.com/how-to-set-up-a-product-distribution-network/ https://ts2.mm.bing.net/th?id=OIP.0Cw8NSm35WIh5ikNDyV5_gHaD3&pid=15.1
+5. https://rdsic.edu.vn/blog/blog-4/channel-of-distribution-vi-cb.html https://ts1.mm.bing.net/th?id=OIP.0HK0_kSHJlZviij91WsQmgHaEK&pid=15.1
+6. https://support.bistrolokschuppen.de/distribution-management-definition-how-it-works-and-advantages/ https://ts1.mm.bing.net/th?id=OIP.W8ATZL_BzNBK9-fOVnDyIQHaHp&pid=15.1
+7. https://hqsoft.com.vn/en/what-is-the-distribution-channel-how-to-manage-the-distribution-channel-efficiently/ https://ts3.mm.bing.net/th?id=OIP.AYr2ceQCdYPyYNYtVid5IQHaEK&pid=15.1
+8. https://www.slideserve.com/erv/three-phase-circuit-classifications-4 https://ts2.mm.bing.net/th?id=OIP.bIMBQgCe4ltTD9Y0UM3M6gHaGV&pid=15.1
+9. https://itsmrverma.blogspot.com/2025/01/understanding-outliers-and-their.html https://ts3.mm.bing.net/th?id=OIP.OgWT_zl_UauLjXxU_0aO5gHaHa&pid=15.1
+10. https://storage.googleapis.com/dywjlumwouiuse/what-is-product-distribution.html https://ts3.mm.bing.net/th?id=OIP.tKFt_E2Y2DArbuZ5sdlsbwHaEK&pid=15.1
+11. https://marxny.com/product-distribution-plan-5-essential-steps-for-developing-a-winning-distribution-plan/ https://ts2.mm.bing.net/th?id=OIP.s6InPSm0Sx9zkpjqIU_ciwHaE8&pid=15.1
+12. https://t-p-w.de/oem-var-and-reseller-channels-know-your-distribution-options/ https://ts4.mm.bing.net/th?id=OIP.T6ZDpvOYR9xRnYeamEShuAHaDX&pid=15.1
+
+## p_mopen: open manhole India road warning
+
+
+## r_pothole: pothole road closeup
+1. flickr https://live.staticflickr.com/1975/45303952341_15f5a34738_z.jpg
+2. flickr https://live.staticflickr.com/65535/55293140383_b22414ce86_z.jpg
+3. flickr https://live.staticflickr.com/4861/44595495640_86cdf57564_z.jpg
+4. flickr https://live.staticflickr.com/4902/32540434438_a451ae59a0_z.jpg
+5. flickr https://live.staticflickr.com/4881/44595495050_8f3f98e8a0_z.jpg
+6. flickr https://live.staticflickr.com/4820/32540434648_393cca9f3f_z.jpg
+7. flickr https://live.staticflickr.com/4860/44595494350_ca13b0bc1e_z.jpg
+8. flickr https://live.staticflickr.com/4902/44595495220_3228d5a9a6_z.jpg
+
+## q_ironpole: old rail pole electric line India stay wire
+1. https://www.seaart.ai/explore/detail/cjjc5094msb35k71hl70 https://ts1.mm.bing.net/th?id=OIP.xFdZ_kkHx8aHgGSnWcBVFgHaNW&pid=15.1
+2. https://mahego.com/?n=from-old-country-bumpkin-to-master-swordsman-beryl-m-m2Zr5wJ9x https://ts2.mm.bing.net/th?id=OIP.kirc9YI6pgvsnYpZTXDEcQHaEJ&pid=15.1
+3. https://www.bigstockphoto.com/image-147651971/stock-photo-old-man-portrait https://ts1.mm.bing.net/th?id=OIP.pwkqv2Y65MGeF4InjR7rMwHaHT&pid=15.1
+4. https://www.dreamstime.com/photos-images/happy-old-lady.html https://ts3.mm.bing.net/th?id=OIP.4ZQE6r6pWBUJMptOv2kBzQHaK3&pid=15.1
+5. https://mrwallpaper.com/old-woman https://ts4.mm.bing.net/th?id=OIP.Cgmpd1SrLpPpbxC7oRs_VgHaLH&pid=15.1
+6. https://pixabay.com/zh/illustrations/ai-generated-woman-old-smile-happy-8044309/ https://ts4.explicit.bing.net/th?id=OIP.tFKY9HUjjfXSjrl8OBqf_QHaLH&pid=15.1
+7. https://www.dreamstime.com/old-wrinkled-lady-portrait-wearing-blue-dress-walking-garden-summertime-image127491251 https://ts1.mm.bing.net/th?id=OIP.f7Pi1VewD7GtH0yEhn-P0QHaE8&pid=15.1
+8. https://www.seaart.ai/explore/detail/clj24094msb65eui22u0 https://ts4.mm.bing.net/th?id=OIP.zqdr0CPb1ac9dL951xlkCwHaNW&pid=15.1
+
+## p_police: police barricade India yellow
+1. flickr https://live.staticflickr.com/65535/54703714420_9214585b29_z.jpg
+2. flickr https://live.staticflickr.com/65535/54704615642_4c75d2fac1_z.jpg
+3. flickr https://live.staticflickr.com/65535/54707358831_efedef0452_z.jpg
+4. flickr https://live.staticflickr.com/65535/54709555628_ae6a5981f2_z.jpg
+5. flickr https://live.staticflickr.com/8671/16165139375_bcea0d5758_z.jpg
+6. flickr https://live.staticflickr.com/65535/49042139023_30999a7f24_z.jpg
+7. flickr https://live.staticflickr.com/65535/52400424834_f7f78c5699_z.jpg
+8. flickr https://live.staticflickr.com/65535/50027450218_4d633ecc3e_z.jpg
+
+## p_work: road work barricade India work in progress
+1. flickr https://live.staticflickr.com/4148/4993657367_3797cd112e_z.jpg
+2. flickr https://live.staticflickr.com/8504/8302698850_edf4c4f6ee_z.jpg
+
+## r_ramp: flyover ramp retaining wall India
+
+
+## q_lamp2: heritage decorative street lamp Charminar
+1. https://www.alamy.com/algeria-illizi-tassili-najjer-national-park-camping-in-the-moul-naga-sand-dunes-in-the-tadrart-mountains-image367646851.html https://ts4.mm.bing.net/th?id=OIP.RPQ6Xu6w4DJ-RYS6qsrEPwHaFb&pid=15.1
+2. https://www.shutterstock.com/search/camping-photo-desert https://ts3.mm.bing.net/th?id=OIP.6o_vP82jOqGRXxtDAtJ2LgHaFB&pid=15.1
+3. https://rift-valley.com/parques-nacionales-africa/argelia/parque-nacional-tassili-najjer-argelia/ https://ts4.mm.bing.net/th?id=OIP.2HrX6M18D_qPOx-P6tOgqwHaE7&pid=15.1
+4. https://queverenelmundo.com/argelia/parque-nacional-tassili-najjer/ https://ts1.explicit.bing.net/th?id=OIP.pzm5RP4G774Z_w-GivWuaQHaFj&pid=15.1
+5. https://www.alamy.com/stock-photo/tassili-plateau.html https://ts3.mm.bing.net/th?id=OIP.TTjk69zQBjnIvF_8NWPB4QHaFb&pid=15.1
+6. https://www.youtube.com/shorts/o70JzUf6SrY https://ts4.mm.bing.net/th?id=OIP.I0Z8XxPaOwyfciiQmJU33AHaFj&pid=15.1
+7. https://www.terramongolia.com/fr/DESTINATIONS/AFRIQUE/ALGERIE/PHOTO/TASSILI-N-AJJER/ https://ts4.mm.bing.net/th?id=OIP.jiND3ILUO639LdZfE9fstwHaEK&pid=15.1
+8. https://www.istockphoto.com/photo/camping-in-the-sand-dunes-in-the-sahara-of-algeria-gm2206963015-624239902 https://ts2.mm.bing.net/th?id=OIP.rKJVqWq7h7Pnrhe9vl8cegHaEK&pid=15.1
+
+## t_banyan: cat:Ficus benghalensis
+
+
+## r_round2: cat:Roundabouts in India
+
+
+## p_boom: boom barrier gate India parking
+1. flickr https://live.staticflickr.com/65535/52212356632_75f8370090_z.jpg
+2. flickr https://live.staticflickr.com/65535/52213373823_fd6b921458_z.jpg
+3. flickr https://live.staticflickr.com/65535/52213063910_0fdd0db4e2_z.jpg
+4. flickr https://live.staticflickr.com/65535/52212849729_f9eb60b324_z.jpg
+5. flickr https://live.staticflickr.com/65535/52212350012_7bfc72e964_z.jpg
+6. flickr https://live.staticflickr.com/65535/52212842414_d09e90de70_z.jpg
+7. flickr https://live.staticflickr.com/65535/52212588518_1f19e6da9d_z.jpg
+8. flickr https://live.staticflickr.com/65535/52211564932_13857049ce_z.jpg
+
+## q_sig2: traffic signal countdown timer India cantilever
+1. https://wallpaperaccess.com/city-traffic https://ts1.mm.bing.net/th?id=OIP.9a5MzlzFrfAtodlQzKsR6QHaLI&pid=15.1
+2. https://www.cgdev.org/project/advancing-global-immunization-gavi-6.0 https://ts3.mm.bing.net/th?id=OIP.CRIebWTsw2zDlp0-25OeFgHaFj&pid=15.1
+3. https://ktla.com/news/california/why-have-traffic-fatalities-increased-in-california-when-more-people-are-leaving-the-state/ https://ts1.mm.bing.net/th?id=OIP.0fw7-3QjqesCuohaBSfXOwHaEK&pid=15.1
+4. https://www.pexels.com/search/traffic/ https://ts4.mm.bing.net/th?id=OIP.8aK7SyX7Pjy-ntbIibSCqgHaEj&pid=15.1
+5. https://pixabay.com/images/search/traffic control/ https://ts2.mm.bing.net/th?id=OIP.tHFN0Ox0U5EYvkUS7RSvNgHaE7&pid=15.1
+6. https://detroitchinatown.org/what-does-a-traffic-camera-look-like/ https://ts2.mm.bing.net/th?id=OIP.eZgZ8wJo3-tfkqdixxJchgHaEK&pid=15.1
+7. https://pixabay.com/photos/car-traffic-city-city-life-road-6810885/ https://ts2.mm.bing.net/th?id=OIP.-fJ9xcibPLpxl8PoojKoUAHaE7&pid=15.1
+8. https://newsinfo.inquirer.net/2153982/mmda-on-permanent-solution-to-traffic-time-to-decongest-metro-manila https://ts1.mm.bing.net/th?id=OIP.NRr7QbyJ7qNGZz_GRfMt4wHaE7&pid=15.1
+9. https://www.rawpixel.com/image/14643846/traffic-the-city-transportation-architecture-automobile https://ts2.mm.bing.net/th?id=OIP.aw3Ok8BUa5SiRj4T-LTQHgHaE8&pid=15.1
+10. https://www.istockphoto.com/photos/road-traffic https://ts1.mm.bing.net/th?id=OIP.Pt6Oje-t26niiiDNrBrvKwHaE8&pid=15.1
+11. https://newsinfo.inquirer.net/1936730/adjusting-mall-hours-to-be-endorsed-to-metro-mayors-to-decongest-roads https://ts2.mm.bing.net/th?id=OIP.f4sMur5oscnHEC99ZhJBnAHaE-&pid=15.1
+12. https://vietnamnet.vn/en/hcmc-still-facing-tense-traffic-state-2068962.html https://ts4.mm.bing.net/th?id=OIP.xhDDP-u_BHb7TUF_t1C9HQHaF0&pid=15.1
+
+## p_cone: traffic cone orange India road
+1. flickr https://live.staticflickr.com/65535/51113283638_3ca27cfedc_z.jpg
+
+## p_drum: traffic drum barrel orange delineator post
+
+
+## r_hydroads: cat:Roads in Hyderabad, India
+
+
+## q_track: Hyderabad metro elevated track rails viaduct
+1. https://in.pinterest.com/pin/288793394860843057/ https://ts2.mm.bing.net/th?id=OIP.7IrJMGZmyQZaalL-laIdNwHaE5&pid=15.1
+2. https://youthincmag.com/18-breathtakingly-beautiful-places-to-visit-in-hyderabad https://ts3.mm.bing.net/th?id=OIP.bRvcUGccKQxP7A0WsmZQxQHaFD&pid=15.1
+3. https://www.savaari.com/blog/things-to-do-in-hyderabad/ https://ts4.mm.bing.net/th?id=OIP.Q2mDbXc6b1t1A-dD-Ym3ggHaE7&pid=15.1
+4. https://www.treebo.com/blog/historical-places-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.sSsEJXkWWIolBEx8I6EXLQHaEy&pid=15.1
+5. http://www.cntraveller.in/story/hyderabad-see-do/ https://ts2.mm.bing.net/th?id=OIP.7RgG8E58PfgB0UVU-R1tRwHaE8&pid=15.1
+6. https://www.trawell.in/blog/places-to-visit-in-september-in-india https://ts3.mm.bing.net/th?id=OIP.Nu_jxLNvGDtJw2zIf6LJMwHaEK&pid=15.1
+7. https://www.holidify.com/collections/historical-places-in-hyderabad https://ts1.mm.bing.net/th?id=OIP.yAZ8bRzv4vSLc0NEe1ThzQHaE8&pid=15.1
+8. https://www.holidify.com/collections/temples-in-hyderabad https://ts4.mm.bing.net/th?id=OIP.LWkAQ6x_eRG-NWCLTluliAHaE8&pid=15.1
+
+## q_fly2: PVNR expressway pillar
+1. flickr https://live.staticflickr.com/3386/3610891688_b1a7612ed7_z.jpg
+2. https://www.tvinsider.com/show/kenny-rogers-live-in-concert/ https://ts1.mm.bing.net/th?id=OIP.CtMC6scYwVGXWekIgkAyvQHaEK&pid=15.1
+3. flickr https://live.staticflickr.com/65535/53196441225_1db625bf75_z.jpg
+
+## t_banyan: cat:Ficus benghalensis
+
+
+## p_zebra: zebra crossing Hyderabad India
+1. http://en.wikipedia.org/wiki/File:Common_zebra_1.jpg https://ts1.mm.bing.net/th?id=OIP.zW6p1tMmK3sVBTM9ZoMJYgHaFj&pid=15.1
+2. https://es.m.wikipedia.org/wiki/Archivo:Beautiful_Zebra_in_South_Africa.JPG https://ts2.mm.bing.net/th?id=OIP.cGnrJSTFGsb5lsQh76uoOgHaGN&pid=15.1
+3. https://www.pexels.com/photo/photo-of-a-zebra-19055366/ https://ts2.mm.bing.net/th?id=OIP.NGorbcqsC-_ppsTlDN0N0gHaFI&pid=15.1
+4. https://unsplash.com/pt-br/s/fotografias/zebra https://ts4.mm.bing.net/th?id=OIP.fW_iKupye5sDsQ5e-WDK6wHaE8&pid=15.1
+5. https://oratorionpaz.org/?n=zebra-3400-waxresin-nastro-termico-450-m-nero-ribbon-c-JrJlDhYIx https://ts3.mm.bing.net/th?id=OIP.742Bn-yhRJgwR8nS98BYlgHaE0&pid=15.1
+6. https://www.pexels.com/search/zebra/ https://ts3.mm.bing.net/th?id=OIP.-dWzm4hXJhYYkGRxJ2oRYQHaE8&pid=15.1
+7. https://pl.postposmo.com/Zebra/ https://ts3.mm.bing.net/th?id=OIP.zZc44KFr0DpUboSsv9kFBAHaE8&pid=15.1
+8. https://pixabay.com/images/search/%20zebra/ https://ts3.mm.bing.net/th?id=OIP.g_Xx5wayxiVgp2NtnaQx7wHaE7&pid=15.1
+
+## q_div: road diversion sign board India
+1. flickr https://live.staticflickr.com/65535/52426884861_54fa3d8cc0_z.jpg
+2. https://wallpapersafari.com/w/gqMpbD https://ts4.mm.bing.net/th?id=OIP.vGr4NsCEG8r4GRxkzu6tSAHaE8&pid=15.1
+3. flickr https://live.staticflickr.com/65535/50397129642_83c3c54d83_z.jpg
+4. https://www.pexels.com/vi-vn/tim-kiem/đường/ https://ts1.mm.bing.net/th?id=OIP.whKUFrTVFQ1bqSKTon8h8AHaE8&pid=15.1
+5. flickr https://live.staticflickr.com/65535/52426380597_a5a9973e94_z.jpg
+6. https://wallpaperaccess.com/green-road https://ts4.mm.bing.net/th?id=OIP.y6wBiFou0pXouOTD1m2dWgHaEo&pid=15.1
+7. flickr https://live.staticflickr.com/65535/52426884776_111e1e3323_z.jpg
+8. https://www.vecteezy.com/free-photos/road-background https://ts3.mm.bing.net/th?id=OIP.xgcubpnO2vU_r0yrQawFggHaEJ&pid=15.1
+
+## r_hwy2: Hyderabad ORR expressway lanes crash barrier
+1. https://in.pinterest.com/pin/288793394860843057/ https://ts2.mm.bing.net/th?id=OIP.7IrJMGZmyQZaalL-laIdNwHaE5&pid=15.1
+2. https://youthincmag.com/18-breathtakingly-beautiful-places-to-visit-in-hyderabad https://ts3.mm.bing.net/th?id=OIP.bRvcUGccKQxP7A0WsmZQxQHaFD&pid=15.1
+3. https://www.savaari.com/blog/things-to-do-in-hyderabad/ https://ts4.mm.bing.net/th?id=OIP.Q2mDbXc6b1t1A-dD-Ym3ggHaE7&pid=15.1
+4. https://www.treebo.com/blog/historical-places-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.sSsEJXkWWIolBEx8I6EXLQHaEy&pid=15.1
+5. http://www.cntraveller.in/story/hyderabad-see-do/ https://ts2.mm.bing.net/th?id=OIP.7RgG8E58PfgB0UVU-R1tRwHaE8&pid=15.1
+6. https://www.trawell.in/blog/places-to-visit-in-september-in-india https://ts3.mm.bing.net/th?id=OIP.Nu_jxLNvGDtJw2zIf6LJMwHaEK&pid=15.1
+7. https://www.holidify.com/collections/historical-places-in-hyderabad https://ts1.mm.bing.net/th?id=OIP.yAZ8bRzv4vSLc0NEe1ThzQHaE8&pid=15.1
+8. https://www.holidify.com/collections/temples-in-hyderabad https://ts4.mm.bing.net/th?id=OIP.LWkAQ6x_eRG-NWCLTluliAHaE8&pid=15.1
+9. https://www.pexels.com/search/hyderabad charminar/ https://ts2.mm.bing.net/th?id=OIP.3QJFF7ZATWM6zwrHnoF6VAHaE8&pid=15.1
+10. https://www.agoda.com/travel-guides/india/eid-ul-fitr-in-india-embracing-the-spiritual-and-cultural-richness/ https://ts2.mm.bing.net/th?id=OIP.ePtBjty3gj-PtZRTMBGgNwHaE8&pid=15.1
+11. https://traveltoday.in/tourist-places-to-visit-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.lNRxg-bLqsaplddzre_uegHaKc&pid=15.1
+12. https://www.pinterest.com/pin/481111172667958285/ https://ts1.mm.bing.net/th?id=OIP.j0R6HwYah8_JFp_3k77lgQHaG1&pid=15.1
+
+## q_portal: Hyderabad metro portal pier frame road
+1. https://in.pinterest.com/pin/288793394860843057/ https://ts2.mm.bing.net/th?id=OIP.7IrJMGZmyQZaalL-laIdNwHaE5&pid=15.1
+2. https://youthincmag.com/18-breathtakingly-beautiful-places-to-visit-in-hyderabad https://ts3.mm.bing.net/th?id=OIP.bRvcUGccKQxP7A0WsmZQxQHaFD&pid=15.1
+3. https://www.savaari.com/blog/things-to-do-in-hyderabad/ https://ts4.mm.bing.net/th?id=OIP.Q2mDbXc6b1t1A-dD-Ym3ggHaE7&pid=15.1
+4. https://www.treebo.com/blog/historical-places-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.sSsEJXkWWIolBEx8I6EXLQHaEy&pid=15.1
+5. http://www.cntraveller.in/story/hyderabad-see-do/ https://ts2.mm.bing.net/th?id=OIP.7RgG8E58PfgB0UVU-R1tRwHaE8&pid=15.1
+6. https://www.trawell.in/blog/places-to-visit-in-september-in-india https://ts3.mm.bing.net/th?id=OIP.Nu_jxLNvGDtJw2zIf6LJMwHaEK&pid=15.1
+7. https://www.holidify.com/collections/historical-places-in-hyderabad https://ts1.mm.bing.net/th?id=OIP.yAZ8bRzv4vSLc0NEe1ThzQHaE8&pid=15.1
+8. https://www.holidify.com/collections/temples-in-hyderabad https://ts4.mm.bing.net/th?id=OIP.LWkAQ6x_eRG-NWCLTluliAHaE8&pid=15.1
+
+## p_z1: zebra crossing india
+1. flickr https://live.staticflickr.com/8291/7860647570_137d5624e3_z.jpg
+2. flickr https://live.staticflickr.com/8424/7860646292_e4f241bc2d_z.jpg
+3. flickr https://live.staticflickr.com/1089/1104198816_bb07024adb_z.jpg
+4. flickr https://live.staticflickr.com/65535/50358342328_c9697404e1_z.jpg
+5. flickr https://live.staticflickr.com/7429/16353382292_79ff2a8907_z.jpg
+6. flickr https://live.staticflickr.com/126/396146464_28678f6764_z.jpg
+7. flickr https://live.staticflickr.com/8687/16904039745_6e5334a103_z.jpg
+8. flickr https://live.staticflickr.com/4083/5187411846_2b1235cc86_z.jpg
+
+## p_z2: cat:Pedestrian crossings in India
+
+
+## p_k1: cat:Kerbs
+
+
+## p_f1: cat:Footpaths in India
+
+
+## q_sign2: Telangana road signboard Telugu English green
+1. flickr https://live.staticflickr.com/5441/30914793030_70f3db068c_z.jpg
+2. https://www.ezwalkerrollators.com/parts-list-drive-10208-rolling-walker-us-canada https://ts3.mm.bing.net/th?id=OIP.KbvfO888CwEds3MYYXBzngHaGU&pid=15.1
+3. flickr https://live.staticflickr.com/65535/22465449934_c2bd6e79eb_z.jpg
+4. https://infoupdate.org/parts-of-a-walking-frame/ https://ts3.mm.bing.net/th?id=OIP.2MDJvavqWOaWhqyIxGLwlgHaHa&pid=15.1
+5. flickr https://live.staticflickr.com/4705/39589384064_5a10194d48_z.jpg
+6. https://manuals.plus/lumex/700175cr-uprise-onyx-folding-walker-manual https://ts2.mm.bing.net/th?id=OIP.OxAPuDoyy7cloWLdj9STHAHaJo&pid=15.1
+7. flickr https://live.staticflickr.com/65535/25429794137_d3b2e25240_z.jpg
+8. https://elecdiags.com/walker-parts-diagram https://ts1.mm.bing.net/th?id=OIP.IOYZgiUomdSmxaK1La_uvAHaHa&pid=15.1
+
+## p_f2: cat:Sidewalks in India
+
+
+## p_b1: cat:Speed bumps in India
+
+
+## p_m1: cat:Road markings in India
+
+
+## r_cement2: cc road village India concrete joints
+1. flickr https://live.staticflickr.com/65535/55630577905_3c9d6fb939_z.jpg
+2. https://storage.googleapis.com/dktszyiorygbie/how-to-make-printable-wine-labels.html https://ts2.mm.bing.net/th?id=OIP.9F2IoinMGioUWa1DEouq4wHaF2&pid=15.1
+3. https://www.amazon.com/Personalized-Waterproof-Birthday-Graduation-Bridesmaid/dp/B0D91WBQT2 https://ts1.mm.bing.net/th?id=OIP.CurzzS546i1kW82hrnbfyAHaHa&pid=15.1
+4. https://bigbrightevents.com/products/custom-12ct-wine-bottle-stickers-personalized-labels https://ts4.mm.bing.net/th?id=OIP._BdzQZ0ydMt3r15BA_WS3AHaHa&pid=15.1
+5. https://sommdigiblog.com/lifestyle/creative-wine-bottle-label-ideas-for-every-occasion https://ts3.mm.bing.net/th?id=OIP.CFSUmzO352eHCBHa8xMPlgHaHa&pid=15.1
+6. https://www.wizardlabels.com/shop/wine-labels/ https://ts3.mm.bing.net/th?id=OIP.vu1yo9lqZIS1_AvV_JtxLQHaHa&pid=15.1
+7. https://www.wienscellars.com/the-evolution-of-wine-bottle-design-and-label-art/ https://ts4.mm.bing.net/th?id=OIP.FafkQrDUzvH_umhD75cdWQHaHa&pid=15.1
+8. https://www.etsy.com/listing/1384062775/custom-wine-bottle-label-template-black https://ts4.mm.bing.net/th?id=OIP.puVtfKcAsFaY7mTInwlz7QHaHa&pid=15.1
+9. https://www.etsy.com/listing/802163848/wine-label-template-wine-bottle-labels https://ts2.mm.bing.net/th?id=OIP.pJbyPTeaagw30SYHEYYnqAHaF7&pid=15.1
+10. https://printex.co.za/product/custom-printed-wine-bottle-labels/ https://ts4.mm.bing.net/th?id=OIP.uRUNCDxkeGfDEhEFpiwBGgHaHa&pid=15.1
+11. https://amandacreation.com/collections/wine-bottle-labels https://ts2.mm.bing.net/th?id=OIP.5gLkb9vJPjIAIOmwXkiSoAHaHC&pid=15.1
+12. https://docs.cholonautas.edu.pe/en/wine-label-template-personilize-your-own-wine-labels-wine-label-template-wine-label.html https://ts4.mm.bing.net/th?id=OIP.LWujSy7xxOILfO_WEpTdQQHaF5&pid=15.1
+
+## p_d1: cat:Traffic barricades in India
+
+
+## p_mh: cat:Manhole covers in India
+
+
+## p_dr: cat:Drains in India
+
+
+## q_pline: PSC electric pole 8m rectangular holes V cross arm insulator
+1. https://magsdirect.co.uk/magazine/mens-health-magazine-july-august-2025/ https://ts1.mm.bing.net/th?id=OIP.8uO0de_uInFvQPKQ45yaXgHaJk&pid=15.1
+2. https://www.pinterest.com/pin/mens-health-november-2017-digital--614108099185656156/ https://ts1.mm.bing.net/th?id=OIP.w-XG97BIfSFO7HV67WJakwHaKE&pid=15.1
+3. https://gb.readly.com/magazines/mens-health-uk/2023-11-21 https://ts3.mm.bing.net/th?id=OIP.IvLa7ho6Ah6EcgBF2svcaQAAAA&pid=15.1
+4. https://www.magzter.com/US/Hearst-magazines/Mens-Health-US/Health/355794 https://ts2.mm.bing.net/th?id=OIP.GDHky2eMZJeg9KzUaAHHOwHaKF&pid=15.1
+5. https://www.menshealth.com/health/a62555016/ultimate-mens-health-guy-10th-anniversary/ https://ts3.explicit.bing.net/th?id=OIP.-gIOcCSUuXwBNQ80asY4rQHaKE&pid=15.1
+6. https://www.worthpoint.com/worthopedia/vintage-menhealth-magazine-1999-lot-4822451224 https://ts1.mm.bing.net/th?id=OIP.0F44Uwo_Eiiqp1C3vSyFXgHaJt&pid=15.1
+7. https://en.wikipedia.org/wiki/List_of_health_and_fitness_magazines https://ts3.mm.bing.net/th?id=OIP.rzM5-Zq4Fo9zftTInSHaEAAAAA&pid=15.1
+8. https://pocketmags.com/mens-health-magazine https://ts2.explicit.bing.net/th?id=OIP.1ZP0O7GJVRkmWp3uc-OBCwHaJn&pid=15.1
+
+## q_blink: blinking amber signal solar traffic India
+1. https://www.tripadvisor.com/Attraction_Review-g53330-d15154396-Reviews-Apple_Castle-New_Wilmington_Pennsylvania.html https://ts2.explicit.bing.net/th?id=OIP.j9GT7CG8DKqJBnPokh5jVAHaEO&pid=15.1
+
+## r_round2: roundabout junction Hyderabad aerial island
+1. https://gaite.org/announcements.php https://ts1.mm.bing.net/th?id=OIP.44qgvSqFTUDLw8FJ5HIyTQHaFg&pid=15.1
+2. https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2021/03/modern-roundabouts-boost-traffic-safety-and-efficiency https://ts2.mm.bing.net/th?id=OIP.hXiC9Xhr65oHqWWFittBAwHaE7&pid=15.1
+3. https://www.freepik.com/premium-photo/aerial-view-road-roundabout-intersection-with-moving-heavy-traffic-urban-circular-transportation-crossroads_37557623.htm https://ts2.mm.bing.net/th?id=OIP.4RStPVq0TlyK-SY5AbBgwQHaE7&pid=15.1
+4. https://metropolitandigital.com/the-conversation/14796-what-are-roundabouts-a-transportation-engineer-explains-the-safety-benefits-of-these-circular-intersections https://ts1.mm.bing.net/th?id=OIP.N8o_JNeOYhRPrCA6H8C9rwHaE8&pid=15.1
+5. https://www.manwithavandublin.ie/how-to-indicate-correctly-on-roundabouts/ https://ts3.mm.bing.net/th?id=OIP.h0O-GbVYuEmCHo86N0h06AHaEV&pid=15.1
+6. https://road.zubatherm.de/design-of-roundabouts-international-design-practices-for-roundabouts/ https://ts3.mm.bing.net/th?id=OIP.9BaD3XAT8cqTNzvPclMhUgHaEK&pid=15.1
+7. https://www.sehinc.com/news/exploring-the-circular-logic-of-roundabouts https://ts3.mm.bing.net/th?id=OIP.0LJjyYZYic_EGxIVlqqxHAHaE8&pid=15.1
+8. https://www.sehinc.com/insights/exploring-the-circular-logic-of-roundabouts https://ts4.mm.bing.net/th?id=OIP.Epq77DLrf5Tq-sZvZCluiwHaE7&pid=15.1
+9. https://www.rsandh.com/resources/usp-800-brings-new-facility-requirements-for-pharmacies/ https://ts1.mm.bing.net/th?id=OIP.aDoFYCIupt8HP95BOYVQeAHaE8&pid=15.1
+10. https://www.testprep.uk/driving-practical-test/roundabouts https://ts1.mm.bing.net/th?id=OIP.pjowVo6M7BEudJ0Hdt2qVgHaFO&pid=15.1
+11. https://www.ncdot.gov/initiatives-policies/Transportation/safety-mobility/roundabouts/PublishingImages/Forms/Thumbnails.aspx https://ts1.mm.bing.net/th?id=OIP.3i5ZBkp-PMH-akg6ELSO8wHaEK&pid=15.1
+12. https://pemco.com/blog/how-to-drive-in-a-roundabout https://ts1.mm.bing.net/th?id=OIP.9lUTzE5IIpttgy4bGknKCwHaE8&pid=15.1
+
+## t_banyan2: banyan tree Hyderabad
+1. flickr https://live.staticflickr.com/65535/51440013570_4e1595b461_z.jpg
+2. flickr https://live.staticflickr.com/696/23741026006_b3b4c47eeb_z.jpg
+3. flickr https://live.staticflickr.com/65535/51431621527_c1675df36f_z.jpg
+4. flickr https://live.staticflickr.com/65535/51429785049_9f5ff0abce_z.jpg
+5. flickr https://live.staticflickr.com/65535/51629129772_b8d3596965_z.jpg
+6. flickr https://live.staticflickr.com/3113/2830257751_5fa6a8fd88_z.jpg
+7. flickr https://live.staticflickr.com/65535/6839187824_6295ae1772_z.jpg
+8. flickr https://live.staticflickr.com/8011/7663183278_12d19b23e1_z.jpg
+9. flickr https://live.staticflickr.com/2622/3699806495_42c1f8a869_z.jpg
+10. flickr https://live.staticflickr.com/4671/39688278391_e53c838a51_z.jpg
+11. flickr https://live.staticflickr.com/4662/25815641558_3c2f197558_z.jpg
+12. flickr https://live.staticflickr.com/65535/20501633479_ac852e274c_z.jpg
+
+## p_foot_paver: footpath hyderabad
+1. flickr https://live.staticflickr.com/1072/713490220_8271515dfb_z.jpg
+2. flickr https://live.staticflickr.com/1211/5108754804_eb0332eb2f_z.jpg
+3. flickr https://live.staticflickr.com/4430/36762185200_3ed93d71b1_z.jpg
+4. flickr https://live.staticflickr.com/2726/4295304982_10d4b374df_z.jpg
+5. flickr https://live.staticflickr.com/2636/4125179760_8bd4b947c5_z.jpg
+6. flickr https://live.staticflickr.com/1616/25176247211_4c056c6667_z.jpg
+7. flickr https://live.staticflickr.com/353/19531070041_97ec393c97_z.jpg
+8. flickr https://live.staticflickr.com/3317/3476609327_a84e0ce5fe_z.jpg
+
+## t_peepal: cat:Ficus religiosa
+
+
+## p_foot_india: pavement india street
+1. flickr https://live.staticflickr.com/65535/55341024540_553a13b3fb_z.jpg
+2. flickr https://live.staticflickr.com/65535/55342953276_5671c9e14a_z.jpg
+3. flickr https://live.staticflickr.com/65535/50223342212_3a999be57e_z.jpg
+4. flickr https://live.staticflickr.com/65535/51835093022_43c9333bca_z.jpg
+5. flickr https://live.staticflickr.com/65535/6865806533_47ca4412b4_z.jpg
+6. flickr https://live.staticflickr.com/2322/2251734527_709041ba31_z.jpg
+7. flickr https://live.staticflickr.com/8498/8293768895_518a726f0c_z.jpg
+8. flickr https://live.staticflickr.com/7911/39851513043_e55e914bd9_z.jpg
+
+## r_tj2: road junction Hyderabad zebra crossing
+1. https://wallpapersafari.com/w/gqMpbD https://ts4.mm.bing.net/th?id=OIP.vGr4NsCEG8r4GRxkzu6tSAHaE8&pid=15.1
+2. https://www.pexels.com/vi-vn/tim-kiem/đường/ https://ts1.mm.bing.net/th?id=OIP.whKUFrTVFQ1bqSKTon8h8AHaE8&pid=15.1
+3. https://wallpaperaccess.com/green-road https://ts4.mm.bing.net/th?id=OIP.y6wBiFou0pXouOTD1m2dWgHaEo&pid=15.1
+4. https://www.vecteezy.com/free-photos/road-background https://ts3.mm.bing.net/th?id=OIP.xgcubpnO2vU_r0yrQawFggHaEJ&pid=15.1
+5. https://wallpapercave.com/road-wallpapers https://ts2.mm.bing.net/th?id=OIP.J4x_0lApQ8qcrtkkstB8RwHaEo&pid=15.1
+6. https://wallpaperaccess.com/sunset-road https://ts2.mm.bing.net/th?id=OIP.Pc-J1TchFOSRC-KpMantUAHaEo&pid=15.1
+7. https://pxhere.com/en/photo/1126768 https://ts2.mm.bing.net/th?id=OIP.a54xtQRX2bgQGQVsjYdGlgHaE8&pid=15.1
+8. https://wallhere.com/en/wallpaper/702750 https://ts1.mm.bing.net/th?id=OIP.2OMTcCJMkCBo-8OIG9bBbAHaEK&pid=15.1
+9. https://stock.adobe.com/images/beautiful-sun-rising-sky-with-asphalt-highways-road-in-rural-sce/81268225 https://ts2.mm.bing.net/th?id=OIP.7l1-xNYniZldLVKIcFcqdAHaE8&pid=15.1
+10. https://infoupdate.org/hd-wallpapers-1920x1080-road-trip/ https://ts2.mm.bing.net/th?id=OIP.R2duJHKNGvLZNLt0Zx-w5gHaEK&pid=15.1
+11. https://pxhere.com/en/photo/1004870 https://ts4.mm.bing.net/th?id=OIP.xtYwhdwGohpDB52K_n99UQHaFg&pid=15.1
+12. https://wallpapers.com/road https://ts2.mm.bing.net/th?id=OIP.oZfyJZJs_pcYN6vglVwF8gHaE8&pid=15.1
+
+## p_foot_slab: footpath bangalore broken
+1. flickr https://live.staticflickr.com/154/430442729_f5ff97737a_z.jpg
+2. flickr https://live.staticflickr.com/2325/2371941416_05f0a69db8_z.jpg
+
+## p_ramp: tactile paving india
+1. flickr https://live.staticflickr.com/65535/48321146881_65c47f1061_z.jpg
+
+## p_kerb2: kerb india road painted
+1. flickr https://live.staticflickr.com/3665/9765852675_90d02a7c44_z.jpg
+2. flickr https://live.staticflickr.com/4913/46088514445_c49dda6ae7_z.jpg
+3. flickr https://live.staticflickr.com/65535/55347944764_70b3de18c6_z.jpg
+4. flickr https://live.staticflickr.com/7445/9765920644_bcafd9d23d_z.jpg
+5. flickr https://live.staticflickr.com/4799/25838684027_f82428aea1_z.jpg
+6. flickr https://live.staticflickr.com/4708/26182377818_1bd053f93c_z.jpg
+7. flickr https://live.staticflickr.com/5326/9765957563_a7cde594cc_z.jpg
+8. flickr https://live.staticflickr.com/4667/39159187465_2aeb4e396f_z.jpg
+
+## r_ramp: flyover approach ramp retaining wall panels Hyderabad
+1. http://giphy.com/gifs/disney-snow-white-and-the-seven-dwarfs-dig-LXHcQx5bvwd2 https://ts1.explicit.bing.net/th?id=OIP.yVGrCwyyTjTlReYT8MQJ_AHaFi&pid=15.1
+
+## p_breaker: speed breaker india
+1. flickr https://live.staticflickr.com/7837/31989641677_cf73da3a41_z.jpg
+2. flickr https://live.staticflickr.com/65535/51406293050_cb6f0a28bf_z.jpg
+3. flickr https://live.staticflickr.com/3179/2697549580_1871da6a5f_z.jpg
+4. flickr https://live.staticflickr.com/59/169089047_ac4d6ec06b_z.jpg
+5. flickr https://live.staticflickr.com/8150/7500711918_ab154f5d99_z.jpg
+6. flickr https://live.staticflickr.com/2415/2074083196_10a1fe113f_z.jpg
+7. flickr https://live.staticflickr.com/65535/51176638693_0bf9239d42_z.jpg
+8. flickr https://live.staticflickr.com/65535/55659883271_6e25fb3660_z.jpg
+
+## t_peepal: cat:Ficus religiosa
+
+
+## r_main2: Hyderabad road median black yellow kerb footpath
+1. https://in.pinterest.com/pin/288793394860843057/ https://ts2.mm.bing.net/th?id=OIP.7IrJMGZmyQZaalL-laIdNwHaE5&pid=15.1
+2. https://youthincmag.com/18-breathtakingly-beautiful-places-to-visit-in-hyderabad https://ts3.mm.bing.net/th?id=OIP.bRvcUGccKQxP7A0WsmZQxQHaFD&pid=15.1
+3. https://www.savaari.com/blog/things-to-do-in-hyderabad/ https://ts4.mm.bing.net/th?id=OIP.Q2mDbXc6b1t1A-dD-Ym3ggHaE7&pid=15.1
+4. https://www.treebo.com/blog/historical-places-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.sSsEJXkWWIolBEx8I6EXLQHaEy&pid=15.1
+5. http://www.cntraveller.in/story/hyderabad-see-do/ https://ts2.mm.bing.net/th?id=OIP.7RgG8E58PfgB0UVU-R1tRwHaE8&pid=15.1
+6. https://www.trawell.in/blog/places-to-visit-in-september-in-india https://ts3.mm.bing.net/th?id=OIP.Nu_jxLNvGDtJw2zIf6LJMwHaEK&pid=15.1
+7. https://www.holidify.com/collections/historical-places-in-hyderabad https://ts1.mm.bing.net/th?id=OIP.yAZ8bRzv4vSLc0NEe1ThzQHaE8&pid=15.1
+8. https://www.holidify.com/collections/temples-in-hyderabad https://ts4.mm.bing.net/th?id=OIP.LWkAQ6x_eRG-NWCLTluliAHaE8&pid=15.1
+9. https://www.pexels.com/search/hyderabad charminar/ https://ts2.mm.bing.net/th?id=OIP.3QJFF7ZATWM6zwrHnoF6VAHaE8&pid=15.1
+10. https://www.agoda.com/travel-guides/india/eid-ul-fitr-in-india-embracing-the-spiritual-and-cultural-richness/ https://ts2.mm.bing.net/th?id=OIP.ePtBjty3gj-PtZRTMBGgNwHaE8&pid=15.1
+11. https://traveltoday.in/tourist-places-to-visit-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.lNRxg-bLqsaplddzre_uegHaKc&pid=15.1
+12. https://www.pinterest.com/pin/481111172667958285/ https://ts1.mm.bing.net/th?id=OIP.j0R6HwYah8_JFp_3k77lgQHaG1&pid=15.1
+
+## p_divider: road divider india
+1. flickr https://live.staticflickr.com/891/42079409524_1b10934018_z.jpg
+2. flickr https://live.staticflickr.com/3030/5780476004_5dc9c52169_z.jpg
+3. flickr https://live.staticflickr.com/3858/14204488378_e2f53822b5_z.jpg
+4. flickr https://live.staticflickr.com/4656/40334708311_1a8c8685b8_z.jpg
+5. flickr https://live.staticflickr.com/4009/4265681789_ca92cba3f0_z.jpg
+6. flickr https://live.staticflickr.com/2197/2246126868_ab8c1de0db_z.jpg
+7. flickr https://live.staticflickr.com/4087/5116910457_93fe1b27b8_z.jpg
+8. flickr https://live.staticflickr.com/4075/4894551803_e9bf9aeee8_z.jpg
+
+## p_jersey: jersey barrier
+1. flickr https://live.staticflickr.com/65535/49573041427_745be5a227_z.jpg
+2. flickr https://live.staticflickr.com/1977/31545497348_8be28983f1_z.jpg
+3. flickr https://live.staticflickr.com/801/40215991585_6d85a7e818_z.jpg
+4. flickr https://live.staticflickr.com/4194/34140780371_35b4f49b75_z.jpg
+5. flickr https://live.staticflickr.com/65535/51008286302_ee2ced3af6_z.jpg
+6. flickr https://live.staticflickr.com/65535/48265961616_52f75a15dd_z.jpg
+7. flickr https://live.staticflickr.com/65535/49523599322_a9e262d0f7_z.jpg
+8. flickr https://live.staticflickr.com/7125/7646199322_4d169fa5ee_z.jpg
+
+## r_lane2: Hyderabad colony street drain muggu
+1. https://in.pinterest.com/pin/288793394860843057/ https://ts2.mm.bing.net/th?id=OIP.7IrJMGZmyQZaalL-laIdNwHaE5&pid=15.1
+2. https://youthincmag.com/18-breathtakingly-beautiful-places-to-visit-in-hyderabad https://ts3.mm.bing.net/th?id=OIP.bRvcUGccKQxP7A0WsmZQxQHaFD&pid=15.1
+3. https://www.savaari.com/blog/things-to-do-in-hyderabad/ https://ts4.mm.bing.net/th?id=OIP.Q2mDbXc6b1t1A-dD-Ym3ggHaE7&pid=15.1
+4. https://www.treebo.com/blog/historical-places-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.sSsEJXkWWIolBEx8I6EXLQHaEy&pid=15.1
+5. http://www.cntraveller.in/story/hyderabad-see-do/ https://ts2.mm.bing.net/th?id=OIP.7RgG8E58PfgB0UVU-R1tRwHaE8&pid=15.1
+6. https://www.trawell.in/blog/places-to-visit-in-september-in-india https://ts3.mm.bing.net/th?id=OIP.Nu_jxLNvGDtJw2zIf6LJMwHaEK&pid=15.1
+7. https://www.holidify.com/collections/historical-places-in-hyderabad https://ts1.mm.bing.net/th?id=OIP.yAZ8bRzv4vSLc0NEe1ThzQHaE8&pid=15.1
+8. https://www.holidify.com/collections/temples-in-hyderabad https://ts4.mm.bing.net/th?id=OIP.LWkAQ6x_eRG-NWCLTluliAHaE8&pid=15.1
+9. https://www.pexels.com/search/hyderabad charminar/ https://ts2.mm.bing.net/th?id=OIP.3QJFF7ZATWM6zwrHnoF6VAHaE8&pid=15.1
+10. https://www.agoda.com/travel-guides/india/eid-ul-fitr-in-india-embracing-the-spiritual-and-cultural-richness/ https://ts2.mm.bing.net/th?id=OIP.ePtBjty3gj-PtZRTMBGgNwHaE8&pid=15.1
+11. https://traveltoday.in/tourist-places-to-visit-in-hyderabad/ https://ts2.mm.bing.net/th?id=OIP.lNRxg-bLqsaplddzre_uegHaKc&pid=15.1
+12. https://www.pinterest.com/pin/481111172667958285/ https://ts1.mm.bing.net/th?id=OIP.j0R6HwYah8_JFp_3k77lgQHaG1&pid=15.1
+
+## p_wbeam: crash barrier highway
+1. flickr https://live.staticflickr.com/65535/51558350541_e5137bf7e0_z.jpg
+2. flickr https://live.staticflickr.com/65535/51160056763_1386b6d070_z.jpg
+3. flickr https://live.staticflickr.com/65535/55362158850_23879deef6_z.jpg
+4. flickr https://live.staticflickr.com/3322/3329665097_5afa0a779e_z.jpg
+5. flickr https://live.staticflickr.com/774/20618567524_0d50fe7d4a_z.jpg
+6. flickr https://live.staticflickr.com/7879/33199904418_904492f86a_z.jpg
+7. flickr https://live.staticflickr.com/65535/52421555834_e5352bb0a4_z.jpg
+8. flickr https://live.staticflickr.com/65535/52314360986_a11a8f7003_z.jpg
+
+## q_trans: cat:Pole-mounted transformers in India
+
+
+## t_peepal: cat:Ficus religiosa
+
+
+## p_mopen: open manhole india
+1. flickr https://live.staticflickr.com/602/31476811261_6959557a6d_z.jpg
+2. flickr https://live.staticflickr.com/5100/5580177649_9c60ed9ae3_z.jpg
+3. flickr https://live.staticflickr.com/65535/48657126263_67b912ea95_z.jpg
+4. flickr https://live.staticflickr.com/65535/46726946885_41aa65fa59_z.jpg
+5. flickr https://live.staticflickr.com/7043/6862495405_cea73d76d8_z.jpg
+6. flickr https://live.staticflickr.com/65535/55612125468_28741bde85_z.jpg
+7. flickr https://live.staticflickr.com/53/181095113_10fd71fdb9_z.jpg
+
+## r_pothole2: potholes Hyderabad road rain water
+1. https://www.myjoyonline.com/throwback-thursday-check-out-high-school-photos-of-your-favourite-american-rappers/ https://ts4.mm.bing.net/th?id=OIP.C3X1WhgXfdF9KAh1qQGcgAHaE0&pid=15.1
+
+## p_drum: traffic barrel
+1. flickr https://live.staticflickr.com/65535/53451212917_d08cd5a583_z.jpg
+2. flickr https://live.staticflickr.com/4815/40028799143_4435ab2d12_z.jpg
+3. flickr https://live.staticflickr.com/65535/51903832979_06a696d8c6_z.jpg
+4. flickr https://live.staticflickr.com/65535/53933940582_b7ae43eb9a_z.jpg
+5. flickr https://live.staticflickr.com/65535/54565380569_f34f99d7f7_z.jpg
+6. flickr https://live.staticflickr.com/3548/3418402080_aa257ac2c3_z.jpg
+7. flickr https://live.staticflickr.com/65535/53924247195_efc1bce99b_z.jpg
+8. flickr https://live.staticflickr.com/65535/53928858601_dc34d60285_z.jpg
+
+## q_pole: cat:Utility poles in India
+
+
+## p_deline: delineator post
+1. flickr https://live.staticflickr.com/1514/26390943681_1b4ce328bf_z.jpg
+2. flickr https://live.staticflickr.com/693/20721427663_b9e021e06c_z.jpg
+3. flickr https://live.staticflickr.com/659/20462847554_8eb8487d8e_z.jpg
+4. flickr https://live.staticflickr.com/7557/16265405431_3cd5e2b971_z.jpg
+5. flickr https://live.staticflickr.com/7455/9291803117_a6902bf738_z.jpg
+6. flickr https://live.staticflickr.com/65535/52754904561_377d274ec1_z.jpg
+7. flickr https://live.staticflickr.com/65535/52677382218_8511330b3e_z.jpg
+8. flickr https://live.staticflickr.com/65535/51068275592_fe816abe1a_z.jpg
+
+## r_bridge2: small road bridge over nala India stone pitching
+1. https://careers.servicenow.com/jobs/jbr0004704/director-of-risk-sales-wealthinsurance/ https://ts2.mm.bing.net/th?id=OIF.CsYWKHDx8PF0dVeEIJ5ytA&pid=15.1
+
+## q_lamp: cat:Street lights in India
+
+
+## p_cone: traffic cone india
+1. flickr https://live.staticflickr.com/5536/12575250174_b3a0122fca_z.jpg
+2. flickr https://live.staticflickr.com/65535/51113283638_3ca27cfedc_z.jpg
+3. flickr https://live.staticflickr.com/65535/17117811523_e186f7c0d5_z.jpg
+4. flickr https://live.staticflickr.com/1594/24037626200_937025afd8_z.jpg
+5. flickr https://live.staticflickr.com/8397/8699851875_392a594ea7_z.jpg
+6. flickr https://live.staticflickr.com/65535/10207811854_1be676c23c_z.jpg
+7. flickr https://live.staticflickr.com/65535/55347944764_70b3de18c6_z.jpg
+8. flickr https://live.staticflickr.com/65535/45370411094_a57bfa4650_z.jpg
+
+## p_work: men at work india road
+1. flickr https://live.staticflickr.com/65535/23077543962_e52dbfab0c_z.jpg
+2. flickr https://live.staticflickr.com/3007/2715983269_c1ceea2874_z.jpg
+3. flickr https://live.staticflickr.com/5591/14962130026_3ef55c9542_z.jpg
+4. flickr https://live.staticflickr.com/4914/31619627907_6bdc1ebeee_z.jpg
+5. flickr https://live.staticflickr.com/65535/22672840418_2464f92fc6_z.jpg
+6. flickr https://live.staticflickr.com/8057/29770019072_a201bc2ddb_z.jpg
+7. flickr https://live.staticflickr.com/65535/11001466915_e946306d7c_z.jpg
+8. flickr https://live.staticflickr.com/65535/15086020983_5996830b99_z.jpg
+
+## q_sign: cat:Road signs in Telangana
+
+
+## p_inlet: storm drain grate
+1. flickr https://live.staticflickr.com/65535/52497259524_0766883351_z.jpg
+2. flickr https://live.staticflickr.com/4822/31967178288_590944ae10_z.jpg
+3. flickr https://live.staticflickr.com/65535/55574224390_1e3003e58a_z.jpg
+4. flickr https://live.staticflickr.com/7175/26878263466_705a778d85_z.jpg
+5. flickr https://live.staticflickr.com/8194/8386219208_0be820a9ba_z.jpg
+6. flickr https://live.staticflickr.com/7632/29140077545_f6409011de_z.jpg
+7. flickr https://live.staticflickr.com/65535/55115872093_992d0e6a19_z.jpg
+8. flickr https://live.staticflickr.com/565/32189826504_f440fde7a7_z.jpg
+
+## q_gantry: cat:Overhead road signs in India
+
+
+## p_rail: median railing road india
+1. flickr https://live.staticflickr.com/8422/7690071052_18906a3d5f_z.jpg
+2. flickr https://live.staticflickr.com/65535/54386769492_976ffe6cd9_z.jpg
+
+## t_neem: neem tree Azadirachta indica
+1. flickr https://live.staticflickr.com/8235/28234953744_b113475e33_z.jpg
+2. flickr https://live.staticflickr.com/2708/4459101729_e37a4ce3c8_z.jpg
+3. flickr https://live.staticflickr.com/3369/3499872747_e3f05616e4_z.jpg
+4. flickr https://live.staticflickr.com/961/40016770350_25a8a5ca32_z.jpg
+5. flickr https://live.staticflickr.com/4491/37226628760_ccbd970cea_z.jpg
+6. flickr https://live.staticflickr.com/4798/25824090477_a434ff21a9_z.jpg
+7. flickr https://live.staticflickr.com/8035/8062331574_e27e789fee_z.jpg
+8. flickr https://live.staticflickr.com/1799/43954408511_4e83909b69_z.jpg
+9. flickr https://live.staticflickr.com/1950/31612186608_6066b88e8d_z.jpg
+10. flickr https://live.staticflickr.com/4128/5196333350_66f144b330_z.jpg
+11. flickr https://live.staticflickr.com/2728/4329173641_c126580978_z.jpg
+12. flickr https://live.staticflickr.com/39/86793618_91139e5622_z.jpg
+
+## p_hybmark: hyderabad road
+1. flickr https://live.staticflickr.com/7572/27803691911_6d141f0474_z.jpg
+2. flickr https://live.staticflickr.com/1826/29195513508_af0f9e7433_z.jpg
+3. flickr https://live.staticflickr.com/1781/41184034670_2d3911e647_z.jpg
+4. flickr https://live.staticflickr.com/1069/4732771468_0dfefaeaec_z.jpg
+5. flickr https://live.staticflickr.com/3306/3548019082_b8d6846c17_z.jpg
+6. flickr https://live.staticflickr.com/5109/5690305480_496875eca5_z.jpg
+7. flickr https://live.staticflickr.com/3793/9275236387_808c7d28ff_z.jpg
+8. flickr https://live.staticflickr.com/1023/4732127293_9f03e5c570_z.jpg
+
+## q_bus: cat:Bus stop signs in India
+
+
+## t_neem2: Azadirachta indica leaves
+1. flickr https://live.staticflickr.com/5623/22016599034_55c628cf98_z.jpg
+2. flickr https://live.staticflickr.com/588/22451457350_761c30f399_z.jpg
+3. flickr https://live.staticflickr.com/594/22625847852_de9ee8f722_z.jpg
+4. flickr https://live.staticflickr.com/5816/22613248516_e97d214b5b_z.jpg
+5. flickr https://live.staticflickr.com/5661/22018134933_9c5150ba15_z.jpg
+6. flickr https://live.staticflickr.com/2852/13587007833_3fa18beaf2_z.jpg
+7. flickr https://live.staticflickr.com/8664/30225196250_be8f1db961_z.jpg
+8. flickr https://live.staticflickr.com/7552/15096945634_c5895f39d2_z.jpg
+9. flickr https://live.staticflickr.com/7517/15714939471_37dc42175f_z.jpg
+10. flickr https://live.staticflickr.com/3686/9065964023_de07d13bb6_z.jpg
+11. flickr https://live.staticflickr.com/3867/15232037755_71156629cb_z.jpg
+12. flickr https://live.staticflickr.com/5200/14340484712_e91151b55a_z.jpg
+
+## q_km: cat:Milestones in India
+
+
+## q_warn: cat:Road signs in Andhra Pradesh
+
+
+## t_gul: gulmohar tree Delonix regia
+1. flickr https://live.staticflickr.com/3189/2450799060_a9e0687a8b_z.jpg
+2. flickr https://live.staticflickr.com/8109/8657757072_6076a1a68c_z.jpg
+3. flickr https://live.staticflickr.com/3302/3510044070_58cede7814_z.jpg
+4. flickr https://live.staticflickr.com/7223/27230796372_3d1d1a5955_z.jpg
+5. flickr https://live.staticflickr.com/5196/5820724312_394806fbfa_z.jpg
+6. flickr https://live.staticflickr.com/8125/8704024089_cd2b841dbc_z.jpg
+7. flickr https://live.staticflickr.com/2199/2530866898_fd3170caf7_z.jpg
+8. flickr https://live.staticflickr.com/8872/17670283323_ff1961db27_z.jpg
+9. flickr https://live.staticflickr.com/65535/27398320432_032f489cb5_z.jpg
+10. flickr https://live.staticflickr.com/5461/6951549484_8eedcc45cb_z.jpg
+11. flickr https://live.staticflickr.com/8561/15707003948_a97877f7f7_z.jpg
+12. flickr https://live.staticflickr.com/7462/15703111720_4a8c8a9252_z.jpg
+
+## q_wires: cat:Overhead power lines in India
+
+
+## t_palm: Roystonea regia royal palm avenue
+1. flickr https://live.staticflickr.com/5528/10824663176_c738875613_z.jpg
+2. flickr https://live.staticflickr.com/3033/2403043709_e69af36da2_z.jpg
+3. flickr https://live.staticflickr.com/7167/13508284453_85fe559562_z.jpg
+4. flickr https://live.staticflickr.com/2262/2308590186_8ca01f2599_z.jpg
+5. flickr https://live.staticflickr.com/347/31443667883_a4a8067266_z.jpg
+6. flickr https://live.staticflickr.com/7099/14051242214_96ed5443dd_z.jpg
+7. flickr https://live.staticflickr.com/2935/14047595601_0dc72d7222_z.jpg
+8. flickr https://live.staticflickr.com/2903/14143852075_75696edbc5_z.jpg
+
+## q_prohib: cat:Prohibitory road signs in India
+
+
+## q_tl: cat:Traffic signals in India
+
+
+## t_banana: banana plants Musa
+1. flickr https://live.staticflickr.com/8297/8001716646_a555165971_z.jpg
+2. flickr https://live.staticflickr.com/1144/1338034571_fd595a35ea_z.jpg
+3. flickr https://live.staticflickr.com/7130/7788330512_1cbacf001a_z.jpg
+4. flickr https://live.staticflickr.com/7175/6755034213_27cb10fe63_z.jpg
+5. flickr https://live.staticflickr.com/7001/6770952335_b892e1bbe6_z.jpg
+6. flickr https://live.staticflickr.com/7017/6770950669_4f83f7c603_z.jpg
+7. flickr https://live.staticflickr.com/2235/2477028872_4fba33c09d_z.jpg
+8. flickr https://live.staticflickr.com/739/23906628885_c73e534167_z.jpg
+9. flickr https://live.staticflickr.com/8764/17089129365_32c49e5950_z.jpg
+10. flickr https://live.staticflickr.com/5572/14454117355_9b75524378_z.jpg
+11. flickr https://live.staticflickr.com/8392/8469806667_61119fc35a_z.jpg
+12. flickr https://live.staticflickr.com/1007/1012417820_fa93bde0f6_z.jpg
+
+## p_c1: Traffic cones | Jersey barriers | Manhole covers in India | Boom barriers | Zebra crossings in India
+
+## t_boug: bougainvillea bush
+1. flickr https://live.staticflickr.com/65535/52051287670_02d039a824_z.jpg
+2. flickr https://live.staticflickr.com/65535/52420802058_64b442137a_z.jpg
+3. flickr https://live.staticflickr.com/65535/52066646552_549f59c9b0_z.jpg
+4. flickr https://live.staticflickr.com/65535/52511503773_c58dd869f6_z.jpg
+5. flickr https://live.staticflickr.com/65535/51897196969_53183128f5_z.jpg
+6. flickr https://live.staticflickr.com/65535/50202860667_34374a7c9d_z.jpg
+7. flickr https://live.staticflickr.com/65535/52092680571_46c167cfe8_z.jpg
+8. flickr https://live.staticflickr.com/65535/55426758714_b1f42e8711_z.jpg
+9. flickr https://live.staticflickr.com/65535/51384057496_1c2a1e248f_z.jpg
+10. flickr https://live.staticflickr.com/65535/52699204710_9a4091c96b_z.jpg
+11. flickr https://live.staticflickr.com/2031/2442451728_12cb27eb44_z.jpg
+12. flickr https://live.staticflickr.com/65535/55061374969_cdc5b2c908_z.jpg
+
+## t_hedge: clipped hedge garden
+1. flickr https://live.staticflickr.com/6178/6160105434_c25d763abc_z.jpg
+2. flickr https://live.staticflickr.com/1816/43777086821_f2770a6f0d_z.jpg
+3. flickr https://live.staticflickr.com/7165/6661566733_6bd4284bc0_z.jpg
+4. flickr https://live.staticflickr.com/3609/3325370907_3b3b77e395_z.jpg
+5. flickr https://live.staticflickr.com/4800/40654595152_8ed84acc11_z.jpg
+6. flickr https://live.staticflickr.com/4689/25484986398_6f1ba574c0_z.jpg
+7. flickr https://live.staticflickr.com/7911/47118786202_944d17d9a0_z.jpg
+8. flickr https://live.staticflickr.com/7285/8741664705_38e8107a21_z.jpg
+9. flickr https://live.staticflickr.com/814/39092557480_9a038edd5a_z.jpg
+10. flickr https://live.staticflickr.com/7291/8741666783_c6a56fecda_z.jpg
+11. flickr https://live.staticflickr.com/4444/37637887801_aee3b9a098_z.jpg
+12. flickr https://live.staticflickr.com/4592/27462600599_bbab3f24ff_z.jpg
+
+## r_hwy: Outer Ring Road Hyderabad expressway (commons api)
+
+
+## t_banyan: Ficus benghalensis aerial roots
+1. flickr https://live.staticflickr.com/65535/51942998286_1944ea566b_z.jpg
+2. flickr https://live.staticflickr.com/65535/50540217226_fa236173ac_z.jpg
+3. flickr https://live.staticflickr.com/65535/51903227814_35f43233ea_z.jpg
+4. flickr https://live.staticflickr.com/65535/55233631327_450bac6443_z.jpg
+5. flickr https://live.staticflickr.com/65535/54319371750_a1d1a5d41c_z.jpg
+6. flickr https://live.staticflickr.com/65535/55707847938_cc114bc134_z.jpg
+7. flickr https://live.staticflickr.com/65535/51282473526_54ac11670f_z.jpg
+8. flickr https://live.staticflickr.com/65535/50643601956_7f997a656d_z.jpg
+9. flickr https://live.staticflickr.com/65535/55042336423_1b3275e9a5_z.jpg
+10. flickr https://live.staticflickr.com/65535/54331108040_a5797b5f30_z.jpg
+11. flickr https://live.staticflickr.com/1635/23957595856_ed47ceb0ef_z.jpg
+12. flickr https://live.staticflickr.com/65535/51058345167_5a38e5266c_z.jpg
+
+## q_trans: cat:Pole-mounted transformers in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%22Electrical_transformer%22.jpg/250px-%22Electrical_transformer%22.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/A_temple_in_Kallidaikurichi.jpg/250px-A_temple_in_Kallidaikurichi.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Charminar_Kaman_Hyderabad.jpg/250px-Charminar_Kaman_Hyderabad.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Fld_-_panoramio.jpg/250px-Fld_-_panoramio.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Grn_-_panoramio.jpg/250px-Grn_-_panoramio.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Manapad_Lighthouse_and_Radar_Tower_4.jpg/250px-Manapad_Lighthouse_and_Radar_Tower_4.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Manapad_Lighthouse_and_Radar_Tower_5.jpg/250px-Manapad_Lighthouse_and_Radar_Tower_5.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Manojk_IMG_2795_%28146%29.JPG/250px-Manojk_IMG_2795_%28146%29.JPG
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Manosapota_WBSEB_Transformer_-_Simurali1020291.JPG/250px-Manosapota_WBSEB_Transformer_-_Simurali1020291.JPG
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sanjeevini_Multispeciality_Hospital%2C_Cheriyanad.jpg/250px-Sanjeevini_Multispeciality_Hospital%2C_Cheriyanad.jpg
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Snack_Stall_Madurai_Alagarkoil.JPG/250px-Snack_Stall_Madurai_Alagarkoil.JPG
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Step_Down_Transformer1.JPG/250px-Step_Down_Transformer1.JPG
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Three_phase_distribution_transformer_Bhoodha_Ka_Bas.JPG/250px-Three_phase_distribution_transformer_Bhoodha_Ka_Bas.JPG
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/TNEB_Transformer_Kulisholai_Sep25_A7CR_07592.jpg/250px-TNEB_Transformer_Kulisholai_Sep25_A7CR_07592.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Trans_-_panoramio_%281%29.jpg/250px-Trans_-_panoramio_%281%29.jpg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Transformer_in_Kallidaikurichi.jpg/250px-Transformer_in_Kallidaikurichi.jpg
+
+## t_peepal: peepal tree Ficus religiosa
+1. flickr https://live.staticflickr.com/8420/30339206691_0164389370_z.jpg
+2. flickr https://live.staticflickr.com/65535/51175900251_bcb4475ded_z.jpg
+3. flickr https://live.staticflickr.com/65535/55176757744_fa12834b47_z.jpg
+4. flickr https://live.staticflickr.com/65535/52014704904_c603060a77_z.jpg
+5. flickr https://live.staticflickr.com/65535/55316424697_1dfe035740_z.jpg
+6. flickr https://live.staticflickr.com/65535/51979180383_042a433ab6_z.jpg
+7. flickr https://live.staticflickr.com/65535/49047689766_28df650203_z.jpg
+8. flickr https://live.staticflickr.com/65535/51370055149_afd1388206_z.jpg
+9. flickr https://live.staticflickr.com/3929/15336206989_88f5992fb9_z.jpg
+10. flickr https://live.staticflickr.com/65535/52498972647_761927a4ee_z.jpg
+11. flickr https://live.staticflickr.com/2142/2091435478_82113c3349_z.jpg
+12. flickr https://live.staticflickr.com/65535/53336026601_92d4365e02_z.jpg
+
+## t_peepal2: Ficus religiosa leaves
+1. flickr https://live.staticflickr.com/5513/14060890670_1d0730a544_z.jpg
+2. flickr https://live.staticflickr.com/7146/6638794885_91a31c6d9f_z.jpg
+3. flickr https://live.staticflickr.com/529/31507922822_9d93b6a39c_z.jpg
+4. flickr https://live.staticflickr.com/65/31507919672_21e38a3fff_z.jpg
+5. flickr https://live.staticflickr.com/8432/7865993536_ca6a53eac2_z.jpg
+6. flickr https://live.staticflickr.com/4263/34251694383_410a805110_z.jpg
+7. flickr https://live.staticflickr.com/5344/8838956951_2baf83441c_z.jpg
+8. flickr https://live.staticflickr.com/5541/9534817691_14e9e1bcce_z.jpg
+9. flickr https://live.staticflickr.com/1641/24855530112_1283f2b7b4_z.jpg
+10. flickr https://live.staticflickr.com/1592/25045490811_18700eee54_z.jpg
+11. flickr https://live.staticflickr.com/2817/12022188353_389eeca547_z.jpg
+12. flickr https://live.staticflickr.com/542/20270715276_93e0b0cd42_z.jpg
+
+## t_tulsi: tulsi brindavanam
+
+
+## q_pole: cat:Utility poles in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20180328-DSC_0113.jpg/250px-20180328-DSC_0113.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/An_old_dangerous_wooden_Electric_post_in_Odupara_-_Photo_by_Habeebu_Rahman_PP_-_panoramio.jpg/250px-An_old_dangerous_wooden_Electric_post_in_Odupara_-_Photo_by_Habeebu_Rahman_PP_-_panoramio.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Beautiful_landscape_with_current_poles.jpg/250px-Beautiful_landscape_with_current_poles.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cabo_da_Rama_866.jpg/250px-Cabo_da_Rama_866.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Climbers_growing_on_an_Electric_pole_near_Eluru_Aquaculture_farms.jpg/250px-Climbers_growing_on_an_Electric_pole_near_Eluru_Aquaculture_farms.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Clouds_shades.jpg/250px-Clouds_shades.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Come_Take_A_Walk_On_Indian_Roads.jpg/250px-Come_Take_A_Walk_On_Indian_Roads.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Electric_Pole_Econy_Nilgiris_Nov24_A7CR_05224.jpg/250px-Electric_Pole_Econy_Nilgiris_Nov24_A7CR_05224.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Electric_pole_in_clear_sky.jpg/250px-Electric_pole_in_clear_sky.jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Fearless_Bird_Anand_Manaswin.jpg/250px-Fearless_Bird_Anand_Manaswin.jpg
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/GT_Road_Mughalsarai.jpg/250px-GT_Road_Mughalsarai.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Guddai_Temple%2C_Bhadgaon%2C_Tal-Gadhinglaj.jpg/250px-Guddai_Temple%2C_Bhadgaon%2C_Tal-Gadhinglaj.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/India%2C_Day_16_%283621186380%29.jpg/250px-India%2C_Day_16_%283621186380%29.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Key_gompa.jpg/250px-Key_gompa.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Kinaru_thottam.JPG/250px-Kinaru_thottam.JPG
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Lake_Tsomgo.jpg/250px-Lake_Tsomgo.jpg
+
+## p_c1: Traffic cones | Jersey barriers | Manhole covers in India | Boom barriers | Zebra crossings in India | Pedestrian crossings in India | Speed bumps in India | Speed bumps
+
+## t_tulsi: tulsi brindavanam
+
+
+## r_main2: Hyderabad road median Telangana street (commons api)
+
+
+## q_lamp: cat:Street lights in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/A_night_in_the_streets_of_Pondicherry%21.jpg/250px-A_night_in_the_streets_of_Pondicherry%21.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Alamkruta_vidudipam.jpg/250px-Alamkruta_vidudipam.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Alankruta_dipasthambham.jpg/250px-Alankruta_dipasthambham.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Bike_and_trees_2.jpg/250px-Bike_and_trees_2.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bike_and_trees.jpg/250px-Bike_and_trees.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bridge_over_Mandovi_River.JPG/250px-Bridge_over_Mandovi_River.JPG
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/City_Nights.jpg/250px-City_Nights.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Clouds_and_lights.jpg/250px-Clouds_and_lights.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Dipa_sthambham.jpg/250px-Dipa_sthambham.jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Evening_Cloud.jpg/250px-Evening_Cloud.jpg
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Evening_Traffic_on_Coastal_Bridge_under_a_Dramatic_Sunset_Sky.jpg/250px-Evening_Traffic_on_Coastal_Bridge_under_a_Dramatic_Sunset_Sky.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Evening_view_at_Deogarh%2C_odisha%2C_India.jpg/250px-Evening_view_at_Deogarh%2C_odisha%2C_India.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flora_of_the_Kangla_Fort_%28Kangla_Palace%29%2C_the_ancient_capital_of_Kangleipak_%E2%80%94_Early_modern_era_street_lamps_%E2%80%94_Footpath_%E2%80%94_Old_Meitei_Royal_Sacred_Pond_Nungseng_Eekon_%28Nungjeng_Ikon%29.jpg/250px-thumbnail.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Flora_of_the_Kangla_Fort_%28Kangla_Palace%29%2C_the_ancient_capital_of_Kangleipak_%E2%80%94_Red_and_violet_coloured_flowering_plants_%E2%80%94_Early_modern_era_street_lamps_%E2%80%94_Footpath.jpg/250px-thumbnail.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flora_of_the_Kangla_Fort_%28Kangla_Palace%29%2C_the_ancient_capital_of_Kangleipak_%E2%80%94_Red_coloured_flowering_plants_%E2%80%94_Early_modern_era_street_lamp_%E2%80%94_Footpath.jpg/250px-Flora_of_the_Kangla_Fort_%28Kangla_Palace%29%2C_the_ancient_capital_of_Kangleipak_%E2%80%94_Red_coloured_flowering_plants_%E2%80%94_Early_modern_era_street_lamp_%E2%80%94_Footpath.jpg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Freight_transportation_by_road_on_open_truck.jpg/250px-Freight_transportation_by_road_on_open_truck.jpg
+17. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Friends_3.jpg/250px-Friends_3.jpg
+18. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Greenery_of_the_Kangla_Fort_%28Kangla_Palace%29%2C_the_ancient_capital_of_Kangleipak_%E2%80%94_Red_and_violet_coloured_flowering_plants_%E2%80%94_Early_modern_era_street_lamps_%E2%80%94_Old_Footpath.jpg/250px-thumbnail.jpg
+19. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ground_4.jpg/250px-Ground_4.jpg
+20. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ground_5.jpg/250px-Ground_5.jpg
+21. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ground_6.jpg/250px-Ground_6.jpg
+22. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Ground_at_night_view.jpg/250px-Ground_at_night_view.jpg
+23. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hustle_3.jpg/250px-Hustle_3.jpg
+24. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/K._vitthalrao_shivarkar_entrance_board.JPG/250px-K._vitthalrao_shivarkar_entrance_board.JPG
+
+## r_two2: village road Telangana (commons api)
+
+
+## t_tulsi: tulsi brindavanam
+
+
+## p_c2: Road markings in India | Road surface markings in India | Sidewalks in India | Footpaths in India | Tactile paving in India | Kerbs in India | Curbs | Traffic barricades in India | Police barricades | Road dividers in India
+
+## q_sign: cat:Road signs in Telangana
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2019_roads_and_highways_in_Telangana_India_-_10.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_10.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2019_roads_and_highways_in_Telangana_India_-_11.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_11.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2019_roads_and_highways_in_Telangana_India_-_13.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_13.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2019_roads_and_highways_in_Telangana_India_-_14.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_14.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2019_roads_and_highways_in_Telangana_India_-_15.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_15.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2019_roads_and_highways_in_Telangana_India_-_16.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_16.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2019_roads_and_highways_in_Telangana_India_-_17.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_17.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2019_roads_and_highways_in_Telangana_India_-_18.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_18.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/2019_roads_and_highways_in_Telangana_India_-_19.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_19.jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2019_roads_and_highways_in_Telangana_India_-_20.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_20.jpg
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2019_roads_and_highways_in_Telangana_India_-_23.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_23.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2019_roads_and_highways_in_Telangana_India_-_24.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_24.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2019_roads_and_highways_in_Telangana_India_-_6.jpg/250px-2019_roads_and_highways_in_Telangana_India_-_6.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Abdullapurmet_Village_Name_Board.jpg/250px-Abdullapurmet_Village_Name_Board.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Anajpur%2C_Telangana.JPG/250px-Anajpur%2C_Telangana.JPG
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bhoodhan_Pochampally_Sign_Board.jpg/250px-Bhoodhan_Pochampally_Sign_Board.jpg
+17. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Dandu_Mailaram.jpg/250px-Dandu_Mailaram.jpg
+18. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Direction_board_NS_roat.jpg/250px-Direction_board_NS_roat.jpg
+19. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Donipamula_Village_Sign_Board.jpg/250px-Donipamula_Village_Sign_Board.jpg
+20. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Donipamula_Village_Sign_Board1.jpg/250px-Donipamula_Village_Sign_Board1.jpg
+21. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Doulapur.jpg/250px-Doulapur.jpg
+22. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Duppelli_Name_Board.jpg/250px-Duppelli_Name_Board.jpg
+23. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Entrance_of_Damaaragidda.jpg/250px-Entrance_of_Damaaragidda.jpg
+24. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Gadda_Potharam.jpg/250px-Gadda_Potharam.jpg
+
+## t_weeds: roadside weeds India
+1. flickr https://live.staticflickr.com/65535/48581973272_29d00b2526_z.jpg
+2. flickr https://live.staticflickr.com/65535/51302111617_6078e6e620_z.jpg
+3. flickr https://live.staticflickr.com/3353/3427255352_7a673a01a6_z.jpg
+4. flickr https://live.staticflickr.com/65535/51333320491_1a378be15a_z.jpg
+5. flickr https://live.staticflickr.com/65535/51328155950_b04f5b46cc_z.jpg
+6. flickr https://live.staticflickr.com/7082/7053899419_4390504938_z.jpg
+7. flickr https://live.staticflickr.com/65535/53781629225_794080ffca_z.jpg
+8. flickr https://live.staticflickr.com/65535/53781418893_21cbd25ca8_z.jpg
+9. flickr https://live.staticflickr.com/1854/43356710125_7089fde6b8_z.jpg
+10. flickr https://live.staticflickr.com/65535/51303043578_73d600a182_z.jpg
+11. flickr https://live.staticflickr.com/1427/5104793357_a7eddcc7bd_z.jpg
+12. flickr https://live.staticflickr.com/65535/48546653276_23e44aea8a_z.jpg
+
+## q_gantry: cat:Overhead road signs in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/AJC_Bose_Road_Sign_%2826_July_2022%29.jpg/250px-AJC_Bose_Road_Sign_%2826_July_2022%29.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/CBD_Belapur_exit_sign_on_Sion_Panvel_Highway.jpeg/250px-CBD_Belapur_exit_sign_on_Sion_Panvel_Highway.jpeg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Indicator_board_at_Sheetla_Mata_Temple_Gwalior_-_panoramio.jpg/250px-Indicator_board_at_Sheetla_Mata_Temple_Gwalior_-_panoramio.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/NH151A_signboard_at_lakhtar_village_boundary_in_jodiya.jpg/250px-NH151A_signboard_at_lakhtar_village_boundary_in_jodiya.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Nabanna_Bhavan_%2818_June_2022%29.jpg/250px-Nabanna_Bhavan_%2818_June_2022%29.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Nagar_Haveli.jpg/250px-Nagar_Haveli.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/National_Highway_333B.jpg/250px-National_Highway_333B.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nerul_Exit_Sign_Sion_Panvel_Highway.jpg/250px-Nerul_Exit_Sign_Sion_Panvel_Highway.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/NH_11_National_Highway_India_Rajasthan_Road_March_2015.jpg/250px-NH_11_National_Highway_India_Rajasthan_Road_March_2015.jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Puneri_Paati.JPG/250px-Puneri_Paati.JPG
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Road_Highway_in_India_NH_75_Karnataka.jpg/250px-Road_Highway_in_India_NH_75_Karnataka.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Street_Sign_Hyd.jpg/250px-Street_Sign_Hyd.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/SWM_4.jpg/250px-SWM_4.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/View_from_Nehru_outer_ring_road_3114.JPG/250px-View_from_Nehru_outer_ring_road_3114.JPG
+
+## t_grass: grass tuft
+1. flickr https://live.staticflickr.com/597/32552288025_ac78c592b6_z.jpg
+2. flickr https://live.staticflickr.com/7818/46682853495_c3b093266f_z.jpg
+3. flickr https://live.staticflickr.com/4498/37766930446_17788f76cf_z.jpg
+4. flickr https://live.staticflickr.com/7857/31976396627_e1d9c56b4c_z.jpg
+5. flickr https://live.staticflickr.com/2497/4135170401_bb436a42cc_z.jpg
+6. flickr https://live.staticflickr.com/5332/31019024346_f59f3cb572_z.jpg
+7. flickr https://live.staticflickr.com/975/26924262257_d4ca265c6a_z.jpg
+8. flickr https://live.staticflickr.com/1785/29327730378_8f987dc897_z.jpg
+9. flickr https://live.staticflickr.com/7851/47106106121_d0b71822ea_z.jpg
+10. flickr https://live.staticflickr.com/4548/38565222212_0eed285e94_z.jpg
+11. flickr https://live.staticflickr.com/4462/36997519074_3ccc351af5_z.jpg
+12. flickr https://live.staticflickr.com/4761/25376021037_8fa4c7eb2a_z.jpg
+
+## q_bus: cat:Bus stop signs in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/A_bus_stop_sign_board.JPG/250px-A_bus_stop_sign_board.JPG
+
+## t_planter: concrete planter street plants
+1. flickr https://live.staticflickr.com/8799/27986071763_ce5dfe5309_z.jpg
+2. flickr https://live.staticflickr.com/2690/4056004168_21541a23d3_z.jpg
+3. flickr https://live.staticflickr.com/5688/23389037761_ed7a68db06_z.jpg
+4. flickr https://live.staticflickr.com/6036/6363999933_cec752cc0f_z.jpg
+5. flickr https://live.staticflickr.com/5488/9090938087_e47d242897_z.jpg
+6. flickr https://live.staticflickr.com/7634/26237248373_c6d0fc656c_z.jpg
+7. flickr https://live.staticflickr.com/8368/8562890788_eb018fc03e_z.jpg
+8. flickr https://live.staticflickr.com/2910/14209905866_c663762b2c_z.jpg
+9. flickr https://live.staticflickr.com/3936/15406957307_6b8426ed50_z.jpg
+10. flickr https://live.staticflickr.com/4041/4305288842_4861a3affd_z.jpg
+11. flickr https://live.staticflickr.com/750/32271823923_12fe9df016_z.jpg
+12. flickr https://live.staticflickr.com/1638/24614889583_3300e5bd94_z.jpg
+
+## r_lane2: street Hyderabad colony lane residential (commons api)
+
+
+## p_c3: Tactile paving | Guard rails | Crash barriers | Median strips | Traffic barriers | Plastic Jersey barriers | Kerbs | Storm drains
+
+## t_hydst: Hyderabad road trees
+1. flickr https://live.staticflickr.com/839/42806925584_988d783364_z.jpg
+2. flickr https://live.staticflickr.com/4550/38999181302_33c0b54004_z.jpg
+3. flickr https://live.staticflickr.com/1805/42479631365_47148e464c_z.jpg
+4. flickr https://live.staticflickr.com/65535/25411103872_a2a641c58d_z.jpg
+5. flickr https://live.staticflickr.com/4391/36435385173_06b480d742_z.jpg
+6. flickr https://live.staticflickr.com/4462/37676814321_4cb40a3bc6_z.jpg
+7. flickr https://live.staticflickr.com/7888/46401810584_231a11d19b_z.jpg
+8. flickr https://live.staticflickr.com/909/28212710728_245fd7f030_z.jpg
+9. flickr https://live.staticflickr.com/65535/30563975454_82687f2147_z.jpg
+10. flickr https://live.staticflickr.com/4407/37107040051_7870f9a4c9_z.jpg
+11. flickr https://live.staticflickr.com/65535/25587226964_0cd39e44e2_z.jpg
+12. flickr https://live.staticflickr.com/880/29062853478_f0ea805de8_z.jpg
+
+## q_km: cat:Milestones in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/A_milestone_on_Yamuna_Expressway.jpg/250px-A_milestone_on_Yamuna_Expressway.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/A_paper_version_of_a_milestone_%28or_a_distance_marker%29_of_%22Manipur%22_%28%EA%AF%83%EA%AF%85%EA%AF%A4%EA%AF%84%EA%AF%A8%EA%AF%94%29_written_in_traditional_Meetei_Mayek_writing_system_%28in_Meitei_language%29_and_Latin_script_%28in_English%29_01.jpg/250px-thumbnail.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/A_paper_version_of_a_milestone_%28or_a_distance_marker%29_of_%22Manipur%22_%28%EA%AF%83%EA%AF%85%EA%AF%A4%EA%AF%84%EA%AF%A8%EA%AF%94%29_written_in_traditional_Meetei_Mayek_writing_system_%28in_Meitei_language%29_and_Latin_script_%28in_English%29_02.jpg/250px-thumbnail.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/A_paper_version_of_a_milestone_%28or_a_distance_marker%29_of_%22Manipur%22_%28%EA%AF%83%EA%AF%85%EA%AF%A4%EA%AF%84%EA%AF%A8%EA%AF%94%29_written_in_traditional_Meetei_Mayek_writing_system_%28in_Meitei_language%29_and_Latin_script_%28in_English%29_03.jpg/250px-thumbnail.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Distance_stone.jpg/250px-Distance_stone.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Dr._Bhau_Daji_Lad_Museum_JEG1524.JPG/250px-Dr._Bhau_Daji_Lad_Museum_JEG1524.JPG
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Entrance_to_Jalgaon_Jamod_tehsil.jpg/250px-Entrance_to_Jalgaon_Jamod_tehsil.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Girl_on_bullock_cart%2C_Umaria_district%2C_MP%2C_India.jpg/250px-Girl_on_bullock_cart%2C_Umaria_district%2C_MP%2C_India.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Govindpur%2C_Odisha%2C_India_-_panoramio.jpg/250px-Govindpur%2C_Odisha%2C_India_-_panoramio.jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Grand_Trunk_Road.jpg/250px-Grand_Trunk_Road.jpg
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kashmir_Patnitop_to_Jawahar_Tunnel_views_171.JPG/250px-Kashmir_Patnitop_to_Jawahar_Tunnel_views_171.JPG
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Katra_Gulab_Singh_Milestone.jpg/250px-Katra_Gulab_Singh_Milestone.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/KM0_Sasatgre_West_Garo_Meghalaya_Oct24_A7CR_03714.jpg/250px-KM0_Sasatgre_West_Garo_Meghalaya_Oct24_A7CR_03714.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Magadalla.jpg/250px-Magadalla.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Mile_stone_at_manchal_villaage.jpg/250px-Mile_stone_at_manchal_villaage.jpg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mile_Stone_in_Kotala.jpeg/250px-Mile_Stone_in_Kotala.jpeg
+
+## t_pot: terracotta pot plant
+1. flickr https://live.staticflickr.com/3063/5870725455_4e9079421a_z.jpg
+2. flickr https://live.staticflickr.com/1657/26045318562_822f846ef7_z.jpg
+3. flickr https://live.staticflickr.com/1/127678245_93117a5233_z.jpg
+4. flickr https://live.staticflickr.com/8481/8218369782_f806ec6ff4_z.jpg
+5. flickr https://live.staticflickr.com/1387/566070885_2ff77b6e5e_z.jpg
+6. flickr https://live.staticflickr.com/8663/28207369942_16f52df194_z.jpg
+7. flickr https://live.staticflickr.com/1536/26479690820_c8dcd462f7_z.jpg
+8. flickr https://live.staticflickr.com/7680/28868625545_c2a82b7487_z.jpg
+9. flickr https://live.staticflickr.com/7526/15683666748_f41a204e78_z.jpg
+10. flickr https://live.staticflickr.com/7339/9771020452_265db4b6ab_z.jpg
+11. flickr https://live.staticflickr.com/4045/4304036561_fd08aa3008_z.jpg
+12. flickr https://live.staticflickr.com/699/23236128272_d58c799406_z.jpg
+
+## r_hwy: india expressway road
+1. https://live.staticflickr.com/3/3450661_9bdb9e2190_z.jpg
+2. https://live.staticflickr.com/1782/42440714474_dd3c76f6c8_z.jpg
+3. https://live.staticflickr.com/4534/23989817337_086733fc76_z.jpg
+4. https://live.staticflickr.com/839/42806925584_988d783364_z.jpg
+5. https://live.staticflickr.com/5221/5699458450_2d816ff1b3_z.jpg
+6. https://live.staticflickr.com/210/452726174_e0f0c36038_z.jpg
+7. https://live.staticflickr.com/7031/6724063739_f9079c9197_z.jpg
+8. https://live.staticflickr.com/5142/5675447097_5270558956_z.jpg
+9. https://live.staticflickr.com/65535/23077543962_e52dbfab0c_z.jpg
+10. https://live.staticflickr.com/7333/12547148205_388855299c_z.jpg
+11. https://live.staticflickr.com/1347/1446144521_62cc78f4a2_z.jpg
+12. https://live.staticflickr.com/1225/1447001748_5918a22ec2_z.jpg
+
+## r_main2: hyderabad traffic
+1. https://live.staticflickr.com/65535/54925435903_2a2772319f_z.jpg
+2. https://live.staticflickr.com/40/76557131_b201243eeb_z.jpg
+3. https://live.staticflickr.com/3287/3152779259_628113649c_z.jpg
+4. https://live.staticflickr.com/65535/54925485764_ba719e7134_z.jpg
+5. https://live.staticflickr.com/2696/4243556738_b9296aa6a4_z.jpg
+6. https://live.staticflickr.com/65535/54924368022_92b75918d9_z.jpg
+7. https://live.staticflickr.com/201/464405479_e24f5bf0b1_z.jpg
+8. https://live.staticflickr.com/139/390134109_abeb2007b0_z.jpg
+9. https://live.staticflickr.com/7026/6676748273_fa0362ea0b_z.jpg
+10. https://live.staticflickr.com/147/432248728_c77e080604_z.jpg
+11. https://live.staticflickr.com/175/432249026_d381a864ef_z.jpg
+12. https://live.staticflickr.com/159/432247112_c2a93effeb_z.jpg
+
+## r_two2: india road trees highway
+1. https://live.staticflickr.com/841/28289669497_f0932bd63c_z.jpg
+2. https://live.staticflickr.com/1787/43109253952_45492983e2_z.jpg
+3. https://live.staticflickr.com/4724/26372079988_88d84bd984_z.jpg
+4. https://live.staticflickr.com/1782/42440714474_dd3c76f6c8_z.jpg
+5. https://live.staticflickr.com/969/27146372317_3132919ec3_z.jpg
+6. https://live.staticflickr.com/1974/44941727451_b1ee92494e_z.jpg
+7. https://live.staticflickr.com/832/27146370657_5dd0b3683f_z.jpg
+8. https://live.staticflickr.com/1916/31068199598_636cd28623_z.jpg
+9. https://live.staticflickr.com/1951/31068524438_df98251b64_z.jpg
+10. https://live.staticflickr.com/846/28289662387_a7ebab06ca_z.jpg
+11. https://live.staticflickr.com/1945/31068201748_f81f4aba2c_z.jpg
+12. https://live.staticflickr.com/1935/44221124514_8714589b3a_z.jpg
+
+## p_c4: Road surface marking arrows | Road markings | Yellow box junctions | Traffic barrels | Road barrels | Construction barrels | Drainage in India | Open drains | Street gutters | Bollards in India
+
+## q_warn: cat:Road signs in Andhra Pradesh
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/A_road_signal_on_national_high_way.JPG/250px-A_road_signal_on_national_high_way.JPG
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Ampapuram_Sign_board.jpg/250px-Ampapuram_Sign_board.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Anakapalle_Nalugu_Roadlu_Junction.jpg/250px-Anakapalle_Nalugu_Roadlu_Junction.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Angalakuduru_signboard.jpg/250px-Angalakuduru_signboard.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/AP_CRDA_-_Greenway.jpg/250px-AP_CRDA_-_Greenway.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/AP_Tourism_board_near_Rushikonda.jpg/250px-AP_Tourism_board_near_Rushikonda.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Board_showing_Direction_to_Yerrabalem.jpg/250px-Board_showing_Direction_to_Yerrabalem.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Butea_monosperma_and_National_Highway_signs_2026_in_India_04.jpg/250px-Butea_monosperma_and_National_Highway_signs_2026_in_India_04.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Butea_monosperma_and_National_Highway_signs_2026_in_India_27.jpg/250px-Butea_monosperma_and_National_Highway_signs_2026_in_India_27.jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Distance_board_in_Vizag_cropped.jpg/250px-Distance_board_in_Vizag_cropped.jpg
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Distance_board_in_Vizag.jpg/250px-Distance_board_in_Vizag.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Gudavalle_board.jpg/250px-Gudavalle_board.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Guntupalli_census_town_informatory_sign_in_Telugu%2C_photo_taken_from_National_Highway_9%2C_August_2011.jpg/250px-Guntupalli_census_town_informatory_sign_in_Telugu%2C_photo_taken_from_National_Highway_9%2C_August_2011.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Hanuman_Junction_Board.jpg/250px-Hanuman_Junction_Board.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Jonnalagadda_Signboard_on_Amaravati_road.jpg/250px-Jonnalagadda_Signboard_on_Amaravati_road.jpg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Katevaram_signboard.jpg/250px-Katevaram_signboard.jpg
+
+## r_lane2: india residential street
+1. https://live.staticflickr.com/1977/31827713398_1336ee6ffe_z.jpg
+2. https://live.staticflickr.com/7604/16674039479_0566b579b0_z.jpg
+3. https://live.staticflickr.com/4597/24538279597_3cca5886c4_z.jpg
+4. https://live.staticflickr.com/8157/7194702608_675f3f1f16_z.jpg
+5. https://live.staticflickr.com/5674/30838498790_d0043bf883_z.jpg
+6. https://live.staticflickr.com/2916/14386026525_3c45568d41_z.jpg
+7. https://live.staticflickr.com/5320/14199359870_a4b3a3edfb_z.jpg
+8. https://live.staticflickr.com/3836/14362936616_76084513df_z.jpg
+9. https://live.staticflickr.com/2924/14199489907_24d4d7b525_z.jpg
+10. https://live.staticflickr.com/822/26987300798_9185ca2e00_z.jpg
+11. https://live.staticflickr.com/2925/14199388649_49e12730ea_z.jpg
+12. https://live.staticflickr.com/4075/4894551803_e9bf9aeee8_z.jpg
+
+## r_mud2: muddy dirt road
+1. https://live.staticflickr.com/1882/43777443964_ee041d21e5_z.jpg
+2. https://live.staticflickr.com/4794/38772544630_25dd51be9c_z.jpg
+3. https://live.staticflickr.com/843/39775586870_89000912ca_z.jpg
+4. https://live.staticflickr.com/4780/40889401632_e200c37c9a_z.jpg
+5. https://live.staticflickr.com/807/40889402562_6b752120c2_z.jpg
+6. https://live.staticflickr.com/7900/47189026541_db1c912347_z.jpg
+7. https://live.staticflickr.com/5277/30096332435_3f8338f26f_z.jpg
+8. https://live.staticflickr.com/889/41061619611_4b61d23d5c_z.jpg
+9. https://live.staticflickr.com/829/41606228891_1f27611bbf_z.jpg
+10. https://live.staticflickr.com/5667/20954780558_b1ae6172eb_z.jpg
+11. https://live.staticflickr.com/8004/7103465923_4d7971d060_z.jpg
+12. https://live.staticflickr.com/4371/36495643864_968e851b05_z.jpg
+
+## t_tulsi: Ocimum tenuiflorum tulsi plant pot
+1. flickr https://live.staticflickr.com/65535/54641486380_14159a4bb1_z.jpg
+2. flickr https://live.staticflickr.com/4191/34532694452_572c9da558_z.jpg
+3. flickr https://live.staticflickr.com/5508/10114204934_f094c654fc_z.jpg
+4. flickr https://live.staticflickr.com/3378/3538607770_8e1c211f26_z.jpg
+5. flickr https://live.staticflickr.com/4085/5002762675_7b72f2c541_z.jpg
+6. flickr https://live.staticflickr.com/65535/55664333803_2c6801ab0d_z.jpg
+
+## r_cement2: concrete road india
+1. https://live.staticflickr.com/7824/39881011193_cc29b66180_z.jpg
+2. https://live.staticflickr.com/65535/55078781559_b6a0f51739_z.jpg
+3. https://live.staticflickr.com/1831/43379464084_fcd298c12c_z.jpg
+4. https://live.staticflickr.com/7582/27639204161_8b09a7fa77_z.jpg
+5. https://live.staticflickr.com/1866/42531444310_08a2c57e75_z.jpg
+6. https://live.staticflickr.com/8609/16493058285_f8f6c0bf69_z.jpg
+7. https://live.staticflickr.com/8093/28838834734_b9ee5d6c17_z.jpg
+8. https://live.staticflickr.com/65535/55615042384_b7a421760b_z.jpg
+9. https://live.staticflickr.com/7060/26290744334_a3c3e6697f_z.jpg
+10. https://live.staticflickr.com/7556/27817429241_7e424fb605_z.jpg
+11. https://live.staticflickr.com/7443/27281386833_6c19b3d748_z.jpg
+12. https://live.staticflickr.com/65535/55348175011_4805360ff4_z.jpg
+
+## t_mango3: mango tree Mangifera indica orchard
+1. flickr https://live.staticflickr.com/4642/27701177839_be6b66c6ee_z.jpg
+2. flickr https://live.staticflickr.com/4647/27701164649_c0040dc345_z.jpg
+3. flickr https://live.staticflickr.com/1935/44991358771_6e2bcfa99c_z.jpg
+4. flickr https://live.staticflickr.com/4726/27701163999_8c62c93f8a_z.jpg
+5. flickr https://live.staticflickr.com/4074/4781724795_da8073e4b3_z.jpg
+6. flickr https://live.staticflickr.com/3188/4562153201_61176934de_z.jpg
+7. flickr https://live.staticflickr.com/3550/4562138505_92856aa0d4_z.jpg
+8. flickr https://live.staticflickr.com/8175/8062316676_8316c641f3_z.jpg
+9. flickr https://live.staticflickr.com/4645/27701182389_b685708098_z.jpg
+10. flickr https://live.staticflickr.com/4641/27701171239_1dbc54c3e1_z.jpg
+11. flickr https://live.staticflickr.com/65535/53203104491_d33dee3b57_z.jpg
+12. flickr https://live.staticflickr.com/65535/53203326658_d3ee2e500f_z.jpg
+
+## r_pothole: pothole
+1. https://live.staticflickr.com/975/41960339472_c31bbab9e8_z.jpg
+2. https://live.staticflickr.com/65535/49754222488_075af91206_z.jpg
+3. https://live.staticflickr.com/4567/38696411911_b89c54ff80_z.jpg
+4. https://live.staticflickr.com/1882/43854225714_d16706cbcd_z.jpg
+5. https://live.staticflickr.com/3244/3158840420_c46a3da381_z.jpg
+6. https://live.staticflickr.com/5290/5312337091_9d345f26c2_z.jpg
+7. https://live.staticflickr.com/5520/9649972052_04823ee922_z.jpg
+8. https://live.staticflickr.com/4011/4407924595_feb85c7d31_z.jpg
+9. https://live.staticflickr.com/7065/6990182925_6318d70538_z.jpg
+10. https://live.staticflickr.com/3612/3489810482_b19a6543e4_z.jpg
+11. https://live.staticflickr.com/3617/3651344450_5294776eea_z.jpg
+12. https://live.staticflickr.com/5501/30099819760_5c692a74d5_z.jpg
+
+## q_wires: cat:Overhead power lines in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ancient_Shiva_Temple.JPG/250px-Ancient_Shiva_Temple.JPG
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Bkack_n_sky.jpg/250px-Bkack_n_sky.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cabo_da_Rama_867.jpg/250px-Cabo_da_Rama_867.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Common_Myna_Electrocuted_DSC_7004.jpg/250px-Common_Myna_Electrocuted_DSC_7004.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Common_Myna_Electrocuted_DSC_7006.jpg/250px-Common_Myna_Electrocuted_DSC_7006.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Common_Myna_Electrocuted_DSC_7007.jpg/250px-Common_Myna_Electrocuted_DSC_7007.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/CORDS.jpg/250px-CORDS.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Durgapur_Thermal_Power_Station.jpg/250px-Durgapur_Thermal_Power_Station.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Electric_line_01.jpg/250px-Electric_line_01.jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Electric_line_02.jpg/250px-Electric_line_02.jpg
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Ending_day.jpg/250px-Ending_day.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Evening_candid.jpg/250px-Evening_candid.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Evening_sun_by_sugan.jpg/250px-Evening_sun_by_sugan.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Fearless_Bird_Anand_Manaswin.jpg/250px-Fearless_Bird_Anand_Manaswin.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Home_town_weather.jpg/250px-Home_town_weather.jpg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/India_%28Delhi%29_Chaos_of_cables_%2833871741001%29.jpg/250px-India_%28Delhi%29_Chaos_of_cables_%2833871741001%29.jpg
+
+## r_bridge2: india river bridge road
+1. https://live.staticflickr.com/1903/31695548998_4a23894210_z.jpg
+2. https://live.staticflickr.com/821/39223210460_3462225f4d_z.jpg
+3. https://live.staticflickr.com/8157/7194702608_675f3f1f16_z.jpg
+4. https://live.staticflickr.com/65535/23077543962_e52dbfab0c_z.jpg
+5. https://live.staticflickr.com/3786/9765777823_a1bcf3e93a_z.jpg
+6. https://live.staticflickr.com/7287/9769984801_007c1562e3_z.jpg
+7. https://live.staticflickr.com/4914/31619627907_6bdc1ebeee_z.jpg
+8. https://live.staticflickr.com/4401/36458602993_b645f56ec1_z.jpg
+9. https://live.staticflickr.com/5075/5821509533_7852f20c94_z.jpg
+10. https://live.staticflickr.com/65535/10178129665_26e6889709_z.jpg
+11. https://live.staticflickr.com/65535/39426706315_c2645ea364_z.jpg
+12. https://live.staticflickr.com/65535/15086020983_5996830b99_z.jpg
+
+## t_x1: Bodhi tree whole tree
+1. flickr https://live.staticflickr.com/5778/22671673088_7f88e6e88c_z.jpg
+2. flickr https://live.staticflickr.com/1848/29627993737_ca304aa510_z.jpg
+3. flickr https://live.staticflickr.com/4622/40180558031_dde97b36dc_z.jpg
+4. flickr https://live.staticflickr.com/448/30792083713_65d3116af2_z.jpg
+5. flickr https://live.staticflickr.com/4717/28275141309_de346d6f03_z.jpg
+6. flickr https://live.staticflickr.com/65535/51155402212_f5ae518bf0_z.jpg
+7. flickr https://live.staticflickr.com/5179/5534692728_04ff142965_z.jpg
+8. flickr https://live.staticflickr.com/65535/51934004582_92d8a694f7_z.jpg
+
+## t_x2: tulasi vrindavanam courtyard
+
+
+## q_prohib: cat:Prohibitory road signs in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/100_5087Aurangabad_%286158431423%29.jpg/250px-100_5087Aurangabad_%286158431423%29.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bidhan_Sarani_-_Kolkata_2011-10-22_6269.JPG/250px-Bidhan_Sarani_-_Kolkata_2011-10-22_6269.JPG
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Bullock_cart_sign_india.JPG/250px-Bullock_cart_sign_india.JPG
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/HandCartProhibited.JPG/250px-HandCartProhibited.JPG
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/India-alfa.jpg/250px-India-alfa.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Indian_roadsign_no_wheels.jpg/250px-Indian_roadsign_no_wheels.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/NH11_National_Highway_Haryana_near_Delhi_India_March_2015.jpg/250px-NH11_National_Highway_Haryana_near_Delhi_India_March_2015.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/No_Loud_Music_Allowed%2C_Namdroling.jpg/250px-No_Loud_Music_Allowed%2C_Namdroling.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NoBullockCarts.JPG/250px-NoBullockCarts.JPG
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Overtake_progibition_sign_india.JPG/250px-Overtake_progibition_sign_india.JPG
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Parama-Park_Circus_Flyover_Under_Construction_-_EM_Bypass_-_Kolkata_2010-09-15_7575.JPG/250px-Parama-Park_Circus_Flyover_Under_Construction_-_EM_Bypass_-_Kolkata_2010-09-15_7575.JPG
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Poster_on_a_traffic_sign_anti_caa_shaheen_bagh_new_delhi_7_jan_2020.jpg/120px-Poster_on_a_traffic_sign_anti_caa_shaheen_bagh_new_delhi_7_jan_2020.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ravet-Bridge.jpg/250px-Ravet-Bridge.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Street_in_Kolkata_1.jpg/250px-Street_in_Kolkata_1.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Street_Scene_in_BBD_Bagh_District_-_Kolkata_%282%29.jpg/250px-Street_Scene_in_BBD_Bagh_District_-_Kolkata_%282%29.jpg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Thiksey_Monastery%2C_Ladakh_04.jpg/250px-Thiksey_Monastery%2C_Ladakh_04.jpg
+
+## r_pothole2: potholes road rain puddle
+1. https://live.staticflickr.com/7911/33556460008_485a2a96f7_z.jpg
+2. https://live.staticflickr.com/8204/8205567387_d562016d77_z.jpg
+3. https://live.staticflickr.com/2923/14014522107_0d67c6981f_z.jpg
+4. https://live.staticflickr.com/1842/43395985834_af7b367ebf_z.jpg
+5. https://live.staticflickr.com/65535/53506656159_01704811c1_z.jpg
+6. https://live.staticflickr.com/65535/52751734101_38c6a43cee_z.jpg
+7. https://live.staticflickr.com/3754/33277831931_9b47ae72d2_z.jpg
+8. https://live.staticflickr.com/65535/52661787645_921d7d6ef1_z.jpg
+9. https://live.staticflickr.com/65535/52752663131_f85922298e_z.jpg
+10. https://live.staticflickr.com/65535/51974243568_9f51ac8236_z.jpg
+11. https://live.staticflickr.com/65535/48002811663_433ba3e8a7_z.jpg
+12. https://live.staticflickr.com/4008/4326414683_80e7d63474_z.jpg
+
+## r_muggu: muggu rangoli street
+1. https://live.staticflickr.com/584/22201411931_9f9d27fb74_z.jpg
+2. https://live.staticflickr.com/8427/7817202812_7592a18491_z.jpg
+3. https://live.staticflickr.com/8424/7798215136_96cfb3a84f_z.jpg
+4. https://live.staticflickr.com/8438/7798070114_d74a9ea9a8_z.jpg
+5. https://live.staticflickr.com/7253/7798069162_a1605391d5_z.jpg
+6. https://live.staticflickr.com/8439/7798068308_aef40b4aa3_z.jpg
+7. https://live.staticflickr.com/7107/7817200246_af0e1547db_z.jpg
+8. https://live.staticflickr.com/7119/7798174484_d007c2a099_z.jpg
+9. https://live.staticflickr.com/8301/7798072562_2bf1189e76_z.jpg
+10. https://live.staticflickr.com/8294/7798175282_2706568895_z.jpg
+11. https://live.staticflickr.com/8436/7798173562_7fccc60307_z.jpg
+12. https://live.staticflickr.com/8441/7798075730_e0d86beea4_z.jpg
+
+## p_c5: Barricades in India | Roadworks in India | Roads in Hyderabad, India | Streets in Hyderabad, India | Speed humps | Road traffic barricades | Delineators | f:police barricades delhi | f:hyderabad footpath kerb | f:speed breaker road hump india
+
+## t_x3: painted flower pots plants
+1. flickr https://live.staticflickr.com/1686/24720273732_1a98116134_z.jpg
+2. flickr https://live.staticflickr.com/2625/3994979293_617e32bb57_z.jpg
+3. flickr https://live.staticflickr.com/5472/14285796081_d05dd84c02_z.jpg
+4. flickr https://live.staticflickr.com/7051/6941769355_2e31a4b397_z.jpg
+5. flickr https://live.staticflickr.com/8543/29299656591_ea36a8844c_z.jpg
+6. flickr https://live.staticflickr.com/8576/27793569993_a69df44b6f_z.jpg
+7. flickr https://live.staticflickr.com/8640/29248180300_ace113d4d0_z.jpg
+8. flickr https://live.staticflickr.com/3304/3625285446_47be1a6058_z.jpg
+
+## r_rail: w-beam guardrail road
+1. https://live.staticflickr.com/3245/2326063402_7b2203e0a3_z.jpg
+2. https://live.staticflickr.com/1768/29504580808_e783a8f59a_z.jpg
+3. https://live.staticflickr.com/651/20460922800_6732d6d63d_z.jpg
+4. https://live.staticflickr.com/4545/37648943375_761dfd571a_z.jpg
+5. https://live.staticflickr.com/4091/5013577705_f373a9a6a2_z.jpg
+6. https://live.staticflickr.com/4719/25143126537_cc1e61fef5_z.jpg
+7. https://live.staticflickr.com/4750/39750409945_f2c16802cc_z.jpg
+8. https://live.staticflickr.com/7868/47374176821_115d4227da_z.jpg
+9. https://live.staticflickr.com/4111/5013577843_6929e2e805_z.jpg
+10. https://live.staticflickr.com/4398/37383439771_299aeea692_z.jpg
+11. https://live.staticflickr.com/4600/38447700975_bed520687e_z.jpg
+12. https://live.staticflickr.com/4539/38204130626_3c2b22c92a_z.jpg
+
+## r_cross: hyderabad road signal crossing
+
+
+## r_round: india traffic island roundabout
+1. https://live.staticflickr.com/625/23153148531_2da042449d_z.jpg
+2. https://live.staticflickr.com/65535/52416840325_f4ebe8f146_z.jpg
+3. https://live.staticflickr.com/65535/50235252263_200c902a04_z.jpg
+4. https://live.staticflickr.com/65535/52555083595_64b7d6b8f0_z.jpg
+5. https://live.staticflickr.com/65535/52236133517_ec2e781420_z.jpg
+6. https://live.staticflickr.com/65535/52556597993_32888c90e2_z.jpg
+7. https://live.staticflickr.com/65535/52453710590_a22f1d9093_z.jpg
+8. https://live.staticflickr.com/4883/45455902864_7e6198c8e9_z.jpg
+9. https://live.staticflickr.com/4499/36615341553_a512bba860_z.jpg
+10. https://live.staticflickr.com/65535/52237604545_21f5217325_z.jpg
+11. https://live.staticflickr.com/65535/52275826515_3ef4a765d1_z.jpg
+12. https://live.staticflickr.com/65535/52275826570_06e5bde415_z.jpg
+
+## q_sig: cat:Traffic signals in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/A_Traffic_police_personel_keeping_watch_at_the_traffic_movement_in_the_morning_dense_fog_in_New_Delhi_on_January_29%2C_2007.jpg/250px-A_Traffic_police_personel_keeping_watch_at_the_traffic_movement_in_the_morning_dense_fog_in_New_Delhi_on_January_29%2C_2007.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/A_Traffic_Signal.jpg/250px-A_Traffic_Signal.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ahimsa_Square.jpg/250px-Ahimsa_Square.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Anna_bhau_sathe_chouk..jpg/250px-Anna_bhau_sathe_chouk..jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Azadi_Ka_Amrit_Mahotsav_celebrations_at_Vidyagiri_02.jpg/250px-Azadi_Ka_Amrit_Mahotsav_celebrations_at_Vidyagiri_02.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bharat_Nagar_Square.jpg/250px-Bharat_Nagar_Square.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/CPlant_20.jpg/250px-CPlant_20.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Dhalli_Chowk_Area_-_NH-22_-_Shimla_2014-05-08_2002.JPG/250px-Dhalli_Chowk_Area_-_NH-22_-_Shimla_2014-05-08_2002.JPG
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Dhalli_Chowk_Area_-_NH-22_-_Shimla_2014-05-08_2004.JPG/250px-Dhalli_Chowk_Area_-_NH-22_-_Shimla_2014-05-08_2004.JPG
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dhalli_Chowk_Area_-_NH-22_-_Shimla_2014-05-08_2007.JPG/250px-Dhalli_Chowk_Area_-_NH-22_-_Shimla_2014-05-08_2007.JPG
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Dhalli_Chowk_Area_-_NH-22_-_Shimla_2014-05-08_2008.JPG/250px-Dhalli_Chowk_Area_-_NH-22_-_Shimla_2014-05-08_2008.JPG
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Dhalli_Chowk_Area_-_NH-22_-_Shimla_2014-05-08_2009.JPG/250px-Dhalli_Chowk_Area_-_NH-22_-_Shimla_2014-05-08_2009.JPG
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Dharwad_railway_station_road%2C_Malmaddi.jpg/250px-Dharwad_railway_station_road%2C_Malmaddi.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Eastern_Metropolitan_Bypass_-_Kolkata_2010-09-15_7562.JPG/250px-Eastern_Metropolitan_Bypass_-_Kolkata_2010-09-15_7562.JPG
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Gachibowli_flyover.jpg/250px-Gachibowli_flyover.jpg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/How_close_can_two_traffic_signals_can_be%3F_%28236987352%29.jpg/250px-How_close_can_two_traffic_signals_can_be%3F_%28236987352%29.jpg
+
+## t_x4: Parthenium hysterophorus plant
+1. flickr https://live.staticflickr.com/7489/15736544835_569fd5e7f3_z.jpg
+2. flickr https://live.staticflickr.com/5493/13899064878_2e982b0010_z.jpg
+3. flickr https://live.staticflickr.com/6092/6294288479_156efedc16_z.jpg
+4. flickr https://live.staticflickr.com/1494/25134702535_03f456c8ed_z.jpg
+5. flickr https://live.staticflickr.com/1549/24584586289_ec44dcd22f_z.jpg
+6. flickr https://live.staticflickr.com/1508/24925911506_a9db2b79b4_z.jpg
+7. flickr https://live.staticflickr.com/7307/9317348229_b388a63f8b_z.jpg
+8. flickr https://live.staticflickr.com/4100/4784103099_876e4d8f9d_z.jpg
+
+## r_track: village dirt track india
+1. https://live.staticflickr.com/2096/5767573312_c7dedc4e28_z.jpg
+2. https://live.staticflickr.com/3030/5780476004_5dc9c52169_z.jpg
+3. https://live.staticflickr.com/2573/5780476012_477cee6d87_z.jpg
+4. https://live.staticflickr.com/65535/52208969836_69dbfc7f7e_z.jpg
+5. https://live.staticflickr.com/65535/52208945188_74d3415da3_z.jpg
+6. https://live.staticflickr.com/65535/52209334164_b90e807c55_z.jpg
+7. https://live.staticflickr.com/65535/52208924331_407fed5125_z.jpg
+8. https://live.staticflickr.com/65535/53005882185_1c713c2da5_z.jpg
+9. https://live.staticflickr.com/65535/52209190599_a7c4d61772_z.jpg
+10. https://live.staticflickr.com/65535/52208058577_b7f04d5e7d_z.jpg
+11. https://live.staticflickr.com/65535/52209087393_bcdb67a5b3_z.jpg
+12. https://live.staticflickr.com/65535/52208953871_d02a004350_z.jpg
+
+## r_joint: concrete pavement joint road
+1. https://live.staticflickr.com/3928/18381204464_911c1f074f_z.jpg
+2. https://live.staticflickr.com/8232/8432762284_31f870b183_z.jpg
+3. https://live.staticflickr.com/1597/24481543464_75423a4d16_z.jpg
+4. https://live.staticflickr.com/1519/24744544469_48f4e8f9f9_z.jpg
+5. https://live.staticflickr.com/1678/25018927641_978665600e_z.jpg
+6. https://live.staticflickr.com/3920/14901597486_fc44722da9_z.jpg
+7. https://live.staticflickr.com/4882/45760620264_16a3c557e9_z.jpg
+8. https://live.staticflickr.com/4511/37384517194_de2d24f1ea_z.jpg
+9. https://live.staticflickr.com/3734/9947895684_9465a426ec_z.jpg
+10. https://live.staticflickr.com/1578/24485366593_714ed262c5_z.jpg
+11. https://live.staticflickr.com/4876/45635441582_1156439e09_z.jpg
+12. https://live.staticflickr.com/7022/6523165829_f77c28de9a_z.jpg
+
+## t_x5: Calotropis gigantea plant
+1. flickr https://live.staticflickr.com/7246/8153353786_5291f7d503_z.jpg
+2. flickr https://live.staticflickr.com/4145/5055781068_5583c3aeeb_z.jpg
+3. flickr https://live.staticflickr.com/8060/8209338493_c54b581cba_z.jpg
+4. flickr https://live.staticflickr.com/2639/4165019387_98d78d4455_z.jpg
+5. flickr https://live.staticflickr.com/3490/4033564709_7100a6fe57_z.jpg
+6. flickr https://live.staticflickr.com/4270/35356893035_7e501491fb_z.jpg
+7. flickr https://live.staticflickr.com/1710/26072329645_fa777e98c1_z.jpg
+8. flickr https://live.staticflickr.com/4139/4877157395_a40d8b3905_z.jpg
+
+## r_ramp: flyover retaining wall
+1. https://live.staticflickr.com/4068/4442778637_25c97e92f2_z.jpg
+2. https://live.staticflickr.com/4154/5083565427_d46992d729_z.jpg
+3. https://live.staticflickr.com/6013/6005395151_24ece15131_z.jpg
+4. https://live.staticflickr.com/65535/6930789322_6c5794d174_z.jpg
+5. https://live.staticflickr.com/65535/9484237373_730a2e21ea_z.jpg
+6. https://live.staticflickr.com/65535/52427197944_74ded33c1a_z.jpg
+7. https://live.staticflickr.com/65535/52446833613_cdc93ea339_z.jpg
+8. https://live.staticflickr.com/4253/34700075330_9ed1bbcd77_z.jpg
+9. https://live.staticflickr.com/65535/51949556373_d9b03d6b18_z.jpg
+10. https://live.staticflickr.com/3795/9486168002_7c6475869f_z.jpg
+11. https://live.staticflickr.com/65535/46066413954_7e801919dc_z.jpg
+12. https://live.staticflickr.com/4224/34680880470_d2283606e7_z.jpg
+
+## t_x6: road median plants India
+1. flickr https://live.staticflickr.com/1721/28703893158_678cc7738d_z.jpg
+2. flickr https://live.staticflickr.com/7083/7192631968_8e0949bc75_z.jpg
+3. flickr https://live.staticflickr.com/74/222463836_016dadc7db_z.jpg
+4. flickr https://live.staticflickr.com/2915/14581971339_36b170d52e_z.jpg
+5. flickr https://live.staticflickr.com/7237/6877266236_39e552f623_z.jpg
+6. flickr https://live.staticflickr.com/7209/6867246642_b257e1b8d0_z.jpg
+7. flickr https://live.staticflickr.com/7049/7020356371_d604fb27a2_z.jpg
+8. flickr https://live.staticflickr.com/8046/8098799971_479952a844_z.jpg
+
+## r_cross: hyderabad junction
+1. https://live.staticflickr.com/1275/965901148_f88c3d947b_z.jpg
+2. https://live.staticflickr.com/2041/1802356591_e7b33ce85f_z.jpg
+3. https://live.staticflickr.com/65535/54922517653_22f37f4619_z.jpg
+4. https://live.staticflickr.com/65535/54924322796_09620a2ca7_z.jpg
+5. https://live.staticflickr.com/65535/54926663000_3296a7de3a_z.jpg
+6. https://live.staticflickr.com/1322/1009589619_2653767196_z.jpg
+7. https://live.staticflickr.com/65535/54924581114_35a2e60642_z.jpg
+8. https://live.staticflickr.com/65535/54924322731_4e251227cc_z.jpg
+9. https://live.staticflickr.com/5173/5403705765_0e76b0d326_z.jpg
+10. https://live.staticflickr.com/65535/54926607464_3d44da574b_z.jpg
+11. https://live.staticflickr.com/8646/16079105981_c18179cfe0_z.jpg
+12. https://live.staticflickr.com/65535/54926663015_b8ab986170_z.jpg
+
+## q_track: cat:Hyderabad Metro
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Hyderabad_Metro_Blue_Line_14042019.jpg/500px-Hyderabad_Metro_Blue_Line_14042019.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Assembly_metro_station_track%2C_Hyderabad.jpg/250px-Assembly_metro_station_track%2C_Hyderabad.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Assembly_Road_Hyd.jpg/250px-Assembly_Road_Hyd.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Blue_Metro_rail_near_Begumpet_metro_station.jpg/250px-Blue_Metro_rail_near_Begumpet_metro_station.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Customers_of_Hyderabad_metro.jpg/250px-Customers_of_Hyderabad_metro.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Fire_station_1.jpg/250px-Fire_station_1.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Fourth_arm_for_entry_and_exit_from_Raidurg_metro_station.jpg/250px-Fourth_arm_for_entry_and_exit_from_Raidurg_metro_station.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Habsiguda_Road.jpg/250px-Habsiguda_Road.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Habsiguda_Road11.jpg/250px-Habsiguda_Road11.jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Hiteccitymetro.jpg/250px-Hiteccitymetro.jpg
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Hiteccitymetromedicover.jpg/250px-Hiteccitymetromedicover.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Hitecmetrohhyd.jpg/250px-Hitecmetrohhyd.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Hyderabad_Airport_Express_Metro_foundation.jpg/250px-Hyderabad_Airport_Express_Metro_foundation.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Hyderabad_Metro_at_Uppal_01.jpg/250px-Hyderabad_Metro_at_Uppal_01.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Hyderabad_Metro_at_Uppal_02.jpg/250px-Hyderabad_Metro_at_Uppal_02.jpg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Hyderabad_Metro_at_Uppal_03.jpg/250px-Hyderabad_Metro_at_Uppal_03.jpg
+17. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hyderabad_Metro_Rail_Bhavan.jpg/250px-Hyderabad_Metro_Rail_Bhavan.jpg
+18. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Hyderabad_Metro_red_line_viaduct_at_Koti.jpg/250px-Hyderabad_Metro_red_line_viaduct_at_Koti.jpg
+19. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Hyderabad_metro_station_.jpg/250px-Hyderabad_metro_station_.jpg
+20. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Hyderabad_Metro_Train_Trail_run.jpg/250px-Hyderabad_Metro_Train_Trail_run.jpg
+21. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hyderabadairportmetro_foundation_stone.jpg/250px-Hyderabadairportmetro_foundation_stone.jpg
+22. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Hyderabadmetro.jpg/250px-Hyderabadmetro.jpg
+23. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Hyderabadmetrosmartcardnebula.jpg/250px-Hyderabadmetrosmartcardnebula.jpg
+24. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/L%26T_Metro_Rail_%28Hyderabad%29_Limited_in_Uppal.jpg/250px-L%26T_Metro_Rail_%28Hyderabad%29_Limited_in_Uppal.jpg
+
+## r_zebra: india zebra crossing
+1. https://live.staticflickr.com/8291/7860647570_137d5624e3_z.jpg
+2. https://live.staticflickr.com/8424/7860646292_e4f241bc2d_z.jpg
+3. https://live.staticflickr.com/1089/1104198816_bb07024adb_z.jpg
+4. https://live.staticflickr.com/65535/50358342328_c9697404e1_z.jpg
+5. https://live.staticflickr.com/7429/16353382292_79ff2a8907_z.jpg
+6. https://live.staticflickr.com/126/396146464_28678f6764_z.jpg
+7. https://live.staticflickr.com/8687/16904039745_6e5334a103_z.jpg
+8. https://live.staticflickr.com/4083/5187411846_2b1235cc86_z.jpg
+9. https://live.staticflickr.com/1615/24428059620_115763ef78_z.jpg
+10. https://live.staticflickr.com/4353/36452587722_9b1c8bfdc4_z.jpg
+11. https://live.staticflickr.com/4527/26905863509_3ef81af9e4_z.jpg
+12. https://live.staticflickr.com/5473/9323583249_d4c5a49d00_z.jpg
+
+## t_x7: Azadirachta indica trunk bark
+1. flickr https://live.staticflickr.com/3510/3745732191_124317f3ec_z.jpg
+2. flickr https://live.staticflickr.com/7067/7007740425_91e8ee9814_z.jpg
+3. flickr https://live.staticflickr.com/3568/3389789604_2b09550445_z.jpg
+4. flickr https://live.staticflickr.com/874/39440408070_46d3ae6a98_z.jpg
+
+## r_nala: stone pitching canal bridge
+1. https://live.staticflickr.com/65535/55714765964_c5e970aae4_z.jpg
+2. https://live.staticflickr.com/65535/55606366266_eceba27241_z.jpg
+3. https://live.staticflickr.com/65535/55606772070_31e7620198_z.jpg
+4. https://live.staticflickr.com/65535/50515079976_2a85500e56_z.jpg
+5. https://live.staticflickr.com/65535/55601335097_ff5c193d27_z.jpg
+6. https://live.staticflickr.com/65535/55320924234_69ff91aa27_z.jpg
+7. https://live.staticflickr.com/65535/55633260265_4d6b6352ec_z.jpg
+8. https://live.staticflickr.com/65535/55666607439_c1a29bd1cc_z.jpg
+9. https://live.staticflickr.com/65535/55479864085_b1a5b7c104_z.jpg
+10. https://live.staticflickr.com/65535/54942518311_84dd319457_z.jpg
+11. https://live.staticflickr.com/65535/55602758325_3dfe82278f_z.jpg
+12. https://live.staticflickr.com/65535/54681249849_5d78157371_z.jpg
+
+## t_x8: Tridax procumbens
+1. flickr https://live.staticflickr.com/65535/52113552547_da9f51da31_z.jpg
+2. flickr https://live.staticflickr.com/1467/24057169033_446af23ac7_z.jpg
+3. flickr https://live.staticflickr.com/4246/34508669800_5e4271e6ae_z.jpg
+4. flickr https://live.staticflickr.com/65535/52575365455_c3341fd6fe_z.jpg
+5. flickr https://live.staticflickr.com/65535/48883395183_9ac0e77a04_z.jpg
+6. flickr https://live.staticflickr.com/65535/52987959742_cde3c94773_z.jpg
+7. flickr https://live.staticflickr.com/65535/52991127123_b582dded94_z.jpg
+8. flickr https://live.staticflickr.com/65535/48714788028_7786c59133_z.jpg
+
+## r_mud2: india village path
+1. https://live.staticflickr.com/4428/36193497280_619bba8028_z.jpg
+2. https://live.staticflickr.com/8021/7295306358_85b91d4990_z.jpg
+3. https://live.staticflickr.com/7292/8732933954_544a068b0f_z.jpg
+4. https://live.staticflickr.com/7160/6701359989_3f250b19e0_z.jpg
+5. https://live.staticflickr.com/7170/6712700771_b7ea822bfe_z.jpg
+6. https://live.staticflickr.com/8518/8375267941_3903d4c2d2_z.jpg
+7. https://live.staticflickr.com/893/26628019067_908e0e0e47_z.jpg
+8. https://live.staticflickr.com/8027/7158849789_8868d85cfe_z.jpg
+9. https://live.staticflickr.com/7421/26792699450_f9cb794b58_z.jpg
+10. https://live.staticflickr.com/8274/30029150891_c597b34b9e_z.jpg
+11. https://live.staticflickr.com/8119/29731165540_160ab39902_z.jpg
+12. https://live.staticflickr.com/65535/51257493333_e8b8ec2f03_z.jpg
+
+## r_mud3: dirt road ruts
+1. https://live.staticflickr.com/855/41921006380_13918ff025_z.jpg
+2. https://live.staticflickr.com/4719/39993788241_deff356143_z.jpg
+3. https://live.staticflickr.com/65535/39993785581_472c85612e_z.jpg
+4. https://live.staticflickr.com/4216/35106579190_0855beed61_z.jpg
+5. https://live.staticflickr.com/947/40450700840_ffe4d7521d_z.jpg
+6. https://live.staticflickr.com/4258/34897028280_0ddd671469_z.jpg
+7. https://live.staticflickr.com/4821/45605744255_c69bf4bbe0_z.jpg
+8. https://live.staticflickr.com/4009/4433300397_92f075b0a0_z.jpg
+9. https://live.staticflickr.com/2410/2126626937_75b39f3403_z.jpg
+10. https://live.staticflickr.com/2301/2127353262_b5b04858ca_z.jpg
+11. https://live.staticflickr.com/3706/13134104813_77f6e1ea38_z.jpg
+12. https://live.staticflickr.com/7823/46211372025_e627df7b71_z.jpg
+
+## q_fly3: cat:P. V. Narasimha Rao Expressway
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/PV_Narasimha_Rao_Expressway.jpg/500px-PV_Narasimha_Rao_Expressway.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/PV_Narasimha_Rao_Expressway.jpg/250px-PV_Narasimha_Rao_Expressway.jpg
+
+## r_rail: road guard rail highway
+1. https://live.staticflickr.com/4632/39195481035_1bb3e9bff8_z.jpg
+2. https://live.staticflickr.com/8028/7511110684_522131d768_z.jpg
+3. https://live.staticflickr.com/3178/3078152025_57701053cc_z.jpg
+4. https://live.staticflickr.com/2905/14276070401_de091fbf18_z.jpg
+5. https://live.staticflickr.com/3582/3420871869_ff742905b9_z.jpg
+6. https://live.staticflickr.com/3481/3317274229_f70ac3f4ef_z.jpg
+7. https://live.staticflickr.com/5529/14338263259_7baf9b441a_z.jpg
+8. https://live.staticflickr.com/1559/24089892673_1e9f7d2267_z.jpg
+9. https://live.staticflickr.com/5253/5556113458_fb274468d1_z.jpg
+10. https://live.staticflickr.com/4125/5042859596_1181116c1b_z.jpg
+11. https://live.staticflickr.com/3202/2680179831_be7a88445e_z.jpg
+12. https://live.staticflickr.com/5019/5556215828_a5750f5822_z.jpg
+
+## q_mand: cat:Mandatory road signs in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/20110422_Mumbai_013_%285715762412%29.jpg/250px-20110422_Mumbai_013_%285715762412%29.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Toll_gate_on_Vijayawada_-_Hyderabad_highway.jpg/250px-Toll_gate_on_Vijayawada_-_Hyderabad_highway.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Toll_Plaza_near_Chillakallu_village.jpg/250px-Toll_Plaza_near_Chillakallu_village.jpg
+
+## q_ped: cat:Pedestrian-related road signs in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Esplanade_Row_-_Kolkata_2015-02-07_2132.JPG/250px-Esplanade_Row_-_Kolkata_2015-02-07_2132.JPG
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Pondichery_Panneau1.jpg/250px-Pondichery_Panneau1.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/School_roadsign_Mysore.jpg/250px-School_roadsign_Mysore.jpg
+
+## p_c6: Cycle lanes in Hyderabad, India | Road markings in India | Speed bumps in India | Rumble strips | Raised pavement markers | Parking road markings | Painted kerbs | Damaged road markings | Traffic barrels | Sidewalks in Kolkata | Roads in Gachibowli | Roads in Secunderabad
+
+## q_lp: cat:Lamp posts in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/A_Golden_Evening_%2832103875%29.jpeg/250px-A_Golden_Evening_%2832103875%29.jpeg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/A_kind_of_lamp_in_jama_masjid.jpg/250px-A_kind_of_lamp_in_jama_masjid.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/A_street_in_Hyderabad.jpg/250px-A_street_in_Hyderabad.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Agra%2C_Taj_Mahal_%282002%29_32.jpg/250px-Agra%2C_Taj_Mahal_%282002%29_32.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Amal_College_of_Advanced_Studies_main_block.JPG/250px-Amal_College_of_Advanced_Studies_main_block.JPG
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/AMCHI_MUMBAI_CST_%28_VINTAGE_LAMP-POST_%29_click_by_Abhijit_Malandkar.jpg/250px-AMCHI_MUMBAI_CST_%28_VINTAGE_LAMP-POST_%29_click_by_Abhijit_Malandkar.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Decorated_Lamp_post_near_Omkareshwar_mandir_pune.jpg/250px-Decorated_Lamp_post_near_Omkareshwar_mandir_pune.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Example_of_night_photography_at_The_Garden_of_Five_Senses%2C_New_Delhi.JPG/250px-Example_of_night_photography_at_The_Garden_of_Five_Senses%2C_New_Delhi.JPG
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Garden_of_Five_Senses_%282%29.JPG/250px-The_Garden_of_Five_Senses_%282%29.JPG
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Eastern_Metropolitan_Bypass_-_Science_City_Area_-_Calcutta_1993-Monsoon_721.JPG/250px-Eastern_Metropolitan_Bypass_-_Science_City_Area_-_Calcutta_1993-Monsoon_721.JPG
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Evening_View_at_New_Chopati_Ajmer%2C_Rajasthan%2C_India.jpg/250px-Evening_View_at_New_Chopati_Ajmer%2C_Rajasthan%2C_India.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Falaknuma_Palace_%2823338759846%29.jpg/250px-Falaknuma_Palace_%2823338759846%29.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_on_tawi_bridge_jammu.jpg/250px-Flag_on_tawi_bridge_jammu.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag%2C_lamp_post_and_skies%2C_The_Ridge%2C_Shimla.jpg/250px-Flag%2C_lamp_post_and_skies%2C_The_Ridge%2C_Shimla.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Garden_Lamp.jpg/250px-Garden_Lamp.jpg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Jaipur_%2810%29.jpg/250px-Jaipur_%2810%29.jpg
+
+## q_lightp: cat:Light poles in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/A_Rainbow.jpg/250px-A_Rainbow.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/ACA-VDCA_stadium_flood_light_pole_at_Madhurawada.jpg/250px-ACA-VDCA_stadium_flood_light_pole_at_Madhurawada.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Capturing_others.jpg/250px-Capturing_others.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Come_Take_A_Walk_On_Indian_Roads.jpg/250px-Come_Take_A_Walk_On_Indian_Roads.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Light_Pole_-_Jaisalmer_India_%281508724935%29.jpg/250px-Light_Pole_-_Jaisalmer_India_%281508724935%29.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Light_pole%2C_Dr_Ambedkar_Veedhi%2C_Bengaluru_%2801%29.jpg/250px-Light_pole%2C_Dr_Ambedkar_Veedhi%2C_Bengaluru_%2801%29.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Light_pole%2C_Vidhana_Soudha_garden%2C_Bengaluru_%2801%29.jpg/250px-Light_pole%2C_Vidhana_Soudha_garden%2C_Bengaluru_%2801%29.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/SharonVisit.jpg/250px-SharonVisit.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Street_light_07092012..jpg/250px-Street_light_07092012..jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Street_light2.JPG/250px-Street_light2.JPG
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Street_light3.JPG/250px-Street_light3.JPG
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Streetlight1.JPG/250px-Streetlight1.JPG
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Vellore_High_Way_NH4.jpg/250px-Vellore_High_Way_NH4.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Vidhana_Soudha_garden%2C_west_exposure_%2801%29.jpg/250px-Vidhana_Soudha_garden%2C_west_exposure_%2801%29.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Web_of_connections_on_a_Delhi_pole.jpg/250px-Web_of_connections_on_a_Delhi_pole.jpg
+
+## q_warnin: cat:Warning road signs in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/4_lane_roads_network_highway_infrastructure_NH_47_in_Kerala_India.jpg/250px-4_lane_roads_network_highway_infrastructure_NH_47_in_Kerala_India.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Aruvikkara_Street.jpg/250px-Aruvikkara_Street.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Balussery_image.jpg/250px-Balussery_image.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Control_your_nerves_sign_india.JPG/250px-Control_your_nerves_sign_india.JPG
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Hospet-Tunnel-From-Reservoir.JPG/250px-Hospet-Tunnel-From-Reservoir.JPG
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Kardhung_La_%2828321901530%29.jpg/250px-Kardhung_La_%2828321901530%29.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Left_hand_curve_sign.jpg/250px-Left_hand_curve_sign.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Margao%2C_silnice.jpg/250px-Margao%2C_silnice.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/National_Highway_114A_near_Dumka%2C_Jharkhand_11.jpg/250px-National_Highway_114A_near_Dumka%2C_Jharkhand_11.jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/National_Highway_Road_network_Rajasthan_India_March_2015.jpg/250px-National_Highway_Road_network_Rajasthan_India_March_2015.jpg
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/NH12_Highway_Rajasthan_Road_India.jpg/250px-NH12_Highway_Rajasthan_Road_India.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/NH3_-_Mumbai_-_Nashik_Highway_signboard.jpg/250px-NH3_-_Mumbai_-_Nashik_Highway_signboard.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Pedestrian_sign_12.jpg/250px-Pedestrian_sign_12.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Right_Hand_curve_sign.jpg/250px-Right_Hand_curve_sign.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Road_sign_Bangalore.jpg/250px-Road_sign_Bangalore.jpg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Road_signs_of_villages_in_India.jpg/250px-Road_signs_of_villages_in_India.jpg
+
+## q_info: cat:Informational road signs in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/U_turn_ahead_sign.jpg/250px-U_turn_ahead_sign.jpg
+
+## q_bus: cat:Bus stops in Hyderabad, India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Hyderabad_Streets_BusStop.jpg/250px-Hyderabad_Streets_BusStop.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Lpul_bstop.jpg/250px-Lpul_bstop.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Sr_nagar%2Cbus_stop.hyd.jpg/250px-Sr_nagar%2Cbus_stop.hyd.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Tarnaka_bus_stop.jpg/250px-Tarnaka_bus_stop.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Waiting_for_bus_at_a_bus_stop_in_Hyderabad.jpg/250px-Waiting_for_bus_at_a_bus_stop_in_Hyderabad.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Women%27s_college_Busstop.jpg/250px-Women%27s_college_Busstop.jpg
+
+## p_c7: Striped traffic cones | Road drains | Gutters in India | Sewers in India | W-beam guard rails | Guardrails | Highway guardrails | Bridge railings | Bridge parapets | Rubber speed bumps | Roads in HITEC City | Inner Ring Road, Hyderabad | Road surface arrow markings | Arrows on roads | f:rubber speed bump | f:hyderabad footpath | f:open drain india | f:road arrow marking asphalt | f:guard rail highway india
+
+## q_hyst: cat:Streets in Hyderabad, India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2007_Hyderabad_Street_mornings.jpg/250px-2007_Hyderabad_Street_mornings.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2013_Hyderabad_blasts_5.JPG/250px-2013_Hyderabad_blasts_5.JPG
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2016_April_Hyderabad_India_Trip_%2826027196090%29.jpg/250px-2016_April_Hyderabad_India_Trip_%2826027196090%29.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2016_April_Hyderabad_India_Trip_%2826233791681%29.jpg/250px-2016_April_Hyderabad_India_Trip_%2826233791681%29.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2016_April_Hyderabad_India_Trip_%2826300057175%29.jpg/250px-2016_April_Hyderabad_India_Trip_%2826300057175%29.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/A_beauty_of_Hyderabad%2C_the_Charminar.jpg/250px-A_beauty_of_Hyderabad%2C_the_Charminar.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/A_big_building_near_king_koti.JPG/250px-A_big_building_near_king_koti.JPG
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/A_Flooded_Colony_in_Hyderabad.jpg/250px-A_Flooded_Colony_in_Hyderabad.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/A_junction_on_Midnspace_Madhapur_road.jpg/250px-A_junction_on_Midnspace_Madhapur_road.jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/A_street_in_Hyderabad.jpg/250px-A_street_in_Hyderabad.jpg
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Aadi_Hindu_Bhavan_Koti.jpg/250px-Aadi_Hindu_Bhavan_Koti.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Abids_Circle%2C_Hyderabad.jpg/250px-Abids_Circle%2C_Hyderabad.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Abids_Circle.jpg/250px-Abids_Circle.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Abids_Hyderabad_Street.JPG/250px-Abids_Hyderabad_Street.JPG
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Abids_hyderabad.jpg/250px-Abids_hyderabad.jpg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Abids_MPM_shopping_mall.jpg/250px-Abids_MPM_shopping_mall.jpg
+17. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Abids_road%2C_Hyderabad.jpg/250px-Abids_road%2C_Hyderabad.jpg
+18. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/AbidsBigbazaar.jpg/250px-AbidsBigbazaar.jpg
+19. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Aditya_Enclave_-_Ameerpet_-_Hyderabad.jpg/250px-Aditya_Enclave_-_Ameerpet_-_Hyderabad.jpg
+20. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Afzalgung.jpg/250px-Afzalgung.jpg
+21. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/AfzalGunj_Hyderabad.jpg/250px-AfzalGunj_Hyderabad.jpg
+22. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/AG_Office%2C_Hyderabad.jpg/250px-AG_Office%2C_Hyderabad.jpg
+23. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Amberpet.jpg/250px-Amberpet.jpg
+24. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ameerpet_area_of_Hyderabad_in_Telengana_01.jpg/250px-Ameerpet_area_of_Hyderabad_in_Telengana_01.jpg
+
+## p_c8: Arrow road markings | Bus stop road markings | Cycle road markings | School zone road markings | Slow road markings | Speed limit road markings | Stop road markings | Yield road markings | Yellow box junction | Box junctions | Box junctions in India | Chevron road markings
+
+## q_fly: cat:Overpasses in Hyderabad, India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Aramghar_flyover%2C_Hyderabad.jpg/250px-Aramghar_flyover%2C_Hyderabad.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Aramghar_flyover.jpg/250px-Aramghar_flyover.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Automobile_light_trails_on_Kaithalapur_flyover.jpg/250px-Automobile_light_trails_on_Kaithalapur_flyover.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bachupally_Flyover_Hyderabad_Telangana_India_%2813660%29.jpg/250px-Bachupally_Flyover_Hyderabad_Telangana_India_%2813660%29.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bachupally_Flyover_Hyderabad_Telangana_India_%2816651%29.jpg/250px-Bachupally_Flyover_Hyderabad_Telangana_India_%2816651%29.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Bachupally_Flyover_Hyderabad_Telangana_India_%2828694%29.jpg/250px-Bachupally_Flyover_Hyderabad_Telangana_India_%2828694%29.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Bachupally_Flyover_Hyderabad_Telangana_India_%2860227%29.jpg/250px-Bachupally_Flyover_Hyderabad_Telangana_India_%2860227%29.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Bachupally_Flyover_Hyderabad_Telangana_India.jpg/250px-Bachupally_Flyover_Hyderabad_Telangana_India.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Basheerbagh_.jpg/250px-Basheerbagh_.jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Basheerbagh_Fly_over.jpg/250px-Basheerbagh_Fly_over.jpg
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Basheerbhag_flyover%2C_Hyderabad.jpg/250px-Basheerbhag_flyover%2C_Hyderabad.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Begumpet_main_road_from_Metro_station.jpg/250px-Begumpet_main_road_from_Metro_station.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Chandrayalagutta_flyover.jpg/250px-Chandrayalagutta_flyover.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Electronic_City_Phase2_Divesion_-_panoramio.jpg/250px-Electronic_City_Phase2_Divesion_-_panoramio.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Elephanta_Bridge_Secunderabad.jpg/250px-Elephanta_Bridge_Secunderabad.jpg
+
+## q_fly2: cat:PJR Flyover, Hyderabad
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Gachibowli_Junction_and_PJR_Flyover_Urban_Infrastructure.jpg/250px-Gachibowli_Junction_and_PJR_Flyover_Urban_Infrastructure.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Native_plantations_and_landscaping_beneath_Hyderabad_flyover.jpg/250px-Native_plantations_and_landscaping_beneath_Hyderabad_flyover.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Nightscape_of_Hyderabad_PJR_Flyover_in_Motion.jpg/250px-Nightscape_of_Hyderabad_PJR_Flyover_in_Motion.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/PJR_Flyover_Aerial_View_Daytime.jpg/250px-PJR_Flyover_Aerial_View_Daytime.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/PJR_Flyover_at_Night_Illuminated_Skyline.jpg/250px-PJR_Flyover_at_Night_Illuminated_Skyline.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Sculptural_installation_and_green_corridor_under_PJR_Flyover.jpg/250px-Sculptural_installation_and_green_corridor_under_PJR_Flyover.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Urban_landscaping_under_PJR_Flyover%2C_Hyderabad.jpg/250px-Urban_landscaping_under_PJR_Flyover%2C_Hyderabad.jpg
+
+## q_flyin: cat:Road bridges in Hyderabad, India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/AfzalGunj_Hyderabad.jpg/250px-AfzalGunj_Hyderabad.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Musi_right2.jpg/250px-Musi_right2.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Musi_River_from_Nayapul.jpg/250px-Musi_River_from_Nayapul.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Musi_River_Scene_1895.jpg/250px-Musi_River_Scene_1895.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Nayapul_bridge.jpg/250px-Nayapul_bridge.jpg
+
+## q_prio: cat:Priority road signs in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Allahabad_Bypass.jpg/250px-Allahabad_Bypass.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Puri-Cuttack_road_NH_316_%2830618254031%29.jpg/250px-Puri-Cuttack_road_NH_316_%2830618254031%29.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Trees_stop.jpg/250px-Trees_stop.jpg
+
+## q_dir: cat:Directional road signs in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/A_traffic_signboard_in_Rohtak.jpg/250px-A_traffic_signboard_in_Rohtak.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Belghoria_Expressway_-_Kolkata_2011-09-09_4951.JPG/250px-Belghoria_Expressway_-_Kolkata_2011-09-09_4951.JPG
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/DelhiFlyover_EDITED.jpg/250px-DelhiFlyover_EDITED.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Direction_Board.jpg/250px-Direction_Board.jpg
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/KarveRoad.jpg/250px-KarveRoad.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Maa_Flyover_Ramp_-_EM_Byepass_-_Kolkata_2017-07-15_1515.JPG/250px-Maa_Flyover_Ramp_-_EM_Byepass_-_Kolkata_2017-07-15_1515.JPG
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Mehsana_02.jpg/250px-Mehsana_02.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mumbai-Road-Sign.jpg/250px-Mumbai-Road-Sign.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nehru_ORR2.JPG/250px-Nehru_ORR2.JPG
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Perunal_032.JPG/250px-Perunal_032.JPG
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Road_in_India_%285472802655%29.jpg/250px-Road_in_India_%285472802655%29.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Road_sign_in_Madhya_Pradesh_01.jpg/250px-Road_sign_in_Madhya_Pradesh_01.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Road_sign_in_Madhya_Pradesh.jpg/250px-Road_sign_in_Madhya_Pradesh.jpg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Road_sign_saying_keoladeo_national_park_JEG2516.jpg/250px-Road_sign_saying_keoladeo_national_park_JEG2516.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Sion_Panvel_Highway_Kharghar_exit.jpeg/250px-Sion_Panvel_Highway_Kharghar_exit.jpeg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Street_in_Varanasi_%283428439150%29.jpg/250px-Street_in_Varanasi_%283428439150%29.jpg
+
+## q_hill: cat:Transformers in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Trailer_Transport_in_India.jpg/250px-Trailer_Transport_in_India.jpg
+
+## q_ta2: cat:Overpass bridges in India
+1. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Agartala_Flyover.jpg/250px-Agartala_Flyover.jpg
+2. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Around_and_near_Anand_Bhavan%2C_Swaraj_Bhavan%2C_Allahabad%2C_IRCTC_2017_%2810%29.jpg/250px-Around_and_near_Anand_Bhavan%2C_Swaraj_Bhavan%2C_Allahabad%2C_IRCTC_2017_%2810%29.jpg
+3. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Double_decker.jpg/250px-Double_decker.jpg
+4. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/FLY_OVER_ON_S.G.ROAD.JPG/250px-FLY_OVER_ON_S.G.ROAD.JPG
+5. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Flyover_on_National_Highway_%28NH_5%29_near_Panikoili.jpg/250px-Flyover_on_National_Highway_%28NH_5%29_near_Panikoili.jpg
+6. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flyover_railway_station_budaun.jpg/250px-Flyover_railway_station_budaun.jpg
+7. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/From_OMP_Flyover_-_panoramio.jpg/250px-From_OMP_Flyover_-_panoramio.jpg
+8. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Green_pedestrian-friendly_zone_under_flyover.jpg/250px-Green_pedestrian-friendly_zone_under_flyover.jpg
+9. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Hindan_Cannal_Vasundhara_Ghaziabad.jpg/250px-Hindan_Cannal_Vasundhara_Ghaziabad.jpg
+10. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Homeless_Man_in_India_sleeping_on_blanket_under_a_bridge.jpg/250px-Homeless_Man_in_India_sleeping_on_blanket_under_a_bridge.jpg
+11. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Homeless_man_sleeping_on_bench_in_India.jpg/250px-Homeless_man_sleeping_on_bench_in_India.jpg
+12. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Imphal_city.jpg/250px-Imphal_city.jpg
+13. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Koramnagala-Ejipura_flyover_WIP_at_Bengaluru%2C_India_Oct_08%2C_2025_12-15-13_AM.jpeg/250px-Koramnagala-Ejipura_flyover_WIP_at_Bengaluru%2C_India_Oct_08%2C_2025_12-15-13_AM.jpeg
+14. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nagole_flyover.jpg/250px-Nagole_flyover.jpg
+15. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/NH363_Mancherial_Ring_Road_Interchange.jpg/250px-NH363_Mancherial_Ring_Road_Interchange.jpg
+16. commons https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/OMP_Flyover_-_panoramio_%281%29.jpg/250px-OMP_Flyover_-_panoramio_%281%29.jpg
