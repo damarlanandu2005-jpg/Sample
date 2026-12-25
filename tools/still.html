@@ -1,0 +1,40 @@
+<!doctype html><style>body{margin:0}</style><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three';
+import * as LIB from '/lib/library.js';
+/* One picture of one spot, with every library model at its full size and real sun shadows. */
+window.render=async view=>{
+  await LIB.load('04_houses','05_city','07_nature','08_animals');
+  const get=u=>fetch('/built/'+u),base=await(await get('data/base.json')).json(),G=base.terrain,H=new Int16Array(await(await get('data/terrain.bin')).arrayBuffer()),models=await(await get('data/models.json')).json();
+  const CAT=Object.entries(models).map(([name,v])=>({name:/^(HS|HC|AP|OC|CT-00[12457]|CT-01[89]|PB|PT-00[56])/.test(v.code)?v.code:name,size:v.size,c:v.c,code:v.code}));
+  const holes=base.landmarks.filter(l=>models[l.id]).map(l=>[...l.position,Math.min(45,Math.max(models[l.id].size[0],models[l.id].size[2])*.42)]);
+  const w=new Worker('/built/worker.js',{type:'module'});w.postMessage({cmd:'init',grid:G,heights:H.slice().buffer,holes,cat:CAT,areas:base.areas});
+  const tile=await new Promise((ok,no)=>{w.onmessage=e=>e.data.error?no(Error(e.data.error)):ok(e.data.out);w.postMessage({cmd:'tile',ix:-3,iz:0,at:base.where['-3,0'],id:1})});
+  const ground=(x,z)=>{let u=(x-G.x0)/G.step,v=(z-G.z0)/G.step;const i=u|0,j=v|0,a=u-i,b=v-j,h=(i,j)=>H[j*G.cols+i]/10;return a+b<=1?h(i,j)+(h(i+1,j)-h(i,j))*a+(h(i,j+1)-h(i,j))*b:h(i+1,j+1)+(h(i,j+1)-h(i+1,j+1))*(1-a)+(h(i+1,j)-h(i+1,j+1))*(1-b)};
+  /* spot: the longest stretch of a wide road near Jagadamba */
+  let best=null,score=-1;for(const r of tile.roads)if(r.type===2||r.type===4)for(let i=1;i<r.pts.length;i++){const a=r.pts[i-1],b=r.pts[i],L=Math.hypot(b[0]-a[0],b[1]-a[1]),d=Math.hypot(a[0]+2869,a[1]-538),s=Math.min(L,60)-d*.2;if(d<300&&s>score){score=s;best={a,b,L,w:r.width}}}
+  const ux=(best.b[0]-best.a[0])/best.L,uz=(best.b[1]-best.a[1])/best.L,at=(along,side)=>[best.a[0]+ux*along-uz*side,best.a[1]+uz*along+ux*side];
+  const V=[{eye:at(-6,best.w*.28),h:1.8,look:at(30,0),lh:3,fov:62},{eye:at(-22,best.w*.9),h:14,look:at(24,0),lh:2,fov:55},{eye:at(-2,best.w*.2),h:1.1,look:at(9,best.w*.75),lh:1,fov:55}][view];
+  const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});renderer.setSize(1080,1920);renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;document.body.appendChild(renderer.domElement);
+  const scene=new T.Scene();scene.background=new T.Color('#a9d4f2');scene.fog=new T.Fog('#c4deee',120,600);
+  const eye=new T.Vector3(V.eye[0],ground(...V.eye)+V.h,V.eye[1]),look=new T.Vector3(V.look[0],ground(...V.look)+V.lh,V.look[1]);
+  const cam=new T.PerspectiveCamera(V.fov,1080/1920,.1,1500);cam.position.copy(eye);cam.lookAt(look);
+  scene.add(new T.HemisphereLight('#dceeff','#8d7a5c',1.5));const sun=new T.DirectionalLight('#fff0d2',2.4);const mid=eye.clone().lerp(look,.7);
+  sun.position.set(mid.x+45,mid.y+70,mid.z+30);sun.target.position.copy(mid);sun.castShadow=true;sun.shadow.mapSize.set(4096,4096);const s=sun.shadow.camera;s.left=s.bottom=-60;s.right=s.top=60;s.near=1;s.far=220;sun.shadow.bias=-.0004;sun.shadow.normalBias=.04;scene.add(sun,sun.target);
+  /* ground and roads */
+  {const g=new T.PlaneGeometry(900,900,150,150);g.rotateX(-Math.PI/2);g.translate(mid.x,0,mid.z);const p=g.attributes.position;for(let i=0;i<p.count;i++)p.setY(i,ground(p.getX(i),p.getZ(i))-.02);g.computeVertexNormals();
+   const m=new T.Mesh(g,new T.MeshLambertMaterial({color:'#b3ab84'}));m.receiveShadow=true;scene.add(m)}
+  {const d=tile.mesh,P=[],C=[];for(let i=0;i<d.p.length/3;i+=3){if(d.b[i*3+1]<1e8&&(d.b[i*3]||d.b[i*3+2]))continue;for(let k=i*3;k<i*3+9;k++){P.push(d.p[k]);const v=d.c[k]/255;C.push(v<.04045?v/12.92:Math.pow((v+.055)/1.055,2.4))}}
+   const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setAttribute('color',new T.Float32BufferAttribute(C,3));g.computeVertexNormals();
+   const m=new T.Mesh(g,new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide}));m.receiveShadow=m.castShadow=true;scene.add(m)}
+  /* the objects: the real models, not the light copies */
+  const D=tile.inst,made=new Map,fwd=look.clone().sub(eye).setY(0).normalize();let count=0;
+  for(let o=0;o<D.length;o+=9){const dx=D[o+1]-eye.x,dz=D[o+3]-eye.z,d=Math.hypot(dx,dz);if(d>130||(d>25&&(dx*fwd.x+dz*fwd.z)/d<.6))continue;
+    const c=CAT[D[o]];let t=made.get(c.code);
+    if(t===undefined){try{const a=LIB.make(c.code);a.showWater?.(false);a.setNight?.(false);const g=a.group;g.updateMatrixWorld(true);const low=LIB.measure(a).min[1];g.traverse(q=>{if(q.isMesh){q.castShadow=q.receiveShadow=true}});t={g,drop:low>.05?low:0}}catch(e){console.log(c.code,e.message);t=null}made.set(c.code,t)}
+    if(!t)continue;const hold=new T.Group(),model=t.g.clone();model.position.y-=t.drop;hold.add(model);/* road markings carry their own slab of road: sink it so only the paint and stones show */
+    hold.position.set(D[o+1],D[o+2]-(/^RP-0(11|14|42)/.test(c.code)?.1:0),D[o+3]);hold.rotation.set(0,D[o+4],D[o+8],'YZX');hold.scale.set(D[o+5],D[o+6],D[o+7]);scene.add(hold);count++}
+  renderer.render(scene,cam);renderer.getContext().finish();
+  return{objects:count,models:made.size,triangles:renderer.info.render.triangles,png:renderer.domElement.toDataURL('image/png').split(',')[1]}};
+window.ready=1;
+</script>
