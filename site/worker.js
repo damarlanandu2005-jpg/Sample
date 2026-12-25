@@ -94,7 +94,7 @@ async function tile({ix,iz,at:[g,off,len]}){const buf=(await file(g)).slice(off,
       for(let i=1;i<o.pts.length;i++){const a=o.pts[i-1],b=o.pts[i],L=Math.hypot(b[0]-a[0],b[1]-a[1]);if(L<1)continue;const ux=(b[0]-a[0])/L,uz=(b[1]-a[1])/L,nx=-uz*side,nz=ux*side;
         let s=wait;while(s<L){const x=a[0]+ux*s,z=a[1]+uz*s,h=rnd(x+side,z);if(!urban(x,z)){s+=25;continue}
           const set=big?(h<.035?BIG:MAIN):HOMES,name=set[(rnd(z,x+side)*set.length)|0],S=CAT[ID[name]];if(!S){s+=5;continue}
-          const scale=.82+rnd(x,z+side)*.16,half=S.size[0]*scale/2,off=o.width/2+(big?2.6:1.3),qx=a[0]+ux*(s+half),qz=a[1]+uz*(s+half);
+          const scale=.82+rnd(x,z+side)*.16,half=S.size[0]*scale/2,off=o.width/2+(big?3.3:1.3),qx=a[0]+ux*(s+half),qz=a[1]+uz*(s+half);
           const got=tryBuild(name,qx+nx*off,qz+nz*off,-nx,-nz,scale);s+=got?got+2+rnd(z,x)*3:4}
         wait=Math.max(0,s-L)}}};
   /* new lanes across open city ground, then homes along every road */
@@ -111,20 +111,20 @@ async function tile({ix,iz,at:[g,off,len]}){const buf=(await file(g)).slice(off,
   for(let v=60;v<1000;v+=132)laneRun(false,v);
   for(const o of roads)frontage(o);for(const o of lanes){frontage(o);roads.push(o)}
   /* roads with footpaths */
-  for(const o of roads){const big=o.type===2||o.type===4;if(big){ribbon(m,o.pts,o.width+3.2,[188,180,164],.16)}
+  for(const o of roads){const big=o.type===2||o.type===4;if(big){ribbon(m,o.pts,o.width+5.6,[188,180,164],.16)}
     ribbon(m,o.pts,o.width,ROADC[o.type],.25+o.type*.02);if(o.type===4)ribbon(m,o.pts,.22,[236,200,60],.36+o.type*.02)}
   /* kerbs, footpaths, lane markings, dividers, drains and manholes, laid along the road and tilted with the ground */
   const lay=(o,name,off,side,lift,every,keep,thin=1)=>{const S=CAT[ID[name]];if(!S)return;let run=0;
     for(let i=1;i<o.pts.length;i++){const a=o.pts[i-1],b=o.pts[i],L=Math.hypot(b[0]-a[0],b[1]-a[1]);if(L<1.5)continue;const ux=(b[0]-a[0])/L,uz=(b[1]-a[1])/L,nx=-uz*side,nz=ux*side,ry=Math.atan2(-uz,ux);
-      const step=every||S.size[0],n=Math.max(1,Math.round(L/step)),len=L/n;
-      for(let k=0;k<n;k++){const s=(k+.5)*len,x=a[0]+ux*s+nx*off,z=a[1]+uz*s+nz*off;if(off&&crossing(x,z,o,.3))continue;if(keep&&rnd(x,z)>keep)continue;
+      const flip=name.startsWith('rd_kerb')&&side>0,step=every||S.size[0],n=Math.max(1,Math.round(L/step)),len=L/n;
+      for(let k=0;k<n;k++){const s=(k+.5)*len,x=a[0]+ux*s+nx*off,z=a[1]+uz*s+nz*off;if(off&&[-.45,0,.45].some(q=>crossing(x+ux*len*q,z+uz*len*q,o,1)))continue;if(keep&&rnd(x,z)>keep)continue;
         const half=every?Math.min(len,S.size[0])/2:len/2,tilt=Math.atan2(Math.max(ground(x+ux*half,z+uz*half),.5)-Math.max(ground(x-ux*half,z-uz*half),.5),half*2);
-        put(name,x,z,ry,every?1:len/S.size[0],1,thin,lift,tilt)}}};
+        put(name,x,z,ry+(flip?Math.PI:0),every?1:len/S.size[0],1,thin,lift,flip?-tilt:tilt)}}};
   for(const o of roads){const big=o.type===2||o.type===4,top=.25+o.type*.02,E=o.width/2;
-    if(big){for(const sd of[-1,1]){lay(o,'rd_footpath',E+1,sd,.14,0);lay(o,'rd_kerb',E,sd,.12,0)}
-      if(o.type===2)lay(o,'rd_dashes',0,1,top,0);else{lay(o,(Math.round(o.pts[0][0])&1)?'rd_divider':'rd_barrier',0,1,top,0,0,.5)}
-      lay(o,'rd_arrow',E*.5,1,top,37);lay(o,'rd_manhole',E*.45,-1,top-.05,41)}
-    else if(o.type===0||o.type===1){lay(o,'rd_drain',E+.9,1,.1,0,.7);lay(o,'rd_manhole',0,1,top-.05,23,.6)}}
+    if(big){for(const sd of[-1,1]){if(FULL)lay(o,'rd_footpath',E+1.9,sd,top-.19,0);lay(o,'rd_kerb',E,sd,top-.16,0)}
+      if(o.type===2)lay(o,'rd_dashes',0,1,top-.112,0);else if(FULL){lay(o,(Math.round(o.pts[0][0])&1)?'rd_divider':'rd_barrier',0,1,top,0,0,.5)}
+      lay(o,'rd_arrow',E*.5,1,top-.112,37);lay(o,'rd_manhole',E*.45,-1,top-.095,41)}
+    else if(o.type===0||o.type===1){lay(o,'rd_drain',E+.9,1,.1,0,.7);lay(o,'rd_manhole',0,1,top-.095,23,.6)}}
   /* things along the roads */
   for(const o of roads){const big=o.type===2||o.type===4;let run=0;
     for(let i=1;i<o.pts.length;i++){const a=o.pts[i-1],b=o.pts[i],L=Math.hypot(b[0]-a[0],b[1]-a[1]);if(L<1)continue;const ux=(b[0]-a[0])/L,uz=(b[1]-a[1])/L,nx=-uz,nz=ux,ry=Math.atan2(-uz,ux);
@@ -166,6 +166,13 @@ async function tile({ix,iz,at:[g,off,len]}){const buf=(await file(g)).slice(off,
       if(kind==='open'&&!urban(x,z)&&rnd(Math.floor(x/90),Math.floor(z/90))<.4)kind='farmland'}
     const set=SETS[kind],name=set[(rnd(x,z)*set.length)|0],S=CAT[ID[name]];if(!S||rnd(z,x)<.2)continue;const rad=R[name]||1;
     if(free(x,z,rad)){put(name,x,z,rnd(x+1,z)*6.28,.85+rnd(x,z+1)*.3);disc(x,z,rad,3)}}
+  /* vehicles standing by the kerb of wide main roads */
+  for(const o of roads)if((o.type===2||o.type===4)&&o.width>=6.5)for(let i=1;i<o.pts.length;i++){const a=o.pts[i-1],b=o.pts[i],L=Math.hypot(b[0]-a[0],b[1]-a[1]);if(L<8)continue;const ux=(b[0]-a[0])/L,uz=(b[1]-a[1])/L,ry=Math.atan2(-uz,ux);
+    for(const side of[-1,1])for(let s=6;s<L-4;s+=15){const h=rnd(a[0]+s,a[1]+side);if(h>.4)continue;const narrow=o.width<8,name=(narrow?['scooty','bike','bike','scooty','cycle','vendorcycle']:['auto','car','scooty','bike','sedan','taxi','auto','shareauto','suv','scooty','minitruck'])[(h*997|0)%(narrow?6:11)],S=CAT[ID[name]];if(!S)continue;
+      const off=(o.width/2-S.size[2]/2-.2)*side,x=a[0]+ux*s-uz*off,z=a[1]+uz*s+ux*off,rad=S.size[0]/2;if(clear(x,z,rad)&&!crossing(x,z,o,rad)){put(name,x,z,side>0?ry:ry+Math.PI,1,1,1,.27+o.type*.02);disc(x,z,rad,3)}}}
+  const TUFT=['ferns','bush','rock','ferns','flower','bush'];
+  for(let gz=1;gz<1000;gz+=5)for(let gx=1;gx<1000;gx+=5){const x=x0+gx+rnd(gz,gx)*3,z=z0+gz+rnd(gx+3,gz)*3,c=cell(x,z);if(c<0||O[c]||rnd(x,z)>.3||ground(x,z)<.9||!free(x,z,.8))continue;
+    const k=landUse(x,z);if(k&&!/open_ground|compound|park|woodland|cemetery/.test(k))continue;put(TUFT[(rnd(z,x)*6)|0],x,z,rnd(x+2,z)*6.28,.4+rnd(x,z+2)*.3);disc(x,z,.8,3)}
   /* railway: track along the longest side of the railway land, with a train on some */
   for(const a of areas)if(a.type==='railway'){let best=0,u=null;for(let i=0;i<a.p.length;i++){const p=a.p[i],q=a.p[(i+1)%a.p.length],L=Math.hypot(q[0]-p[0],q[1]-p[1]);if(L>best){best=L;u=[(q[0]-p[0])/L,(q[1]-p[1])/L]}}if(!u)continue;
     const cx=(a.x0+a.x1)/2,cz=(a.z0+a.z1)/2,R2=Math.hypot(a.x1-a.x0,a.z1-a.z0)/2,ry=Math.atan2(-u[1],u[0]);
@@ -181,12 +188,12 @@ async function over(){const buf=await(await fetch('data/over.bin')).arrayBuffer(
     for(let k=0;k<nr;k++){const o=road(r,cx,cz);ribbon(m,o.pts,Math.max(o.width,9),ROADC[o.type],.2)}
     out.push({ix,iz,mesh:m.done()})}
   return out}
-let HOLES=[],CAT=[],ID={},AREAS=[];
+let FULL=false,HOLES=[],CAT=[],ID={},AREAS=[];
 const rnd=(a,b)=>{const s=Math.sin(a*12.9898+b*78.233)*43758.5453;return s-Math.floor(s)};
 const KINDS={house:['HS-001','HS-002','HS-003','HS-004','HS-006','HC-001','HC-003','HC-004','HC-005','HC-006'],flat:['AP-001','AP-005','HC-003','AP-002','AP-006','AP-004'],tower:['AP-003','AP-002'],
  shop:['HC-002','CT-018','HC-006','HC-002'],office:['CT-019','AP-002'],school:['PB-001'],hospital:['PB-002'],temple:['PB-004'],mosque:['PB-005'],church:['PB-006'],mall:['PB-007','CT-019']};
 onmessage=async({data:d})=>{try{
-  if(d.cmd==='init'){G=d.grid;H=new Int16Array(d.heights);HOLES=d.holes;CAT=d.cat;CAT.forEach((c,i)=>ID[c.name]=i);
+  if(d.cmd==='init'){FULL=!!d.full;G=d.grid;H=new Int16Array(d.heights);HOLES=d.holes;CAT=d.cat;CAT.forEach((c,i)=>ID[c.name]=i);
     AREAS=d.areas.map(a=>{const xs=a.p.map(p=>p[0]),zs=a.p.map(p=>p[1]);return{...a,x0:Math.min(...xs),x1:Math.max(...xs),z0:Math.min(...zs),z1:Math.max(...zs)}});return}
   if(d.cmd==='over'){const o=await over();postMessage({id:d.id,out:o},o.flatMap(t=>[t.mesh.p.buffer,t.mesh.c.buffer,t.mesh.w.buffer,t.mesh.b.buffer]));return}
   const t=await tile(d);postMessage({id:d.id,out:t},[t.mesh.p.buffer,t.mesh.c.buffer,t.mesh.w.buffer,t.mesh.b.buffer,t.inst.buffer,t.solid.buffer])}
