@@ -6,3 +6,4 @@ const view=+(process.env.VIEW||0),p=await br.newPage({viewport:{width:1080,heigh
 await p.goto('http://localhost:8130/tools/still.html');await p.waitForFunction('window.ready');const t=Date.now();
 const out=await p.evaluate(v=>window.render(v),view);fs.mkdirSync(R+'/stills',{recursive:true});fs.writeFileSync(`${R}/stills/view${view}.png`,Buffer.from(out.png,'base64'));delete out.png;console.log(JSON.stringify(out),(Date.now()-t)/1000,'s');
 await br.close();srv.close();
+// pictures use the latest built map
