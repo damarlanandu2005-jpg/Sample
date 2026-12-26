@@ -83,7 +83,7 @@ export function build(LIB,world){fillWorld(LIB,world);const T=LIB.T;
   const put=(code,x,z,deg=0,y=0,s={},o={})=>LIB.place(LIB.make(code,s,o),world,x,y,z,deg);
   for(let x=-60;x<=108;x+=12)put('RD-003',x,0);
   [['HS-006',-30,-13],['HS-003',-17,-12],['HS-004',-3,-13],['HS-001',10,-11],['HS-002',-44,-13],['HS-006',23,-13],['HS-003',37,-12],['HS-004',51,-13],['HS-001',64,-11]].forEach(([c,x,z])=>put(c,x,z));
-  [[-24,-8],[-10,-7.5],[4,-9],[17,-7.5],[-37,-8],[-52,-9],[-20,11],[-42,10],[-32,-20],[-8,-21],[29,-8],[44,-7.5],[58,-9],[31,10],[47,11],[14,14],[-2,13],[72,-8]].forEach(([x,z],i)=>put('TR-007',x,z,i*71,0,{},{variant:i%3}));
+  [[-24,-8],[-10,-7.5],[4,-9],[17,-7.5],[-37,-8],[-52,-9],[-20,11],[-42,10],[-32,-20],[-8,-21],[29,-8],[44,-7.5],[58,-9],[38,13],[47,11],[14,14],[-2,13],[72,-8]].forEach(([x,z],i)=>put('TR-007',x,z,i*71,0,{},{variant:i%3}));
   for(let i=0;i<38;i++){const x=-55+i*3.4;put(['TR-011','TR-012'][i%2],x,-6.3-(i%3)*.5,i*47,0,{},{variant:i%3});if(i%2)put('TR-011',x+1.4,7+(i%3)*.6,i*31)}
   const auto=put('VH-002',-14,-1.75,0,.1),lorry=put('VH-013',-40,-1.75,0,.1),bus=put('VH-003',-60,-1.75,0,.1);
   const cow=put('AN-001',COWX,-1.6,90,.1),cow2=put('AN-001',COWX,3.2,90,.1,{pose:'walking'}),cb=bones(cow),wb=bones(cow2);
@@ -91,11 +91,11 @@ export function build(LIB,world){fillWorld(LIB,world);const T=LIB.T;
   const goats2=[0,1,2].map(i=>put('AN-003',0,0,0,.1,{pose:i===1?'grazing':'standing'},{variant:i}));
   const ele=put('AN-008',60,-1.6,180,.1);ele.group.visible=false;const rig=elephantRig(T,ele);
   /* a living street: people, dog, birds, carts, traffic waiting far up the other lane */
-  const carts=[put('VH-058',15.2,-6.3,0,0),put('VH-040',27.2,5.9,180,0)];const idlers=['VH-014','VH-004','VH-009'];put('CT-003',6,-7.9,0,0);
+  const carts=[put('VH-058',15.2,-6.3,0,0),put('VH-040',13.6,6.4,180,0)];const idlers=['VH-014','VH-004','VH-009'];put('CT-003',6,-7.9,0,0);
   const queue=[put(idlers[0],37,1.75,180,.1),put(idlers[1],43,1.75,180,.1),put(idlers[2],34.6,2.4,180,.1)];put('VH-006',2,6.1,0,0);
   const dog=put('AN-004',17.2,-4.6,-40,0,{pose:'standing'}),dogSit=put('AN-004',24.4,5.6,120,0,{pose:'sitting'});
   const pig=put('AN-005',9,.9,0,.1),birds=put('AN-006',20,-9,0,0);
-  const folk=[['raju',15.2,-4.55,'wave','point'],['lakshmi',11.5,-4.7,'idle','shrug'],['thatha',23.4,-4.5,'idle','point'],['chintu',24.9,-4.45,'wave','cheer'],['bujji',18.2,4.9,'idle','jumpshock'],['constable',28.6,4.8,'idle','hips'],['babai',12.4,5.1,'talk','laugh']]
+  const folk=[['raju',15.2,-4.55,'wave','point'],['lakshmi',11.5,-4.7,'idle','shrug'],['thatha',30.2,-4.5,'idle','point'],['chintu',31.8,-4.45,'wave','cheer'],['bujji',18.2,4.9,'idle','jumpshock'],['constable',28.6,4.8,'idle','hips'],['babai',12.4,5.1,'talk','laugh']]
     .map(([w,x,z,a,b],i)=>({f:villager(T,world,w,x,z,w==='chintu'||w==='bujji'?1.25:1.7),a,b,i}));
   /* Seenu */
   const cv=document.createElement('canvas');cv.width=cv.height=1024;const c=cv.getContext('2d'),tex=new T.CanvasTexture(cv);tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=8;
