@@ -1,6 +1,6 @@
 name: Render traffic jam short
 on:
-  push: {branches: [shorts/traffic-jam], paths: ['video/**', '.github/workflows/short.yml']}
+  push: {branches: [shorts/traffic-jam], paths: ['video/shots/jam.js', 'video/shots/render.mjs', '.github/workflows/short.yml']}
 permissions: {contents: write}
 concurrency: {group: short, cancel-in-progress: true}
 jobs:
@@ -14,6 +14,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 22}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-montserrat fonts-noto-core >/dev/null
       - run: sh video/assemble.sh && cd work && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
       - run: cd work && node shots/render.mjs shots/jam.js ../frames
         env: {PART: '${{ matrix.part }}', PARTS: '20'}
@@ -28,13 +29,14 @@ jobs:
         with: {node-version: 22}
       - uses: actions/download-artifact@v4
         with: {pattern: 'frames-*', path: frames, merge-multiple: true}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-montserrat fonts-noto-core >/dev/null
       - run: sh video/assemble.sh && cd work && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
       - run: cd work && AUDIO=1 node shots/render.mjs shots/jam.js ../audio
       - run: |
           test "$(ls frames | wc -l)" = 840
           which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
           mkdir -p output
-          ffmpeg -y -framerate 24 -i frames/f%05d.jpg -f s16le -ar 44100 -ac 1 -i audio/sfx.raw -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p -c:a aac -b:a 160k -shortest -movflags +faststart output/traffic_jam.mp4
+          ffmpeg -y -framerate 24 -i frames/f%05d.jpg -f s16le -ar 44100 -ac 1 -i audio/sfx.raw -c:v libx264 -crf 20 -maxrate 14M -bufsize 28M -preset slow -pix_fmt yuv420p -c:a aac -b:a 160k -shortest -movflags +faststart output/traffic_jam.mp4
       - run: |
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
