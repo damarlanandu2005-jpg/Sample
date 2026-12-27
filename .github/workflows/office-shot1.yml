@@ -1,0 +1,19 @@
+name: Office Dream shot 1 in small parts
+on:
+  push: {branches: [shorts/office-dream], paths: ['.github/workflows/office-shot1.yml']}
+jobs:
+  frames:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: {fail-fast: false, matrix: {part: [0,1,2,3,4,5,10,11,12,13,14,15]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core >/dev/null
+      - run: sh office/assemble.sh && cd work && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - run: cd work && node shots/od_render.mjs shots/od01.js ../frames/01
+        env: {PART: '${{ matrix.part }}', PARTS: '16'}
+      - run: test -z "$(find frames -name '*.jpg' -size -45k)"
+      - uses: actions/upload-artifact@v4
+        with: {name: 'small-${{ matrix.part }}', path: frames, retention-days: 5}
