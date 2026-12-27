@@ -1,0 +1,66 @@
+name: Render Office Dream
+on:
+  push: {branches: [shorts/office-dream], paths: ['office/**', '.github/workflows/office-dream.yml']}
+permissions: {contents: write}
+concurrency: {group: office-dream, cancel-in-progress: true}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {matrix: '${{ steps.m.outputs.matrix }}'}
+    steps:
+      - id: m
+        run: |
+          python3 -c "
+          import json
+          sec=[4,6,5,5,5,5,4,4,4,7,6,6,6,4,8,5]; inc=[]
+          for i,s in enumerate(sec,1):
+              n=s*24; p=max(1,round(n/36))
+              inc+=[{'shot':'%02d'%i,'part':k,'parts':p} for k in range(p)]
+          print('matrix='+json.dumps({'include':inc}))" >> "$GITHUB_OUTPUT"
+  frames:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy: {fail-fast: false, max-parallel: 20, matrix: '${{ fromJSON(needs.plan.outputs.matrix) }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core >/dev/null
+      - run: sh office/assemble.sh && cd work && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - run: cd work && node shots/od_render.mjs shots/od${{ matrix.shot }}.js ../frames/${{ matrix.shot }}
+        env: {PART: '${{ matrix.part }}', PARTS: '${{ matrix.parts }}'}
+      - run: test -z "$(find frames -name '*.jpg' -size -45k)"  # a lost graphics context gives a black frame
+      - uses: actions/upload-artifact@v4
+        with: {name: 'frames-${{ matrix.shot }}-${{ matrix.part }}', path: frames, retention-days: 5}
+  film:
+    needs: frames
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'frames-*', path: frames, merge-multiple: true}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core ffmpeg >/dev/null
+      - run: sh office/assemble.sh && cd work && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - run: |
+          set -e
+          mkdir -p parts audio output
+          secs="4 6 5 5 5 5 4 4 4 7 6 6 6 4 8 5"; i=0
+          for s in $secs; do
+            i=$((i+1)); n=$(printf %02d $i)
+            test "$(ls frames/$n | wc -l)" = "$((s*24))"
+            (cd work && AUDIO=1 node shots/od_render.mjs shots/od$n.js ../audio/$n)
+            ffmpeg -y -loglevel error -framerate 24 -i frames/$n/f%05d.jpg -f s16le -ar 44100 -ac 1 -i audio/$n/sfx.raw -c:v libx264 -crf 19 -preset slow -pix_fmt yuv420p -c:a pcm_s16le -t $s parts/$n.mkv
+            echo "file '$n.mkv'" >> parts/list.txt
+          done
+          ffmpeg -y -loglevel error -f concat -safe 0 -i parts/list.txt -c:v copy -c:a aac -b:a 160k -movflags +faststart output/office_dream.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: office-dream, path: output}
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add output/office_dream.mp4
+          git commit -qm "Rendered Office Dream"
+          git push -q origin HEAD:shorts/office-dream
